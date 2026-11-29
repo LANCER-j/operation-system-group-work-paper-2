@@ -2,7 +2,7 @@
 
 论文：Justinien Bouron et al., *The Battle of the Schedulers: FreeBSD ULE vs. Linux CFS*, USENIX ATC 2018, pp. 85–96.
 
-**本周阶段（2026-11-01）：实验刚刚开始进行。** 本次提交整理构建与实验代码、环境配置和待验证结论，暂不提交测量结果、图表、结论或最终报告。代码包含本地准备和预实验过程中形成的兼容处理；本周阶段描述不表示这些代码从未运行。后续结果需经小组复核后单独提交。
+**当前进度（截至 2026-11-22 的提交）：** 仓库已加入构建日志、校准数据、实验验证摘要和结果汇总。验证摘要记录了 9 轮正式实验及 3 轮已被替代的扩展实验。正式实验包括 CFS 80 线程、ULE 80 线程和 ULE 40 线程扩展，每组 3 轮。
 
 ## 研究范围
 
@@ -11,12 +11,17 @@
 - 待验证结论 1：CFS 与 ULE 对计算任务和数据库负载的运行机会分配存在明显差异。
 - 待验证结论 2：在该负载下，ULE 的数据库吞吐量与延迟可能优于 CFS，同时影响计算任务进度。
 
-以上均为研究问题，不代表本组已在本次提交中确认。指标、判定办法及边界见 [待验证结论与实验方案](docs/claims.md)。不覆盖第 5.2 节、全部应用或多核负载均衡。
+指标、判定办法及边界见 [实验方案](docs/claims.md)，该文件的阶段描述早于结果提交。不覆盖第 5.2 节、全部应用或多核负载均衡。
 
 ## 目录
 
 | 路径 | 用途 |
 |---|---|
+| `calibration/` | Linux 4.15 环境下的 Fibo 与跟踪校准数据 |
+| `evidence/` | 构建日志和实验验证摘要 |
+| `results-json.zip` | 最终分析、实验审计和原始跟踪归档清单 |
+| `vm/` | 已提交的 ULE 启动 panic 日志 |
+| `Start-VM.ps1`、`Stop-VM.ps1` | 特定本地目录布局下的虚拟机启动与停止脚本 |
 | `build/` | 两套内核构建、ULE 兼容修改、客户机 initramfs 生成 |
 | `experiment/` | Fibo、实验驱动、调度事件采样、统计工具及离线测试 |
 | `scripts/Start-VM.ps1` | 使用显式路径和根分区参数启动 Windows/QEMU 实验虚拟机 |
@@ -30,7 +35,7 @@
 
 先按 [环境说明](docs/environment.md) 准备独立 Ubuntu 18.04.6 x86_64 虚拟机、GCC 7、MySQL 5.7 和 Sysbench 1.0。将本仓库复制到该虚拟机中无空格的路径。构建和实验脚本在 Linux 客户机运行；不要在 Windows PowerShell 中运行 Linux 命令。
 
-本周没有提供虚拟机磁盘、内核二进制或数据库数据文件。使用普通容器不能替换宿主内核，因此不作为两内核对照的启动方式。新机器完整复现仍需按此流程验证；仅通过离线测试不等于性能实验成功。
+仓库未提供虚拟机磁盘、内核二进制或数据库数据文件。使用普通容器不能替换宿主内核，因此不作为两内核对照的启动方式。新机器完整复现仍需按此流程验证；仅通过离线测试不等于性能实验成功。
 
 ## 构建与启动
 
@@ -71,7 +76,7 @@ sudo python3 experiment/run_experiment.py --scheduler cfs --smoke \
 # 切换到 ULE 内核后，将 scheduler 与输出目录同时改为 ule
 ```
 
-正式实验计划每个条件至少运行 3 轮；输出目录必须是新的，脚本拒绝覆盖。
+重新执行正式实验时，每个条件可运行 3 轮；输出目录必须是新的，脚本拒绝覆盖。
 
 ```bash
 # CFS 内核
@@ -82,9 +87,9 @@ sudo python3 experiment/run_experiment.py --scheduler ule \
   --output "$PWD/results/ule-main" --runs 3
 ```
 
-预期产物为每轮的 `run.json`、`fibo.json`、`sysbench_run.log`、`cpu_samples.csv` 和跟踪元数据，以及每组的环境、参数、编译信息与计时探针。均由实际执行产生，本周仓库不附这些数据。
+预期产物为每轮的 `run.json`、`fibo.json`、`sysbench_run.log`、`cpu_samples.csv` 和跟踪元数据，以及每组的环境、参数、编译信息与计时探针。这些文件由实际执行产生，仓库中的 `results-json.zip` 包含汇总和审计 JSON，完整逐轮输出及原始跟踪压缩包未随当前提交提供。
 
-待实际输出完整后，可使用以下工具汇总，不能把离线测试夹具当作测量值：
+获得完整逐轮输出后，可使用以下工具重新汇总：
 
 ```bash
 python3 experiment/summarize.py results/cfs-main results/ule-main
@@ -92,7 +97,13 @@ python3 experiment/analyze_results.py results/cfs-main results/ule-main \
   --output results/analysis-main.json
 ```
 
-时间预算：首次两内核构建建议预留数小时（规划值，随硬件变化）；贯通测试通常应先预留数分钟，但数据库初始化也有成本。正式单轮执行超时默认 1800 秒，初始化各阶段默认 600 秒，这些是保护上限而非预计性能；实际耗时由后续日志记录。
+时间预算：首次两内核构建建议预留数小时（规划值，随硬件变化）；贯通测试通常应先预留数分钟，但数据库初始化也有成本。正式单轮执行超时默认 1800 秒，初始化各阶段默认 600 秒，这些是保护上限而非预计性能；实际耗时以对应实验日志为准。
+
+## 已提交的实验记录
+
+[验证摘要](evidence/validation-summary.json)记录正式实验审计通过，跟踪丢失计数为零，8 项离线测试及分析自检通过。`results-json.zip` 中的 `analysis-final.json` 和 `primary-audit.json` 提供结果汇总与逐轮审计，`trace-archive-manifest.json` 列出 21 个原始跟踪压缩包及校验信息。清单引用的压缩包未在仓库中提交，不能仅凭清单重新检查原始跟踪。
+
+本次 80 线程对照中，结果汇总显示 ULE 组数据库吞吐量更高、平均延迟更低，Fibo 在共同运行期间的驻留时间占比更低。CFS 组的 Fibo 在数据库结束前退出，数据库整体指标包含其退出后的阶段。实验使用虚拟机和重建的工作负载，结果应结合审计记录中的错误计数、环境和测量边界解读。[旧版分析](evidence/analysis-before-fixed-limit.json)早于固定连接上限后的最终分析，应以压缩包中的 `analysis-final.json` 为准。校准目录中的 Linux 4.15 数据用于验证跟踪方法。
 
 ## 本地检查
 
@@ -108,7 +119,7 @@ bash -n experiment/run_experiment.sh
 
 ## 提交约定
 
-本次提交者：**邹鑫棠（1240028311）**。
+贡献记录请参阅 Git 提交历史及已合并的 Pull Request。
 
 
 
