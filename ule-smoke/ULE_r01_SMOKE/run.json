@@ -1,0 +1,20 @@
+{
+  "accounting": "trace",
+  "authoritative_cpu_source": "sched_switch_trace",
+  "commands": [
+    [
+      "/usr/sbin/mysqld",
+      "--no-defaults",
+      "--initialize-insecure",
+      "--user=root",
+      "--datadir=/tmp/paper02-mysql-9via9uxz/data"
+    ]
+  ],
+  "error": "Exception occurred in preexec_fn.",
+  "finished_utc": "2026-10-11T14:43:30Z",
+  "label": "ULE_r01_SMOKE",
+  "proc_counters_valid_for_analysis": false,
+  "scheduler": "ule",
+  "smoke": true,
+  "status": "failed"
+}

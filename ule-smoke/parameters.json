@@ -1,0 +1,20 @@
+{
+  "accounting": "trace",
+  "cpu": 0,
+  "events": 20,
+  "fibo_n": 34,
+  "fibo_repeats": 10,
+  "interval": 0.1,
+  "lead_seconds": 0.05,
+  "lua": "/usr/share/sysbench/oltp_read_write.lua",
+  "output": "/home/researcher/paper02/results/ule-smoke",
+  "runs": 1,
+  "scheduler": "ule",
+  "seed": 1,
+  "setup_timeout": 600,
+  "smoke": true,
+  "status": "smoke_only",
+  "table_size": 100,
+  "threads": 4,
+  "timeout": 1800
+}
