@@ -1,0 +1,640 @@
+{
+  "comparisons": [
+    {
+      "at_least_three_runs_each": true,
+      "both_schedulers_present": true,
+      "condition_id": "51332f2066fb",
+      "matching_parameters": true,
+      "parameters": {
+        "accounting": "trace",
+        "cpu": 0,
+        "events": 10000,
+        "fibo_n": 40,
+        "fibo_repeats": 100,
+        "interval": 0.1,
+        "lead_seconds": 7.0,
+        "lua": "/usr/share/sysbench/oltp_read_write.lua",
+        "mysql_innodb_buffer_pool_size": "128M",
+        "mysql_innodb_log_file_size": "16M",
+        "mysql_max_connections": "112",
+        "mysql_performance_schema": "OFF",
+        "runs": 3,
+        "seed": 1,
+        "setup_timeout": 600,
+        "smoke": false,
+        "table_size": 10000,
+        "threads": 80,
+        "timeout": 1800
+      },
+      "schedulers": {
+        "cfs": {
+          "at_least_three_runs": true,
+          "fibo_outlasts_sysbench_in_all_runs": false,
+          "metrics": {
+            "fibo_residency_s_in_overlap": {
+              "mean": 13.684965346362645,
+              "n": 3,
+              "sample_stddev": 0.19869743109508872
+            },
+            "fibo_residency_share_in_overlap": {
+              "mean": 0.4911302697903595,
+              "n": 3,
+              "sample_stddev": 0.00943200118732493
+            },
+            "fibo_total_residency_s": {
+              "mean": 20.67317533333351,
+              "n": 3,
+              "sample_stddev": 0.20230156287235482
+            },
+            "fibo_wall_s": {
+              "mean": 34.816543139333334,
+              "n": 3,
+              "sample_stddev": 0.39772238430246143
+            },
+            "latency_avg_ms": {
+              "mean": 232.26666666666668,
+              "n": 3,
+              "sample_stddev": 4.037280437786478
+            },
+            "longest_flat_sampled_interval_s": {
+              "mean": 0.025939959333333224,
+              "n": 3,
+              "sample_stddev": 0.023644692738627623
+            },
+            "sysbench_total_s": {
+              "mean": 29.076266666666665,
+              "n": 3,
+              "sample_stddev": 0.5120890677736952
+            },
+            "transactions_per_s": {
+              "mean": 343.98333333333335,
+              "n": 3,
+              "sample_stddev": 6.070669924590977
+            }
+          },
+          "n": 3
+        },
+        "ule": {
+          "at_least_three_runs": true,
+          "fibo_outlasts_sysbench_in_all_runs": true,
+          "metrics": {
+            "fibo_residency_s_in_overlap": {
+              "mean": 0.3475542631571094,
+              "n": 3,
+              "sample_stddev": 0.1563854169871639
+            },
+            "fibo_residency_share_in_overlap": {
+              "mean": 0.016279808339252064,
+              "n": 3,
+              "sample_stddev": 0.007470497125813092
+            },
+            "fibo_total_residency_s": {
+              "mean": 21.00230633333334,
+              "n": 3,
+              "sample_stddev": 0.07276178869648252
+            },
+            "fibo_wall_s": {
+              "mean": 42.161173322,
+              "n": 3,
+              "sample_stddev": 0.5765965050463807
+            },
+            "latency_avg_ms": {
+              "mean": 169.36333333333334,
+              "n": 3,
+              "sample_stddev": 2.6333691980680047
+            },
+            "longest_flat_sampled_interval_s": {
+              "mean": 5.233333333333334,
+              "n": 3,
+              "sample_stddev": 0.6658328118479395
+            },
+            "sysbench_total_s": {
+              "mean": 21.241433333333333,
+              "n": 3,
+              "sample_stddev": 0.31004984007951597
+            },
+            "transactions_per_s": {
+              "mean": 470.8233333333333,
+              "n": 3,
+              "sample_stddev": 6.83271785846112
+            }
+          },
+          "n": 3
+        }
+      },
+      "ule_relative_to_cfs": {
+        "fibo_residency_share_percentage_point_change": -47.48504614511074,
+        "latency_avg_ms_percent_change": -27.08237657864524,
+        "sysbench_total_s_percent_change": -26.945802303826262,
+        "transactions_per_s_percent_change": 36.87387954842774
+      }
+    },
+    {
+      "at_least_three_runs_each": false,
+      "both_schedulers_present": false,
+      "condition_id": "4bc3ee16ca1c",
+      "matching_parameters": true,
+      "parameters": {
+        "accounting": "trace",
+        "cpu": 0,
+        "events": 10000,
+        "fibo_n": 40,
+        "fibo_repeats": 100,
+        "interval": 0.1,
+        "lead_seconds": 7.0,
+        "lua": "/usr/share/sysbench/oltp_read_write.lua",
+        "mysql_innodb_buffer_pool_size": "128M",
+        "mysql_innodb_log_file_size": "16M",
+        "mysql_max_connections": "112",
+        "mysql_performance_schema": "OFF",
+        "runs": 3,
+        "seed": 1,
+        "setup_timeout": 600,
+        "smoke": false,
+        "table_size": 10000,
+        "threads": 40,
+        "timeout": 1800
+      },
+      "schedulers": {
+        "cfs": {
+          "at_least_three_runs": false,
+          "fibo_outlasts_sysbench_in_all_runs": false,
+          "metrics": {
+            "fibo_residency_s_in_overlap": {
+              "mean": null,
+              "n": 0,
+              "sample_stddev": null
+            },
+            "fibo_residency_share_in_overlap": {
+              "mean": null,
+              "n": 0,
+              "sample_stddev": null
+            },
+            "fibo_total_residency_s": {
+              "mean": null,
+              "n": 0,
+              "sample_stddev": null
+            },
+            "fibo_wall_s": {
+              "mean": null,
+              "n": 0,
+              "sample_stddev": null
+            },
+            "latency_avg_ms": {
+              "mean": null,
+              "n": 0,
+              "sample_stddev": null
+            },
+            "longest_flat_sampled_interval_s": {
+              "mean": null,
+              "n": 0,
+              "sample_stddev": null
+            },
+            "sysbench_total_s": {
+              "mean": null,
+              "n": 0,
+              "sample_stddev": null
+            },
+            "transactions_per_s": {
+              "mean": null,
+              "n": 0,
+              "sample_stddev": null
+            }
+          },
+          "n": 0
+        },
+        "ule": {
+          "at_least_three_runs": true,
+          "fibo_outlasts_sysbench_in_all_runs": true,
+          "metrics": {
+            "fibo_residency_s_in_overlap": {
+              "mean": 0.3049521161836302,
+              "n": 3,
+              "sample_stddev": 0.08670192344159684
+            },
+            "fibo_residency_share_in_overlap": {
+              "mean": 0.017742611644964,
+              "n": 3,
+              "sample_stddev": 0.005451509289126049
+            },
+            "fibo_total_residency_s": {
+              "mean": 21.171458000000275,
+              "n": 3,
+              "sample_stddev": 0.3978625235077149
+            },
+            "fibo_wall_s": {
+              "mean": 38.21601802866667,
+              "n": 3,
+              "sample_stddev": 1.0082192873074398
+            },
+            "latency_avg_ms": {
+              "mean": 68.47,
+              "n": 3,
+              "sample_stddev": 2.0569151659706333
+            },
+            "longest_flat_sampled_interval_s": {
+              "mean": 4.7666666666666675,
+              "n": 3,
+              "sample_stddev": 1.1590225767142472
+            },
+            "sysbench_total_s": {
+              "mean": 17.157033333333334,
+              "n": 3,
+              "sample_stddev": 0.5069912951257973
+            },
+            "transactions_per_s": {
+              "mean": 583.1366666666667,
+              "n": 3,
+              "sample_stddev": 16.94633392015315
+            }
+          },
+          "n": 3
+        }
+      },
+      "ule_relative_to_cfs": null
+    }
+  ],
+  "excluded_runs": [],
+  "formal_run_count": 9,
+  "interpretation_limits": [
+    "Residency is reconstructed from sched_switch and can include interrupts or guest descheduling.",
+    "Linear interpolation estimates boundary values within recorded sampling intervals.",
+    "Flat intervals are bounded observations at the configured sampling resolution, normally 0.1 s; they do not prove unbounded starvation.",
+    "Observed completion timestamps include polling delay. Residency/flat metrics end at the earlier workload exit; full Sysbench throughput can include a later phase without Fibo when coverage is false.",
+    "Matching parameters do not independently certify identical binaries, hardware, or background load."
+  ],
+  "paper_reference": {
+    "cfs": {
+      "fibo_runtime_s_as_published": 160,
+      "latency_avg_ms": 441,
+      "sysbench_completion_s_in_text": 235,
+      "transactions_per_s": 290
+    },
+    "directly_comparable": false,
+    "label": "not_directly_comparable",
+    "location": "Section 5.1, Table 2 (printed p.90), Figure 1 (printed p.91)",
+    "reason": "Hardware, workload details, software configuration, virtualization and timing definitions differ or were not fully specified. No percent replication error is inferred.",
+    "source": "https://www.usenix.org/system/files/conference/atc18/atc18-bouron.pdf",
+    "ule": {
+      "fibo_runtime_s_as_published": 158,
+      "latency_avg_ms": 125,
+      "sysbench_completion_s_in_text": 143,
+      "transactions_per_s": 532
+    },
+    "value_type": "published_reference_not_reproduced_measurement"
+  },
+  "runs": [
+    {
+      "condition_id": "51332f2066fb",
+      "fibo_alive_for_entire_sysbench_window": false,
+      "fibo_residency_s_in_overlap": 13.636226705928928,
+      "fibo_residency_share_in_overlap": 0.49727700351406007,
+      "fibo_total_residency_s": 20.625191000000008,
+      "fibo_wall_s": 34.3645582,
+      "kernel_release": "4.9.0-paper02-cfs",
+      "latency_avg_ms": 228.06,
+      "longest_flat_sampled_interval": {
+        "end_elapsed_s": 34.4315336,
+        "seconds": 0.03153360000000305,
+        "start_elapsed_s": 34.4
+      },
+      "measurement": "scheduled_residency_seconds",
+      "run": "/home/researcher/paper02/results/cfs-main/CFS_r01",
+      "sampling": {
+        "configured_interval_s": 0.1,
+        "max_csv_step_s": 0.10000000000000142,
+        "median_csv_step_s": 0.10000000000000009
+      },
+      "scheduler": "cfs",
+      "status": "completed",
+      "sysbench_total_s": 28.5468,
+      "transactions": 10000,
+      "transactions_per_s": 350.29,
+      "window": {
+        "boundary_method": "piecewise_linear_interpolation",
+        "bounds_source": "run.json: Sysbench launch to min(Fibo end, Sysbench end)",
+        "cumulative_end_s": 20.625191000000008,
+        "cumulative_start_s": 6.98896429407108,
+        "duration_s": 27.421792300000007,
+        "end_elapsed_s": 34.4315336,
+        "fibo_end_elapsed_s": 34.4315336,
+        "scope": "joint_alive_period",
+        "start_elapsed_s": 7.009741299999995,
+        "sysbench_end_elapsed_s": 36.05318273699999
+      }
+    },
+    {
+      "condition_id": "51332f2066fb",
+      "fibo_alive_for_entire_sysbench_window": false,
+      "fibo_residency_s_in_overlap": 13.515172162938114,
+      "fibo_residency_share_in_overlap": 0.48027063971724154,
+      "fibo_total_residency_s": 20.499179999999626,
+      "fibo_wall_s": 35.113000536,
+      "kernel_release": "4.9.0-paper02-cfs",
+      "latency_avg_ms": 236.11,
+      "longest_flat_sampled_interval": {
+        "end_elapsed_s": null,
+        "seconds": 0.0,
+        "start_elapsed_s": null
+      },
+      "measurement": "scheduled_residency_seconds",
+      "run": "/home/researcher/paper02/results/cfs-main/CFS_r02",
+      "sampling": {
+        "configured_interval_s": 0.1,
+        "max_csv_step_s": 0.10000000000000142,
+        "median_csv_step_s": 0.10000000000000009
+      },
+      "scheduler": "cfs",
+      "status": "completed",
+      "sysbench_total_s": 29.569,
+      "transactions": 10000,
+      "transactions_per_s": 338.18,
+      "window": {
+        "boundary_method": "piecewise_linear_interpolation",
+        "bounds_source": "run.json: Sysbench launch to min(Fibo end, Sysbench end)",
+        "cumulative_end_s": 20.496188251932573,
+        "cumulative_start_s": 6.9810160889944575,
+        "duration_s": 28.140742000999992,
+        "end_elapsed_s": 35.14801691699999,
+        "fibo_end_elapsed_s": 35.14801691699999,
+        "scope": "joint_alive_period",
+        "start_elapsed_s": 7.007274916,
+        "sysbench_end_elapsed_s": 36.869092794
+      }
+    },
+    {
+      "condition_id": "51332f2066fb",
+      "fibo_alive_for_entire_sysbench_window": false,
+      "fibo_residency_s_in_overlap": 13.903497170220891,
+      "fibo_residency_share_in_overlap": 0.4958431661397769,
+      "fibo_total_residency_s": 20.895155000000898,
+      "fibo_wall_s": 34.972070682,
+      "kernel_release": "4.9.0-paper02-cfs",
+      "latency_avg_ms": 232.63,
+      "longest_flat_sampled_interval": {
+        "end_elapsed_s": 35.046286278,
+        "seconds": 0.04628627799999663,
+        "start_elapsed_s": 35.0
+      },
+      "measurement": "scheduled_residency_seconds",
+      "run": "/home/researcher/paper02/results/cfs-main/CFS_r03",
+      "sampling": {
+        "configured_interval_s": 0.1,
+        "max_csv_step_s": 0.10000000000000142,
+        "median_csv_step_s": 0.10000000000000009
+      },
+      "scheduler": "cfs",
+      "status": "completed",
+      "sysbench_total_s": 29.113,
+      "transactions": 10000,
+      "transactions_per_s": 343.48,
+      "window": {
+        "boundary_method": "piecewise_linear_interpolation",
+        "bounds_source": "run.json: Sysbench launch to min(Fibo end, Sysbench end)",
+        "cumulative_end_s": 20.895155000000898,
+        "cumulative_start_s": 6.9916578297800065,
+        "duration_s": 28.040110502000005,
+        "end_elapsed_s": 35.046286278,
+        "fibo_end_elapsed_s": 35.046286278,
+        "scope": "joint_alive_period",
+        "start_elapsed_s": 7.006175775999992,
+        "sysbench_end_elapsed_s": 36.466821181
+      }
+    },
+    {
+      "condition_id": "51332f2066fb",
+      "fibo_alive_for_entire_sysbench_window": true,
+      "fibo_residency_s_in_overlap": 0.1688043129271657,
+      "fibo_residency_share_in_overlap": 0.0077243199574751524,
+      "fibo_total_residency_s": 21.085372999999862,
+      "fibo_wall_s": 42.823928031,
+      "kernel_release": "4.9.0-paper02-ule",
+      "latency_avg_ms": 172.31,
+      "longest_flat_sampled_interval": {
+        "end_elapsed_s": 13.100000000000001,
+        "seconds": 6.000000000000001,
+        "start_elapsed_s": 7.1000000000000005
+      },
+      "measurement": "scheduled_residency_seconds",
+      "run": "/home/researcher/paper02/results/ule-main/ULE_r01",
+      "sampling": {
+        "configured_interval_s": 0.1,
+        "max_csv_step_s": 0.10000000000000142,
+        "median_csv_step_s": 0.10000000000000053
+      },
+      "scheduler": "ule",
+      "status": "completed",
+      "sysbench_total_s": 21.5853,
+      "transactions": 10000,
+      "transactions_per_s": 463.26,
+      "window": {
+        "boundary_method": "piecewise_linear_interpolation",
+        "bounds_source": "run.json: Sysbench launch to min(Fibo end, Sysbench end)",
+        "cumulative_end_s": 7.153717863806337,
+        "cumulative_start_s": 6.984913550879171,
+        "duration_s": 21.853614797999995,
+        "end_elapsed_s": 28.864791998,
+        "fibo_end_elapsed_s": 42.923869409000005,
+        "scope": "joint_alive_period",
+        "start_elapsed_s": 7.011177200000006,
+        "sysbench_end_elapsed_s": 28.864791998
+      }
+    },
+    {
+      "condition_id": "51332f2066fb",
+      "fibo_alive_for_entire_sysbench_window": true,
+      "fibo_residency_s_in_overlap": 0.414731488029239,
+      "fibo_residency_share_in_overlap": 0.01960306773783533,
+      "fibo_total_residency_s": 20.97169199999992,
+      "fibo_wall_s": 41.774744388,
+      "kernel_release": "4.9.0-paper02-ule",
+      "latency_avg_ms": 167.24,
+      "longest_flat_sampled_interval": {
+        "end_elapsed_s": 13.200000000000001,
+        "seconds": 4.9,
+        "start_elapsed_s": 8.3
+      },
+      "measurement": "scheduled_residency_seconds",
+      "run": "/home/researcher/paper02/results/ule-main/ULE_r02",
+      "sampling": {
+        "configured_interval_s": 0.1,
+        "max_csv_step_s": 0.10000000000000142,
+        "median_csv_step_s": 0.10000000000000009
+      },
+      "scheduler": "ule",
+      "status": "completed",
+      "sysbench_total_s": 20.9832,
+      "transactions": 10000,
+      "transactions_per_s": 476.55,
+      "window": {
+        "boundary_method": "piecewise_linear_interpolation",
+        "bounds_source": "run.json: Sysbench launch to min(Fibo end, Sysbench end)",
+        "cumulative_end_s": 7.403494030436231,
+        "cumulative_start_s": 6.988762542406992,
+        "duration_s": 21.156458446999977,
+        "end_elapsed_s": 28.174453754999988,
+        "fibo_end_elapsed_s": 41.81272402200001,
+        "scope": "joint_alive_period",
+        "start_elapsed_s": 7.01799530800001,
+        "sysbench_end_elapsed_s": 28.174453754999988
+      }
+    },
+    {
+      "condition_id": "51332f2066fb",
+      "fibo_alive_for_entire_sysbench_window": true,
+      "fibo_residency_s_in_overlap": 0.4591269885149236,
+      "fibo_residency_share_in_overlap": 0.02151203732244571,
+      "fibo_total_residency_s": 20.949854000000244,
+      "fibo_wall_s": 41.884847547,
+      "kernel_release": "4.9.0-paper02-ule",
+      "latency_avg_ms": 168.54,
+      "longest_flat_sampled_interval": {
+        "end_elapsed_s": 13.200000000000001,
+        "seconds": 4.800000000000001,
+        "start_elapsed_s": 8.4
+      },
+      "measurement": "scheduled_residency_seconds",
+      "run": "/home/researcher/paper02/results/ule-main/ULE_r03",
+      "sampling": {
+        "configured_interval_s": 0.1,
+        "max_csv_step_s": 0.10000000000000142,
+        "median_csv_step_s": 0.10000000000000009
+      },
+      "scheduler": "ule",
+      "status": "completed",
+      "sysbench_total_s": 21.1558,
+      "transactions": 10000,
+      "transactions_per_s": 472.66,
+      "window": {
+        "boundary_method": "piecewise_linear_interpolation",
+        "bounds_source": "run.json: Sysbench launch to min(Fibo end, Sysbench end)",
+        "cumulative_end_s": 7.44549389736266,
+        "cumulative_start_s": 6.986366908847736,
+        "duration_s": 21.342794345000016,
+        "end_elapsed_s": 28.35297086600002,
+        "fibo_end_elapsed_s": 41.985574407,
+        "scope": "joint_alive_period",
+        "start_elapsed_s": 7.010176521000005,
+        "sysbench_end_elapsed_s": 28.35297086600002
+      }
+    },
+    {
+      "condition_id": "4bc3ee16ca1c",
+      "fibo_alive_for_entire_sysbench_window": true,
+      "fibo_residency_s_in_overlap": 0.2092973537468268,
+      "fibo_residency_share_in_overlap": 0.01169198010950763,
+      "fibo_total_residency_s": 21.62525400000012,
+      "fibo_wall_s": 39.3791181,
+      "kernel_release": "4.9.0-paper02-ule",
+      "latency_avg_ms": 70.84,
+      "longest_flat_sampled_interval": {
+        "end_elapsed_s": 13.200000000000001,
+        "seconds": 6.1000000000000005,
+        "start_elapsed_s": 7.1000000000000005
+      },
+      "measurement": "scheduled_residency_seconds",
+      "run": "/home/researcher/paper02/results/ule-extension40-fixedlimit/ULE_r01",
+      "sampling": {
+        "configured_interval_s": 0.1,
+        "max_csv_step_s": 0.10000000000000142,
+        "median_csv_step_s": 0.10000000000000009
+      },
+      "scheduler": "ule",
+      "status": "completed",
+      "sysbench_total_s": 17.7419,
+      "transactions": 10000,
+      "transactions_per_s": 563.59,
+      "window": {
+        "boundary_method": "piecewise_linear_interpolation",
+        "bounds_source": "run.json: Sysbench launch to min(Fibo end, Sysbench end)",
+        "cumulative_end_s": 7.194914200000031,
+        "cumulative_start_s": 6.985616846253204,
+        "duration_s": 17.900933100000003,
+        "end_elapsed_s": 24.916470800000006,
+        "fibo_end_elapsed_s": 39.4635044,
+        "scope": "joint_alive_period",
+        "start_elapsed_s": 7.015537700000003,
+        "sysbench_end_elapsed_s": 24.916470800000006
+      }
+    },
+    {
+      "condition_id": "4bc3ee16ca1c",
+      "fibo_alive_for_entire_sysbench_window": true,
+      "fibo_residency_s_in_overlap": 0.32718949259856345,
+      "fibo_residency_share_in_overlap": 0.019264149820748065,
+      "fibo_total_residency_s": 20.88254000000009,
+      "fibo_wall_s": 37.590823986,
+      "kernel_release": "4.9.0-paper02-ule",
+      "latency_avg_ms": 67.42,
+      "longest_flat_sampled_interval": {
+        "end_elapsed_s": 11.200000000000001,
+        "seconds": 4.000000000000001,
+        "start_elapsed_s": 7.2
+      },
+      "measurement": "scheduled_residency_seconds",
+      "run": "/home/researcher/paper02/results/ule-extension40-fixedlimit/ULE_r02",
+      "sampling": {
+        "configured_interval_s": 0.1,
+        "max_csv_step_s": 0.10000000000000142,
+        "median_csv_step_s": 0.10000000000000009
+      },
+      "scheduler": "ule",
+      "status": "completed",
+      "sysbench_total_s": 16.8867,
+      "transactions": 10000,
+      "transactions_per_s": 592.12,
+      "window": {
+        "boundary_method": "piecewise_linear_interpolation",
+        "bounds_source": "run.json: Sysbench launch to min(Fibo end, Sysbench end)",
+        "cumulative_end_s": 7.309074786547255,
+        "cumulative_start_s": 6.981885293948691,
+        "duration_s": 16.984372300000004,
+        "end_elapsed_s": 23.997408370000002,
+        "fibo_end_elapsed_s": 37.618608510000016,
+        "scope": "joint_alive_period",
+        "start_elapsed_s": 7.013036069999998,
+        "sysbench_end_elapsed_s": 23.997408370000002
+      }
+    },
+    {
+      "condition_id": "4bc3ee16ca1c",
+      "fibo_alive_for_entire_sysbench_window": true,
+      "fibo_residency_s_in_overlap": 0.3783695022055005,
+      "fibo_residency_share_in_overlap": 0.022271705004636308,
+      "fibo_total_residency_s": 21.00658000000061,
+      "fibo_wall_s": 37.678112,
+      "kernel_release": "4.9.0-paper02-ule",
+      "latency_avg_ms": 67.15,
+      "longest_flat_sampled_interval": {
+        "end_elapsed_s": 11.4,
+        "seconds": 4.2,
+        "start_elapsed_s": 7.2
+      },
+      "measurement": "scheduled_residency_seconds",
+      "run": "/home/researcher/paper02/results/ule-extension40-fixedlimit/ULE_r03",
+      "sampling": {
+        "configured_interval_s": 0.1,
+        "max_csv_step_s": 0.10000000000000142,
+        "median_csv_step_s": 0.10000000000000009
+      },
+      "scheduler": "ule",
+      "status": "completed",
+      "sysbench_total_s": 16.8425,
+      "transactions": 10000,
+      "transactions_per_s": 593.7,
+      "window": {
+        "boundary_method": "piecewise_linear_interpolation",
+        "bounds_source": "run.json: Sysbench launch to min(Fibo end, Sysbench end)",
+        "cumulative_end_s": 7.36453408391031,
+        "cumulative_start_s": 6.986164581704809,
+        "duration_s": 16.988798214000013,
+        "end_elapsed_s": 24.007398283000015,
+        "fibo_end_elapsed_s": 37.743266378000015,
+        "scope": "joint_alive_period",
+        "start_elapsed_s": 7.018600069000001,
+        "sysbench_end_elapsed_s": 24.007398283000015
+      }
+    }
+  ],
+  "status": "analyzed"
+}
