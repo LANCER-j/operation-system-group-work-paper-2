@@ -1,0 +1,1 @@
+Plot styling helper copied from the installed ssci-plots skill. Its original header and credits are retained. It is third-party tooling, not a contribution claimed as original scheduler-replication code.
