@@ -1,0 +1,6 @@
+elapsed_s,fibo_cpu_s,mysql_cpu_s,sysbench_cpu_s,database_cpu_s,fibo_state,mysql_state,sysbench_state
+0.0,0.0,0.0,0.0,0.0,trace,not_started,not_started
+0.1,0.09815259999999881,0.0,0.0,0.0,trace,not_started,not_started
+0.2,0.19815259999999668,0.0,0.0,0.0,trace,not_started,not_started
+0.30000000000000004,0.2981525999999981,0.0,0.0,0.0,trace,not_started,not_started
+0.3063046000000007,0.30056399999999783,0.0,0.0,0.0,trace,not_started,not_started
