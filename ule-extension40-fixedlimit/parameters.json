@@ -1,0 +1,20 @@
+{
+  "accounting": "trace",
+  "cpu": 0,
+  "events": 10000,
+  "fibo_n": 40,
+  "fibo_repeats": 100,
+  "interval": 0.1,
+  "lead_seconds": 7.0,
+  "lua": "/usr/share/sysbench/oltp_read_write.lua",
+  "output": "/home/researcher/paper02/results/ule-extension40-fixedlimit",
+  "runs": 3,
+  "scheduler": "ule",
+  "seed": 1,
+  "setup_timeout": 600,
+  "smoke": false,
+  "status": "configured",
+  "table_size": 10000,
+  "threads": 40,
+  "timeout": 1800
+}

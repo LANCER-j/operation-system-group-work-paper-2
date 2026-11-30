@@ -1,0 +1,1740 @@
+{
+  "cross_dataset_checks": {
+    "all_mysql_effective_options_match": true,
+    "boot_command_line_matches": true,
+    "controller_affinity_matches": true,
+    "cpu_identity_matches": true,
+    "fibo_checksums_match": true,
+    "normalized_config_sha256_matches": true,
+    "os_release_matches": true,
+    "other_parameters_match": true,
+    "recorded_fibo_binary_hashes_match": true,
+    "recorded_fibo_source_hashes_match": true,
+    "software_versions_matches": true
+  },
+  "datasets": [
+    {
+      "binary_evidence": {
+        "independently_hashed_exported_binary": null,
+        "independently_hashed_exported_source": "9408468be9e56b3a5d4493c62dfdb37c2a5baea52ad91a366c37309cc6ce22f8",
+        "recorded_binary_sha256": "435e873f193616fa5695c5db06a36951ad912be6a17f96624e61d971092c6fa4",
+        "recorded_source_sha256": "9408468be9e56b3a5d4493c62dfdb37c2a5baea52ad91a366c37309cc6ce22f8"
+      },
+      "boot_command_line": "root=PARTUUID=94b4eafe-4fc5-4e08-b832-d023be514ab9 ro console=ttyS0,115200n8",
+      "controller_affinity": [
+        1
+      ],
+      "cpu_identity": [
+        {
+          "apicid": "0",
+          "core id": "0",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "0",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "0",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        },
+        {
+          "apicid": "1",
+          "core id": "1",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "1",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "1",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        },
+        {
+          "apicid": "2",
+          "core id": "2",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "2",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "2",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        },
+        {
+          "apicid": "3",
+          "core id": "3",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "3",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "3",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        }
+      ],
+      "directory": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\cfs-main",
+      "normalized_config_sha256": "7a0d66b2b90dd8dcfd7ac3727c546a48b1c71c15b5f5cb6f4932d19a9334fce9",
+      "os_release": "NAME=\"Ubuntu\"\nVERSION=\"18.04.6 LTS (Bionic Beaver)\"\nID=ubuntu\nID_LIKE=debian\nPRETTY_NAME=\"Ubuntu 18.04.6 LTS\"\nVERSION_ID=\"18.04\"\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nVERSION_CODENAME=bionic\nUBUNTU_CODENAME=bionic\n",
+      "parameters": {
+        "accounting": "trace",
+        "cpu": 0,
+        "events": 10000,
+        "fibo_n": 40,
+        "fibo_repeats": 100,
+        "interval": 0.1,
+        "lead_seconds": 7.0,
+        "lua": "/usr/share/sysbench/oltp_read_write.lua",
+        "output": "/home/researcher/paper02/results/cfs-main",
+        "runs": 3,
+        "scheduler": "cfs",
+        "seed": 1,
+        "setup_timeout": 600,
+        "smoke": false,
+        "status": "configured",
+        "table_size": 10000,
+        "threads": 80,
+        "timeout": 1800
+      },
+      "role": "cfs80",
+      "runs": [
+        {
+          "all_checks_passed": true,
+          "counts": {
+            "ignored_errors": 461,
+            "reconnects": 0,
+            "sql_other": 20461,
+            "sql_read": 146454,
+            "sql_total": 207566,
+            "sql_write": 40651,
+            "transactions": 10000
+          },
+          "fibo_checksum": 10233415500,
+          "fixed_windows": {
+            "first_15s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 22.009741299999995,
+              "exit_margin_s": 12.421792300000007,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 34.4315336,
+              "requested_seconds": 15,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 7.483789272436023,
+                "fibo": 7.483408351989047,
+                "mysql": 6.112694484282105,
+                "sysbench": 1.3710947881539173
+              },
+              "residency_share": {
+                "database": 0.49891928482906817,
+                "fibo": 0.4988938901326031,
+                "mysql": 0.407512965618807,
+                "sysbench": 0.09140631921026116
+              },
+              "start_elapsed_s": 7.009741299999995,
+              "status": "valid"
+            },
+            "first_20s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 27.009741299999995,
+              "exit_margin_s": 7.421792300000007,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 34.4315336,
+              "requested_seconds": 20,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 9.99105803726809,
+                "fibo": 9.972855684569987,
+                "mysql": 8.25982353849151,
+                "sysbench": 1.73123449877658
+              },
+              "residency_share": {
+                "database": 0.4995529018634045,
+                "fibo": 0.4986427842284994,
+                "mysql": 0.4129911769245755,
+                "sysbench": 0.086561724938829
+              },
+              "start_elapsed_s": 7.009741299999995,
+              "status": "valid"
+            }
+          },
+          "mysql_effective_options": {
+            "--innodb-buffer-pool-size": "128M",
+            "--innodb-log-file-size": "16M",
+            "--max-connections": "112",
+            "--no-defaults": true,
+            "--performance-schema": "OFF",
+            "--skip-networking": true,
+            "--user": "root"
+          },
+          "performance": {
+            "fibo_total_residency_s": 20.625191000000008,
+            "fibo_wall_s": 34.3645582,
+            "latency_avg_ms": 228.06,
+            "sysbench_total_s": 28.5468,
+            "transactions_per_s": 350.29
+          },
+          "raw_trace_content_independently_reparsed": false,
+          "returncodes": {
+            "fibo": 0,
+            "sysbench": 0
+          },
+          "run": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\cfs-main\\CFS_r01",
+          "status": "completed",
+          "sysbench_only_tail_after_fibo_s": 1.6216491369999915,
+          "trace_fork_events": 268,
+          "trace_loss_counters": {
+            "commit overrun": 0,
+            "dropped events": 0,
+            "overrun": 0
+          },
+          "trace_stats": {
+            "bytes": "63174120",
+            "commit overrun": "0",
+            "dropped events": "0",
+            "entries": "929281",
+            "now ts": "69.684476",
+            "oldest event ts": "32.627420",
+            "overrun": "0",
+            "read events": "0"
+          },
+          "trace_switch_events": 928540
+        },
+        {
+          "all_checks_passed": true,
+          "counts": {
+            "ignored_errors": 544,
+            "reconnects": 0,
+            "sql_other": 20544,
+            "sql_read": 147616,
+            "sql_total": 208943,
+            "sql_write": 40783,
+            "transactions": 10000
+          },
+          "fibo_checksum": 10233415500,
+          "fixed_windows": {
+            "first_15s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 22.007274916,
+              "exit_margin_s": 13.140742000999992,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 35.14801691699999,
+              "requested_seconds": 15,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 7.144605555941103,
+                "fibo": 7.256672387821697,
+                "mysql": 5.858689118093525,
+                "sysbench": 1.2859164378475778
+              },
+              "residency_share": {
+                "database": 0.4763070370627402,
+                "fibo": 0.4837781591881132,
+                "mysql": 0.39057927453956837,
+                "sysbench": 0.08572776252317185
+              },
+              "start_elapsed_s": 7.007274916,
+              "status": "valid"
+            },
+            "first_20s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 27.007274916,
+              "exit_margin_s": 8.140742000999992,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 35.14801691699999,
+              "requested_seconds": 20,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 9.560997042541873,
+                "fibo": 9.657263603774226,
+                "mysql": 7.940869787167927,
+                "sysbench": 1.6201272553739468
+              },
+              "residency_share": {
+                "database": 0.4780498521270936,
+                "fibo": 0.48286318018871127,
+                "mysql": 0.39704348935839634,
+                "sysbench": 0.08100636276869734
+              },
+              "start_elapsed_s": 7.007274916,
+              "status": "valid"
+            }
+          },
+          "mysql_effective_options": {
+            "--innodb-buffer-pool-size": "128M",
+            "--innodb-log-file-size": "16M",
+            "--max-connections": "112",
+            "--no-defaults": true,
+            "--performance-schema": "OFF",
+            "--skip-networking": true,
+            "--user": "root"
+          },
+          "performance": {
+            "fibo_total_residency_s": 20.499179999999626,
+            "fibo_wall_s": 35.113000536,
+            "latency_avg_ms": 236.11,
+            "sysbench_total_s": 29.569,
+            "transactions_per_s": 338.18
+          },
+          "raw_trace_content_independently_reparsed": false,
+          "returncodes": {
+            "fibo": 0,
+            "sysbench": 0
+          },
+          "run": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\cfs-main\\CFS_r02",
+          "status": "completed",
+          "sysbench_only_tail_after_fibo_s": 1.721075877000004,
+          "trace_fork_events": 290,
+          "trace_loss_counters": {
+            "commit overrun": 0,
+            "dropped events": 0,
+            "overrun": 0
+          },
+          "trace_stats": {
+            "bytes": "64548764",
+            "commit overrun": "0",
+            "dropped events": "0",
+            "entries": "949520",
+            "now ts": "116.548557",
+            "oldest event ts": "78.938550",
+            "overrun": "0",
+            "read events": "0"
+          },
+          "trace_switch_events": 948713
+        },
+        {
+          "all_checks_passed": true,
+          "counts": {
+            "ignored_errors": 401,
+            "reconnects": 0,
+            "sql_other": 20401,
+            "sql_read": 145614,
+            "sql_total": 206580,
+            "sql_write": 40565,
+            "transactions": 10000
+          },
+          "fibo_checksum": 10233415500,
+          "fixed_windows": {
+            "first_15s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 22.006175775999992,
+              "exit_margin_s": 13.040110502000005,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 35.046286278,
+              "requested_seconds": 15,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 7.403715321130409,
+                "fibo": 7.403613702655528,
+                "mysql": 6.071816106459843,
+                "sysbench": 1.331899214670567
+              },
+              "residency_share": {
+                "database": 0.493581021408694,
+                "fibo": 0.4935742468437019,
+                "mysql": 0.4047877404306562,
+                "sysbench": 0.0887932809780378
+              },
+              "start_elapsed_s": 7.006175775999992,
+              "status": "valid"
+            },
+            "first_20s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 27.006175775999992,
+              "exit_margin_s": 8.040110502000005,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 35.046286278,
+              "requested_seconds": 20,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 9.864140041162631,
+                "fibo": 9.940688958871633,
+                "mysql": 8.174883059339532,
+                "sysbench": 1.6892569818230991
+              },
+              "residency_share": {
+                "database": 0.49320700205813156,
+                "fibo": 0.49703444794358165,
+                "mysql": 0.4087441529669766,
+                "sysbench": 0.08446284909115495
+              },
+              "start_elapsed_s": 7.006175775999992,
+              "status": "valid"
+            }
+          },
+          "mysql_effective_options": {
+            "--innodb-buffer-pool-size": "128M",
+            "--innodb-log-file-size": "16M",
+            "--max-connections": "112",
+            "--no-defaults": true,
+            "--performance-schema": "OFF",
+            "--skip-networking": true,
+            "--user": "root"
+          },
+          "performance": {
+            "fibo_total_residency_s": 20.895155000000898,
+            "fibo_wall_s": 34.972070682,
+            "latency_avg_ms": 232.63,
+            "sysbench_total_s": 29.113,
+            "transactions_per_s": 343.48
+          },
+          "raw_trace_content_independently_reparsed": false,
+          "returncodes": {
+            "fibo": 0,
+            "sysbench": 0
+          },
+          "run": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\cfs-main\\CFS_r03",
+          "status": "completed",
+          "sysbench_only_tail_after_fibo_s": 1.4205349030000036,
+          "trace_fork_events": 294,
+          "trace_loss_counters": {
+            "commit overrun": 0,
+            "dropped events": 0,
+            "overrun": 0
+          },
+          "trace_stats": {
+            "bytes": "63728576",
+            "commit overrun": "0",
+            "dropped events": "0",
+            "entries": "937462",
+            "now ts": "163.709096",
+            "oldest event ts": "126.250177",
+            "overrun": "0",
+            "read events": "0"
+          },
+          "trace_switch_events": 936643
+        }
+      ],
+      "software_versions": {
+        "gcc": "gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0\nCopyright (C) 2017 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "mysql": "/usr/bin/mysql  Ver 14.14 Distrib 5.7.42, for Linux (x86_64) using  EditLine wrapper",
+        "mysqladmin": "/usr/bin/mysqladmin  Ver 8.42 Distrib 5.7.42, for Linux on x86_64",
+        "mysqld": "/usr/sbin/mysqld  Ver 5.7.42-0ubuntu0.18.04.1 for Linux on x86_64 ((Ubuntu))",
+        "sysbench": "sysbench 1.0.11"
+      },
+      "status": "passed",
+      "summary": {
+        "counts": {
+          "ignored_errors": {
+            "mean": 468.6666666666667,
+            "n": 3,
+            "sample_stddev": 71.80761333823408,
+            "sum": 1406
+          },
+          "reconnects": {
+            "mean": 0.0,
+            "n": 3,
+            "sample_stddev": 0.0,
+            "sum": 0
+          },
+          "sql_other": {
+            "mean": 20468.666666666668,
+            "n": 3,
+            "sample_stddev": 71.80761333823408,
+            "sum": 61406
+          },
+          "sql_read": {
+            "mean": 146561.33333333334,
+            "n": 3,
+            "sample_stddev": 1005.3065867352772,
+            "sum": 439684
+          },
+          "sql_total": {
+            "mean": 207696.33333333334,
+            "n": 3,
+            "sample_stddev": 1186.8792412597556,
+            "sum": 623089
+          },
+          "sql_write": {
+            "mean": 40666.333333333336,
+            "n": 3,
+            "sample_stddev": 109.80588933811033,
+            "sum": 121999
+          },
+          "transactions": {
+            "mean": 10000.0,
+            "n": 3,
+            "sample_stddev": 0.0,
+            "sum": 30000
+          }
+        },
+        "fixed_windows": {
+          "first_15s": {
+            "n_fully_alive_runs": 3,
+            "residency_seconds": {
+              "database": {
+                "mean": 7.3440367165025116,
+                "n": 3,
+                "sample_stddev": 0.17729227358115804,
+                "sum": 22.032110149507535
+              },
+              "fibo": {
+                "mean": 7.381231480822091,
+                "n": 3,
+                "sample_stddev": 0.11501313947708441,
+                "sum": 22.143694442466273
+              },
+              "mysql": {
+                "mean": 6.014399902945158,
+                "n": 3,
+                "sample_stddev": 0.13638968741322957,
+                "sum": 18.043199708835473
+              },
+              "sysbench": {
+                "mean": 1.329636813557354,
+                "n": 3,
+                "sample_stddev": 0.042634219640157255,
+                "sum": 3.988910440672062
+              }
+            },
+            "residency_share": {
+              "database": {
+                "mean": 0.4896024477668341,
+                "n": 3,
+                "sample_stddev": 0.011819484905410543,
+                "sum": 1.4688073433005022
+              },
+              "fibo": {
+                "mean": 0.4920820987214727,
+                "n": 3,
+                "sample_stddev": 0.007667542631805615,
+                "sum": 1.476246296164418
+              },
+              "mysql": {
+                "mean": 0.4009599935296772,
+                "n": 3,
+                "sample_stddev": 0.009092645827548622,
+                "sum": 1.2028799805890316
+              },
+              "sysbench": {
+                "mean": 0.08864245423715694,
+                "n": 3,
+                "sample_stddev": 0.00284228130934382,
+                "sum": 0.2659273627114708
+              }
+            }
+          },
+          "first_20s": {
+            "n_fully_alive_runs": 3,
+            "residency_seconds": {
+              "database": {
+                "mean": 9.805398373657532,
+                "n": 3,
+                "sample_stddev": 0.2209661793627831,
+                "sum": 29.416195120972596
+              },
+              "fibo": {
+                "mean": 9.856936082405282,
+                "n": 3,
+                "sample_stddev": 0.17366778228140214,
+                "sum": 29.570808247215844
+              },
+              "mysql": {
+                "mean": 8.125192128332989,
+                "n": 3,
+                "sample_stddev": 0.16518100780377049,
+                "sum": 24.37557638499897
+              },
+              "sysbench": {
+                "mean": 1.6802062453245419,
+                "n": 3,
+                "sample_stddev": 0.056103847974160674,
+                "sum": 5.040618735973625
+              }
+            },
+            "residency_share": {
+              "database": {
+                "mean": 0.49026991868287656,
+                "n": 3,
+                "sample_stddev": 0.011048308968139174,
+                "sum": 1.4708097560486297
+              },
+              "fibo": {
+                "mean": 0.4928468041202641,
+                "n": 3,
+                "sample_stddev": 0.008683389114070126,
+                "sum": 1.4785404123607924
+              },
+              "mysql": {
+                "mean": 0.4062596064166495,
+                "n": 3,
+                "sample_stddev": 0.008259050390188512,
+                "sum": 1.2187788192499485
+              },
+              "sysbench": {
+                "mean": 0.08401031226622709,
+                "n": 3,
+                "sample_stddev": 0.002805192398708029,
+                "sum": 0.25203093679868127
+              }
+            }
+          }
+        },
+        "performance": {
+          "fibo_total_residency_s": {
+            "mean": 20.67317533333351,
+            "n": 3,
+            "sample_stddev": 0.20230156287235482,
+            "sum": 62.01952600000053
+          },
+          "fibo_wall_s": {
+            "mean": 34.816543139333334,
+            "n": 3,
+            "sample_stddev": 0.39772238430246143,
+            "sum": 104.449629418
+          },
+          "latency_avg_ms": {
+            "mean": 232.26666666666665,
+            "n": 3,
+            "sample_stddev": 4.037280437786478,
+            "sum": 696.8
+          },
+          "sysbench_total_s": {
+            "mean": 29.07626666666667,
+            "n": 3,
+            "sample_stddev": 0.5120890677736953,
+            "sum": 87.2288
+          },
+          "transactions_per_s": {
+            "mean": 343.98333333333335,
+            "n": 3,
+            "sample_stddev": 6.070669924590977,
+            "sum": 1031.95
+          }
+        },
+        "sysbench_only_tail_after_fibo_s": {
+          "mean": 1.5877533056666664,
+          "n": 3,
+          "sample_stddev": 0.15311079256391483,
+          "sum": 4.763259916999999
+        }
+      }
+    },
+    {
+      "binary_evidence": {
+        "independently_hashed_exported_binary": null,
+        "independently_hashed_exported_source": "9408468be9e56b3a5d4493c62dfdb37c2a5baea52ad91a366c37309cc6ce22f8",
+        "recorded_binary_sha256": "435e873f193616fa5695c5db06a36951ad912be6a17f96624e61d971092c6fa4",
+        "recorded_source_sha256": "9408468be9e56b3a5d4493c62dfdb37c2a5baea52ad91a366c37309cc6ce22f8"
+      },
+      "boot_command_line": "root=PARTUUID=94b4eafe-4fc5-4e08-b832-d023be514ab9 ro console=ttyS0,115200n8",
+      "controller_affinity": [
+        1
+      ],
+      "cpu_identity": [
+        {
+          "apicid": "0",
+          "core id": "0",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "0",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "0",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        },
+        {
+          "apicid": "1",
+          "core id": "1",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "1",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "1",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        },
+        {
+          "apicid": "2",
+          "core id": "2",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "2",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "2",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        },
+        {
+          "apicid": "3",
+          "core id": "3",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "3",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "3",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        }
+      ],
+      "directory": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\ule-main",
+      "normalized_config_sha256": "7a0d66b2b90dd8dcfd7ac3727c546a48b1c71c15b5f5cb6f4932d19a9334fce9",
+      "os_release": "NAME=\"Ubuntu\"\nVERSION=\"18.04.6 LTS (Bionic Beaver)\"\nID=ubuntu\nID_LIKE=debian\nPRETTY_NAME=\"Ubuntu 18.04.6 LTS\"\nVERSION_ID=\"18.04\"\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nVERSION_CODENAME=bionic\nUBUNTU_CODENAME=bionic\n",
+      "parameters": {
+        "accounting": "trace",
+        "cpu": 0,
+        "events": 10000,
+        "fibo_n": 40,
+        "fibo_repeats": 100,
+        "interval": 0.1,
+        "lead_seconds": 7.0,
+        "lua": "/usr/share/sysbench/oltp_read_write.lua",
+        "output": "/home/researcher/paper02/results/ule-main",
+        "runs": 3,
+        "scheduler": "ule",
+        "seed": 1,
+        "setup_timeout": 600,
+        "smoke": false,
+        "status": "configured",
+        "table_size": 10000,
+        "threads": 80,
+        "timeout": 1800
+      },
+      "role": "ule80",
+      "runs": [
+        {
+          "all_checks_passed": true,
+          "counts": {
+            "ignored_errors": 741,
+            "reconnects": 0,
+            "sql_other": 20741,
+            "sql_read": 150374,
+            "sql_total": 212193,
+            "sql_write": 41078,
+            "transactions": 10000
+          },
+          "fibo_checksum": 10233415500,
+          "fixed_windows": {
+            "first_15s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 22.011177200000006,
+              "exit_margin_s": 6.853614797999995,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 28.864791998,
+              "requested_seconds": 15,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 14.920277275294538,
+                "fibo": 0.05847844912078326,
+                "mysql": 12.44761442362852,
+                "sysbench": 2.4726628516660183
+              },
+              "residency_share": {
+                "database": 0.9946851516863026,
+                "fibo": 0.003898563274718884,
+                "mysql": 0.8298409615752347,
+                "sysbench": 0.16484419011106788
+              },
+              "start_elapsed_s": 7.011177200000006,
+              "status": "valid"
+            },
+            "first_20s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 27.011177200000006,
+              "exit_margin_s": 1.8536147979999953,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 28.864791998,
+              "requested_seconds": 20,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 19.87221329908637,
+                "fibo": 0.09955344912077546,
+                "mysql": 16.65358023997577,
+                "sysbench": 3.2186330591105987
+              },
+              "residency_share": {
+                "database": 0.9936106649543184,
+                "fibo": 0.004977672456038773,
+                "mysql": 0.8326790119987886,
+                "sysbench": 0.16093165295552994
+              },
+              "start_elapsed_s": 7.011177200000006,
+              "status": "valid"
+            }
+          },
+          "mysql_effective_options": {
+            "--innodb-buffer-pool-size": "128M",
+            "--innodb-log-file-size": "16M",
+            "--max-connections": "112",
+            "--no-defaults": true,
+            "--performance-schema": "OFF",
+            "--skip-networking": true,
+            "--user": "root"
+          },
+          "performance": {
+            "fibo_total_residency_s": 21.085372999999862,
+            "fibo_wall_s": 42.823928031,
+            "latency_avg_ms": 172.31,
+            "sysbench_total_s": 21.5853,
+            "transactions_per_s": 463.26
+          },
+          "raw_trace_content_independently_reparsed": false,
+          "returncodes": {
+            "fibo": 0,
+            "sysbench": 0
+          },
+          "run": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\ule-main\\ULE_r01",
+          "status": "completed",
+          "sysbench_only_tail_after_fibo_s": 0.0,
+          "trace_fork_events": 303,
+          "trace_loss_counters": {
+            "commit overrun": 0,
+            "dropped events": 0,
+            "overrun": 0
+          },
+          "trace_stats": {
+            "bytes": "41465016",
+            "commit overrun": "0",
+            "dropped events": "0",
+            "entries": "609840",
+            "now ts": "118.615469",
+            "oldest event ts": "74.644783",
+            "overrun": "0",
+            "read events": "0"
+          },
+          "trace_switch_events": 608994
+        },
+        {
+          "all_checks_passed": true,
+          "counts": {
+            "ignored_errors": 740,
+            "reconnects": 0,
+            "sql_other": 20740,
+            "sql_read": 150360,
+            "sql_total": 212148,
+            "sql_write": 41048,
+            "transactions": 10000
+          },
+          "fibo_checksum": 10233415500,
+          "fixed_windows": {
+            "first_15s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 22.01799530800001,
+              "exit_margin_s": 6.156458446999977,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 28.174453754999988,
+              "requested_seconds": 15,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 14.798090167828052,
+                "fibo": 0.1820994575929369,
+                "mysql": 12.33708405384926,
+                "sysbench": 2.461006113978792
+              },
+              "residency_share": {
+                "database": 0.9865393445218701,
+                "fibo": 0.012139963839529125,
+                "mysql": 0.8224722702566173,
+                "sysbench": 0.1640670742652528
+              },
+              "start_elapsed_s": 7.01799530800001,
+              "status": "valid"
+            },
+            "first_20s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 27.01799530800001,
+              "exit_margin_s": 1.1564584469999772,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 28.174453754999988,
+              "requested_seconds": 20,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 19.670018106279993,
+                "fibo": 0.3036154575929224,
+                "mysql": 16.464786996392277,
+                "sysbench": 3.205231109887715
+              },
+              "residency_share": {
+                "database": 0.9835009053139997,
+                "fibo": 0.01518077287964612,
+                "mysql": 0.8232393498196139,
+                "sysbench": 0.16026155549438575
+              },
+              "start_elapsed_s": 7.01799530800001,
+              "status": "valid"
+            }
+          },
+          "mysql_effective_options": {
+            "--innodb-buffer-pool-size": "128M",
+            "--innodb-log-file-size": "16M",
+            "--max-connections": "112",
+            "--no-defaults": true,
+            "--performance-schema": "OFF",
+            "--skip-networking": true,
+            "--user": "root"
+          },
+          "performance": {
+            "fibo_total_residency_s": 20.97169199999992,
+            "fibo_wall_s": 41.774744388,
+            "latency_avg_ms": 167.24,
+            "sysbench_total_s": 20.9832,
+            "transactions_per_s": 476.55
+          },
+          "raw_trace_content_independently_reparsed": false,
+          "returncodes": {
+            "fibo": 0,
+            "sysbench": 0
+          },
+          "run": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\ule-main\\ULE_r02",
+          "status": "completed",
+          "sysbench_only_tail_after_fibo_s": 0.0,
+          "trace_fork_events": 339,
+          "trace_loss_counters": {
+            "commit overrun": 0,
+            "dropped events": 0,
+            "overrun": 0
+          },
+          "trace_stats": {
+            "bytes": "40912040",
+            "commit overrun": "0",
+            "dropped events": "0",
+            "entries": "601768",
+            "now ts": "168.848549",
+            "oldest event ts": "126.038637",
+            "overrun": "0",
+            "read events": "0"
+          },
+          "trace_switch_events": 600814
+        },
+        {
+          "all_checks_passed": true,
+          "counts": {
+            "ignored_errors": 804,
+            "reconnects": 0,
+            "sql_other": 20804,
+            "sql_read": 151256,
+            "sql_total": 213234,
+            "sql_write": 41174,
+            "transactions": 10000
+          },
+          "fibo_checksum": 10233415500,
+          "fixed_windows": {
+            "first_15s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 22.010176521000005,
+              "exit_margin_s": 6.342794345000016,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 28.35297086600002,
+              "requested_seconds": 15,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 14.767418432138372,
+                "fibo": 0.21141909115227175,
+                "mysql": 12.329085326743023,
+                "sysbench": 2.43833310539535
+              },
+              "residency_share": {
+                "database": 0.9844945621425581,
+                "fibo": 0.014094606076818117,
+                "mysql": 0.8219390217828682,
+                "sysbench": 0.16255554035969
+              },
+              "start_elapsed_s": 7.010176521000005,
+              "status": "valid"
+            },
+            "first_20s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 27.010176521000005,
+              "exit_margin_s": 1.3427943450000157,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 28.35297086600002,
+              "requested_seconds": 20,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 19.622715843346747,
+                "fibo": 0.34811509115230077,
+                "mysql": 16.436065682971382,
+                "sysbench": 3.1866501603753656
+              },
+              "residency_share": {
+                "database": 0.9811357921673374,
+                "fibo": 0.01740575455761504,
+                "mysql": 0.8218032841485691,
+                "sysbench": 0.15933250801876828
+              },
+              "start_elapsed_s": 7.010176521000005,
+              "status": "valid"
+            }
+          },
+          "mysql_effective_options": {
+            "--innodb-buffer-pool-size": "128M",
+            "--innodb-log-file-size": "16M",
+            "--max-connections": "112",
+            "--no-defaults": true,
+            "--performance-schema": "OFF",
+            "--skip-networking": true,
+            "--user": "root"
+          },
+          "performance": {
+            "fibo_total_residency_s": 20.949854000000244,
+            "fibo_wall_s": 41.884847547,
+            "latency_avg_ms": 168.54,
+            "sysbench_total_s": 21.1558,
+            "transactions_per_s": 472.66
+          },
+          "raw_trace_content_independently_reparsed": false,
+          "returncodes": {
+            "fibo": 0,
+            "sysbench": 0
+          },
+          "run": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\ule-main\\ULE_r03",
+          "status": "completed",
+          "sysbench_only_tail_after_fibo_s": 0.0,
+          "trace_fork_events": 339,
+          "trace_loss_counters": {
+            "commit overrun": 0,
+            "dropped events": 0,
+            "overrun": 0
+          },
+          "trace_stats": {
+            "bytes": "41103248",
+            "commit overrun": "0",
+            "dropped events": "0",
+            "entries": "604567",
+            "now ts": "219.470459",
+            "oldest event ts": "176.493639",
+            "overrun": "0",
+            "read events": "0"
+          },
+          "trace_switch_events": 603613
+        }
+      ],
+      "software_versions": {
+        "gcc": "gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0\nCopyright (C) 2017 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "mysql": "/usr/bin/mysql  Ver 14.14 Distrib 5.7.42, for Linux (x86_64) using  EditLine wrapper",
+        "mysqladmin": "/usr/bin/mysqladmin  Ver 8.42 Distrib 5.7.42, for Linux on x86_64",
+        "mysqld": "/usr/sbin/mysqld  Ver 5.7.42-0ubuntu0.18.04.1 for Linux on x86_64 ((Ubuntu))",
+        "sysbench": "sysbench 1.0.11"
+      },
+      "status": "passed",
+      "summary": {
+        "counts": {
+          "ignored_errors": {
+            "mean": 761.6666666666666,
+            "n": 3,
+            "sample_stddev": 36.665151483845435,
+            "sum": 2285
+          },
+          "reconnects": {
+            "mean": 0.0,
+            "n": 3,
+            "sample_stddev": 0.0,
+            "sum": 0
+          },
+          "sql_other": {
+            "mean": 20761.666666666668,
+            "n": 3,
+            "sample_stddev": 36.66515148384544,
+            "sum": 62285
+          },
+          "sql_read": {
+            "mean": 150663.33333333334,
+            "n": 3,
+            "sample_stddev": 513.3121207738362,
+            "sum": 451990
+          },
+          "sql_total": {
+            "mean": 212525.0,
+            "n": 3,
+            "sample_stddev": 614.4241206202764,
+            "sum": 637575
+          },
+          "sql_write": {
+            "mean": 41100.0,
+            "n": 3,
+            "sample_stddev": 65.81793068761733,
+            "sum": 123300
+          },
+          "transactions": {
+            "mean": 10000.0,
+            "n": 3,
+            "sample_stddev": 0.0,
+            "sum": 30000
+          }
+        },
+        "fixed_windows": {
+          "first_15s": {
+            "n_fully_alive_runs": 3,
+            "residency_seconds": {
+              "database": {
+                "mean": 14.828595291753652,
+                "n": 3,
+                "sample_stddev": 0.08086642332913922,
+                "sum": 44.48578587526096
+              },
+              "fibo": {
+                "mean": 0.15066566595533062,
+                "n": 3,
+                "sample_stddev": 0.08117125377119852,
+                "sum": 0.4519969978659919
+              },
+              "mysql": {
+                "mean": 12.371261268073601,
+                "n": 3,
+                "sample_stddev": 0.06624460869554057,
+                "sum": 37.1137838042208
+              },
+              "sysbench": {
+                "mean": 2.4573340236800534,
+                "n": 3,
+                "sample_stddev": 0.017456977261934147,
+                "sum": 7.372002071040161
+              }
+            },
+            "residency_share": {
+              "database": {
+                "mean": 0.9885730194502437,
+                "n": 3,
+                "sample_stddev": 0.005391094888609315,
+                "sum": 2.965719058350731
+              },
+              "fibo": {
+                "mean": 0.010044377730355375,
+                "n": 3,
+                "sample_stddev": 0.005411416918079902,
+                "sum": 0.030133133191066128
+              },
+              "mysql": {
+                "mean": 0.8247507512049067,
+                "n": 3,
+                "sample_stddev": 0.0044163072463693906,
+                "sum": 2.4742522536147202
+              },
+              "sysbench": {
+                "mean": 0.16382226824533688,
+                "n": 3,
+                "sample_stddev": 0.001163798484128936,
+                "sum": 0.4914668047360107
+              }
+            }
+          },
+          "first_20s": {
+            "n_fully_alive_runs": 3,
+            "residency_seconds": {
+              "database": {
+                "mean": 19.721649082904367,
+                "n": 3,
+                "sample_stddev": 0.132520049107772,
+                "sum": 59.164947248713105
+              },
+              "fibo": {
+                "mean": 0.2504279992886662,
+                "n": 3,
+                "sample_stddev": 0.13254207544399732,
+                "sum": 0.7512839978659986
+              },
+              "mysql": {
+                "mean": 16.518144306446477,
+                "n": 3,
+                "sample_stddev": 0.1181668207635665,
+                "sum": 49.55443291933943
+              },
+              "sysbench": {
+                "mean": 3.2035047764578928,
+                "n": 3,
+                "sample_stddev": 0.016061183742496495,
+                "sum": 9.610514329373679
+              }
+            },
+            "residency_share": {
+              "database": {
+                "mean": 0.9860824541452184,
+                "n": 3,
+                "sample_stddev": 0.006626002455388552,
+                "sum": 2.9582473624356553
+              },
+              "fibo": {
+                "mean": 0.012521399964433312,
+                "n": 3,
+                "sample_stddev": 0.006627103772199866,
+                "sum": 0.037564199893299934
+              },
+              "mysql": {
+                "mean": 0.8259072153223238,
+                "n": 3,
+                "sample_stddev": 0.005908341038178352,
+                "sum": 2.4777216459669713
+              },
+              "sysbench": {
+                "mean": 0.16017523882289467,
+                "n": 3,
+                "sample_stddev": 0.0008030591871248308,
+                "sum": 0.48052571646868397
+              }
+            }
+          }
+        },
+        "performance": {
+          "fibo_total_residency_s": {
+            "mean": 21.00230633333334,
+            "n": 3,
+            "sample_stddev": 0.07276178869648252,
+            "sum": 63.006919000000025
+          },
+          "fibo_wall_s": {
+            "mean": 42.161173322,
+            "n": 3,
+            "sample_stddev": 0.5765965050463807,
+            "sum": 126.483519966
+          },
+          "latency_avg_ms": {
+            "mean": 169.36333333333334,
+            "n": 3,
+            "sample_stddev": 2.6333691980680047,
+            "sum": 508.09000000000003
+          },
+          "sysbench_total_s": {
+            "mean": 21.241433333333333,
+            "n": 3,
+            "sample_stddev": 0.31004984007951597,
+            "sum": 63.7243
+          },
+          "transactions_per_s": {
+            "mean": 470.8233333333333,
+            "n": 3,
+            "sample_stddev": 6.83271785846112,
+            "sum": 1412.47
+          }
+        },
+        "sysbench_only_tail_after_fibo_s": {
+          "mean": 0.0,
+          "n": 3,
+          "sample_stddev": 0.0,
+          "sum": 0.0
+        }
+      }
+    },
+    {
+      "binary_evidence": {
+        "independently_hashed_exported_binary": null,
+        "independently_hashed_exported_source": "9408468be9e56b3a5d4493c62dfdb37c2a5baea52ad91a366c37309cc6ce22f8",
+        "recorded_binary_sha256": "435e873f193616fa5695c5db06a36951ad912be6a17f96624e61d971092c6fa4",
+        "recorded_source_sha256": "9408468be9e56b3a5d4493c62dfdb37c2a5baea52ad91a366c37309cc6ce22f8"
+      },
+      "boot_command_line": "root=PARTUUID=94b4eafe-4fc5-4e08-b832-d023be514ab9 ro console=ttyS0,115200n8",
+      "controller_affinity": [
+        1
+      ],
+      "cpu_identity": [
+        {
+          "apicid": "0",
+          "core id": "0",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "0",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "0",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        },
+        {
+          "apicid": "1",
+          "core id": "1",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "1",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "1",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        },
+        {
+          "apicid": "2",
+          "core id": "2",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "2",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "2",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        },
+        {
+          "apicid": "3",
+          "core id": "3",
+          "cpu cores": "4",
+          "cpu family": "6",
+          "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx lm constant_tsc rep_good nopl xtopology eagerfpu pni ssse3 cx16 sse4_1 sse4_2 x2apic popcnt hypervisor lahf_lm",
+          "initial apicid": "3",
+          "model": "26",
+          "model name": "Intel Core i7 9xx (Nehalem Class Core i7)",
+          "physical id": "0",
+          "processor": "3",
+          "siblings": "4",
+          "vendor_id": "GenuineIntel"
+        }
+      ],
+      "directory": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\ule-extension40-fixedlimit",
+      "normalized_config_sha256": "7a0d66b2b90dd8dcfd7ac3727c546a48b1c71c15b5f5cb6f4932d19a9334fce9",
+      "os_release": "NAME=\"Ubuntu\"\nVERSION=\"18.04.6 LTS (Bionic Beaver)\"\nID=ubuntu\nID_LIKE=debian\nPRETTY_NAME=\"Ubuntu 18.04.6 LTS\"\nVERSION_ID=\"18.04\"\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nVERSION_CODENAME=bionic\nUBUNTU_CODENAME=bionic\n",
+      "parameters": {
+        "accounting": "trace",
+        "cpu": 0,
+        "events": 10000,
+        "fibo_n": 40,
+        "fibo_repeats": 100,
+        "interval": 0.1,
+        "lead_seconds": 7.0,
+        "lua": "/usr/share/sysbench/oltp_read_write.lua",
+        "output": "/home/researcher/paper02/results/ule-extension40-fixedlimit",
+        "runs": 3,
+        "scheduler": "ule",
+        "seed": 1,
+        "setup_timeout": 600,
+        "smoke": false,
+        "status": "configured",
+        "table_size": 10000,
+        "threads": 40,
+        "timeout": 1800
+      },
+      "role": "ule40",
+      "runs": [
+        {
+          "all_checks_passed": true,
+          "counts": {
+            "ignored_errors": 29,
+            "reconnects": 0,
+            "sql_other": 20029,
+            "sql_read": 140406,
+            "sql_total": 200479,
+            "sql_write": 40044,
+            "transactions": 10000
+          },
+          "fibo_checksum": 10233415500,
+          "fixed_windows": {
+            "first_15s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 22.015537700000003,
+              "exit_margin_s": 2.900933100000003,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 24.916470800000006,
+              "requested_seconds": 15,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 14.8435311321564,
+                "fibo": 0.1327831537467974,
+                "mysql": 12.523852895127167,
+                "sysbench": 2.3196782370292337
+              },
+              "residency_share": {
+                "database": 0.98956874214376,
+                "fibo": 0.008852210249786493,
+                "mysql": 0.8349235263418111,
+                "sysbench": 0.15464521580194893
+              },
+              "start_elapsed_s": 7.015537700000003,
+              "status": "valid"
+            }
+          },
+          "mysql_effective_options": {
+            "--innodb-buffer-pool-size": "128M",
+            "--innodb-log-file-size": "16M",
+            "--max-connections": "112",
+            "--no-defaults": true,
+            "--performance-schema": "OFF",
+            "--skip-networking": true,
+            "--user": "root"
+          },
+          "performance": {
+            "fibo_total_residency_s": 21.62525400000012,
+            "fibo_wall_s": 39.3791181,
+            "latency_avg_ms": 70.84,
+            "sysbench_total_s": 17.7419,
+            "transactions_per_s": 563.59
+          },
+          "raw_trace_content_independently_reparsed": false,
+          "returncodes": {
+            "fibo": 0,
+            "sysbench": 0
+          },
+          "run": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\ule-extension40-fixedlimit\\ULE_r01",
+          "status": "completed",
+          "sysbench_only_tail_after_fibo_s": 0.0,
+          "trace_fork_events": 157,
+          "trace_loss_counters": {
+            "commit overrun": 0,
+            "dropped events": 0,
+            "overrun": 0
+          },
+          "trace_stats": {
+            "bytes": "37204688",
+            "commit overrun": "0",
+            "dropped events": "0",
+            "entries": "547146",
+            "now ts": "95.077690",
+            "oldest event ts": "54.662208",
+            "overrun": "0",
+            "read events": "0"
+          },
+          "trace_switch_events": 546738
+        },
+        {
+          "all_checks_passed": true,
+          "counts": {
+            "ignored_errors": 22,
+            "reconnects": 0,
+            "sql_other": 20022,
+            "sql_read": 140308,
+            "sql_total": 200363,
+            "sql_write": 40033,
+            "transactions": 10000
+          },
+          "fibo_checksum": 10233415500,
+          "fixed_windows": {
+            "first_15s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 22.01303607,
+              "exit_margin_s": 1.984372300000004,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 23.997408370000002,
+              "requested_seconds": 15,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 14.701859585916022,
+                "fibo": 0.27654670605132203,
+                "mysql": 12.396018561731916,
+                "sysbench": 2.3058410241841063
+              },
+              "residency_share": {
+                "database": 0.9801239723944015,
+                "fibo": 0.018436447070088135,
+                "mysql": 0.8264012374487943,
+                "sysbench": 0.1537227349456071
+              },
+              "start_elapsed_s": 7.013036069999998,
+              "status": "valid"
+            }
+          },
+          "mysql_effective_options": {
+            "--innodb-buffer-pool-size": "128M",
+            "--innodb-log-file-size": "16M",
+            "--max-connections": "112",
+            "--no-defaults": true,
+            "--performance-schema": "OFF",
+            "--skip-networking": true,
+            "--user": "root"
+          },
+          "performance": {
+            "fibo_total_residency_s": 20.88254000000009,
+            "fibo_wall_s": 37.590823986,
+            "latency_avg_ms": 67.42,
+            "sysbench_total_s": 16.8867,
+            "transactions_per_s": 592.12
+          },
+          "raw_trace_content_independently_reparsed": false,
+          "returncodes": {
+            "fibo": 0,
+            "sysbench": 0
+          },
+          "run": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\ule-extension40-fixedlimit\\ULE_r02",
+          "status": "completed",
+          "sysbench_only_tail_after_fibo_s": 0.0,
+          "trace_fork_events": 170,
+          "trace_loss_counters": {
+            "commit overrun": 0,
+            "dropped events": 0,
+            "overrun": 0
+          },
+          "trace_stats": {
+            "bytes": "36839520",
+            "commit overrun": "0",
+            "dropped events": "0",
+            "entries": "541785",
+            "now ts": "141.547640",
+            "oldest event ts": "102.936086",
+            "overrun": "0",
+            "read events": "0"
+          },
+          "trace_switch_events": 541338
+        },
+        {
+          "all_checks_passed": true,
+          "counts": {
+            "ignored_errors": 24,
+            "reconnects": 0,
+            "sql_other": 20024,
+            "sql_read": 140336,
+            "sql_total": 200393,
+            "sql_write": 40033,
+            "transactions": 10000
+          },
+          "fibo_checksum": 10233415500,
+          "fixed_windows": {
+            "first_15s": {
+              "both_alive_by_recorded_lifetimes": true,
+              "boundary_method": "piecewise_linear_interpolation",
+              "end_elapsed_s": 22.018600069,
+              "exit_margin_s": 1.9887982140000133,
+              "lifetime_evidence": "run.json observed lifetimes; exits have polling uncertainty",
+              "recorded_earliest_exit_s": 24.007398283000015,
+              "requested_seconds": 15,
+              "required_exit_margin_s": 0.2,
+              "residency_seconds": {
+                "database": 14.831015244233676,
+                "fibo": 0.1441964182954969,
+                "mysql": 12.501637311089777,
+                "sysbench": 2.3293779331438986
+              },
+              "residency_share": {
+                "database": 0.9887343496155784,
+                "fibo": 0.009613094553033127,
+                "mysql": 0.8334424874059851,
+                "sysbench": 0.15529186220959323
+              },
+              "start_elapsed_s": 7.018600069000001,
+              "status": "valid"
+            }
+          },
+          "mysql_effective_options": {
+            "--innodb-buffer-pool-size": "128M",
+            "--innodb-log-file-size": "16M",
+            "--max-connections": "112",
+            "--no-defaults": true,
+            "--performance-schema": "OFF",
+            "--skip-networking": true,
+            "--user": "root"
+          },
+          "performance": {
+            "fibo_total_residency_s": 21.00658000000061,
+            "fibo_wall_s": 37.678112,
+            "latency_avg_ms": 67.15,
+            "sysbench_total_s": 16.8425,
+            "transactions_per_s": 593.7
+          },
+          "raw_trace_content_independently_reparsed": false,
+          "returncodes": {
+            "fibo": 0,
+            "sysbench": 0
+          },
+          "run": "C:\\Users\\16613\\Documents\\os_groupwork\\paper02_scheduler\\results\\ule-extension40-fixedlimit\\ULE_r03",
+          "status": "completed",
+          "sysbench_only_tail_after_fibo_s": 0.0,
+          "trace_fork_events": 179,
+          "trace_loss_counters": {
+            "commit overrun": 0,
+            "dropped events": 0,
+            "overrun": 0
+          },
+          "trace_stats": {
+            "bytes": "36699448",
+            "commit overrun": "0",
+            "dropped events": "0",
+            "entries": "539713",
+            "now ts": "187.830654",
+            "oldest event ts": "149.348575",
+            "overrun": "0",
+            "read events": "0"
+          },
+          "trace_switch_events": 539239
+        }
+      ],
+      "software_versions": {
+        "gcc": "gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0\nCopyright (C) 2017 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "mysql": "/usr/bin/mysql  Ver 14.14 Distrib 5.7.42, for Linux (x86_64) using  EditLine wrapper",
+        "mysqladmin": "/usr/bin/mysqladmin  Ver 8.42 Distrib 5.7.42, for Linux on x86_64",
+        "mysqld": "/usr/sbin/mysqld  Ver 5.7.42-0ubuntu0.18.04.1 for Linux on x86_64 ((Ubuntu))",
+        "sysbench": "sysbench 1.0.11"
+      },
+      "status": "passed",
+      "summary": {
+        "counts": {
+          "ignored_errors": {
+            "mean": 25.0,
+            "n": 3,
+            "sample_stddev": 3.605551275463989,
+            "sum": 75
+          },
+          "reconnects": {
+            "mean": 0.0,
+            "n": 3,
+            "sample_stddev": 0.0,
+            "sum": 0
+          },
+          "sql_other": {
+            "mean": 20025.0,
+            "n": 3,
+            "sample_stddev": 3.605551275463989,
+            "sum": 60075
+          },
+          "sql_read": {
+            "mean": 140350.0,
+            "n": 3,
+            "sample_stddev": 50.47771785649585,
+            "sum": 421050
+          },
+          "sql_total": {
+            "mean": 200411.66666666666,
+            "n": 3,
+            "sample_stddev": 60.210741012989814,
+            "sum": 601235
+          },
+          "sql_write": {
+            "mean": 40036.666666666664,
+            "n": 3,
+            "sample_stddev": 6.350852961085883,
+            "sum": 120110
+          },
+          "transactions": {
+            "mean": 10000.0,
+            "n": 3,
+            "sample_stddev": 0.0,
+            "sum": 30000
+          }
+        },
+        "fixed_windows": {
+          "first_15s": {
+            "n_fully_alive_runs": 3,
+            "residency_seconds": {
+              "database": {
+                "mean": 14.792135320768699,
+                "n": 3,
+                "sample_stddev": 0.07843113597300949,
+                "sum": 44.376405962306094
+              },
+              "fibo": {
+                "mean": 0.18450875936453878,
+                "n": 3,
+                "sample_stddev": 0.07991122183181795,
+                "sum": 0.5535262780936163
+              },
+              "mysql": {
+                "mean": 12.473836255982953,
+                "n": 3,
+                "sample_stddev": 0.06830137771261664,
+                "sum": 37.42150876794886
+              },
+              "sysbench": {
+                "mean": 2.318299064785746,
+                "n": 3,
+                "sample_stddev": 0.011828909835791834,
+                "sum": 6.954897194357239
+              }
+            },
+            "residency_share": {
+              "database": {
+                "mean": 0.9861423547179133,
+                "n": 3,
+                "sample_stddev": 0.005228742398200606,
+                "sum": 2.95842706415374
+              },
+              "fibo": {
+                "mean": 0.012300583957635919,
+                "n": 3,
+                "sample_stddev": 0.005327414788787863,
+                "sum": 0.036901751872907756
+              },
+              "mysql": {
+                "mean": 0.8315890837321969,
+                "n": 3,
+                "sample_stddev": 0.004553425180841135,
+                "sum": 2.4947672511965906
+              },
+              "sysbench": {
+                "mean": 0.15455327098571642,
+                "n": 3,
+                "sample_stddev": 0.0007885939890527833,
+                "sum": 0.46365981295714925
+              }
+            }
+          }
+        },
+        "performance": {
+          "fibo_total_residency_s": {
+            "mean": 21.171458000000275,
+            "n": 3,
+            "sample_stddev": 0.3978625235077149,
+            "sum": 63.51437400000082
+          },
+          "fibo_wall_s": {
+            "mean": 38.21601802866667,
+            "n": 3,
+            "sample_stddev": 1.0082192873074398,
+            "sum": 114.648054086
+          },
+          "latency_avg_ms": {
+            "mean": 68.47000000000001,
+            "n": 3,
+            "sample_stddev": 2.0569151659706333,
+            "sum": 205.41000000000003
+          },
+          "sysbench_total_s": {
+            "mean": 17.157033333333334,
+            "n": 3,
+            "sample_stddev": 0.5069912951257973,
+            "sum": 51.47110000000001
+          },
+          "transactions_per_s": {
+            "mean": 583.1366666666667,
+            "n": 3,
+            "sample_stddev": 16.94633392015315,
+            "sum": 1749.41
+          }
+        },
+        "sysbench_only_tail_after_fibo_s": {
+          "mean": 0.0,
+          "n": 3,
+          "sample_stddev": 0.0,
+          "sum": 0.0
+        }
+      }
+    }
+  ],
+  "expected_mysql_max_connections": 112,
+  "issues": [],
+  "limitations": [
+    "Read-only audit; missing datasets or runs are never synthesized.",
+    "Raw trace files are checked for existence but are not reread; integrity counters come from retained trace statistics.",
+    "Binary identity uses build-time hashes unless an exported executable is present for independent hashing.",
+    "Trace durations are scheduled residency, including interrupts and possible guest descheduling, not exact process CPU accounting.",
+    "Fixed windows are never clipped; all must fit both recorded lifetimes with at least two sampling intervals of exit margin.",
+    "Observed exit timestamps have polling uncertainty; CSV boundaries use linear interpolation at the saved sampling resolution.",
+    "Ignored/retried errors are reported without inferring their specific database error type.",
+    "Whole-run Sysbench throughput can include a Fibo-free tail in CFS; fixed-window residency is a separate measure."
+  ],
+  "primary_completed_run_count": 9,
+  "status": "passed"
+}

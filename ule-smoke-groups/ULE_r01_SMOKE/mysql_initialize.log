@@ -1,0 +1,9 @@
+2026-10-11T14:54:49.539071Z 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2026-10-11T14:54:50.100287Z 0 [Warning] InnoDB: New log files created, LSN=45790
+2026-10-11T14:54:50.186444Z 0 [Warning] InnoDB: Creating foreign key constraint system tables.
+2026-10-11T14:54:50.255252Z 0 [Warning] No existing UUID has been found, so we assume that this is the first time that this server has been started. Generating a new UUID: b58dcafb-c583-11f1-8278-525400123456.
+2026-10-11T14:54:50.259511Z 0 [Warning] Gtid table is not ready to be used. Table 'mysql.gtid_executed' cannot be opened.
+2026-10-11T14:54:50.411464Z 0 [Warning] A deprecated TLS version TLSv1 is enabled. Please use TLSv1.2 or higher.
+2026-10-11T14:54:50.411475Z 0 [Warning] A deprecated TLS version TLSv1.1 is enabled. Please use TLSv1.2 or higher.
+2026-10-11T14:54:50.411848Z 0 [Warning] CA certificate ca.pem is self signed.
+2026-10-11T14:54:50.533432Z 1 [Warning] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.

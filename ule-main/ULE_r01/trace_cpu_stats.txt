@@ -1,0 +1,8 @@
+entries: 609840
+overrun: 0
+commit overrun: 0
+bytes: 41465016
+oldest event ts:    74.644783
+now ts:   118.615469
+dropped events: 0
+read events: 0
