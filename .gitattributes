@@ -11,3 +11,4 @@
 # Preserve measured evidence bytes across Windows and Linux checkouts.
 /results/** -text -whitespace
 /evidence/kernel-configs/** -text -whitespace
+/evidence/history/** -text -whitespace

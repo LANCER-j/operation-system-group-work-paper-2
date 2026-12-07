@@ -10,6 +10,8 @@
 
 2026-12-07 署名更正：已确认 `nniunniu` 为蒋颜懋，贡献说明及发布附件中的报告已更新。此次更正作为后续提交记录；`v1.0` 标签保留首次发布时的提交，实验数据与结论未变。
 
+PR #3 后续合并：已解决五处冲突，保留最新实验、代码及报告的原始内容。旧贯通测试和已替代实验归入 `evidence/history/pr3/`，不计入 24 轮正式实验。报告中的 PR 状态是发布时快照，最新合并状态与逐文件处理见 [合并记录](docs/pr3-integration.md)。
+
 - [英文报告 PDF](report/EX2_Group16.pdf)：论文结论、环境偏差、论文与本组对照、均值与样本标准差、扩展、局限和贡献。
 - [v1.0 发布页及原始跟踪附件](https://github.com/LANCER-j/operation-system-group-work-paper-2/releases/tag/v1.0)。大体积跟踪不进入 Git 历史；下载与校验命令见下文。
 - [课程要求核对记录](docs/submission-requirements.md)、[成员贡献和 AI 使用](docs/contributions.md)。

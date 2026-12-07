@@ -1,0 +1,1599 @@
+{
+  "status": "passed",
+  "date": "2026-12-07",
+  "main_before_merge": "3d8b50e96f8a7f5d262f92175369d38ec971a5e7",
+  "pr_head": "c4fa7690a4d64d453bb198f137ab40620b3a7e51",
+  "incoming_files_reviewed": 283,
+  "add_add_conflicts_resolved": 5,
+  "protected_files_verified": 393,
+  "protected_scope": [
+    "results/",
+    "report/",
+    "experiment/",
+    "build/"
+  ],
+  "report_sha256": "773dd3f67b1bb9f68f2a31ddb63bdc76b57548c7b1457b9c185541507bde1cd0",
+  "archived_evidence_blob_matches": 98,
+  "offline_tests_passed": 8,
+  "formal_primary_runs_audited": 9,
+  "formal_december_runs_audited": 15,
+  "evidence_manifest": "393 files including raw archives passed SHA256 checks",
+  "sweep_statistics": "Unchanged within absolute/relative tolerance 1e-12",
+  "raw_traces_in_final_tree": 0,
+  "files_over_50mb_in_final_tree": 0,
+  "note": "Original PR commits are merge ancestry; this does not remove their existing raw-trace objects from Git history.",
+  "protected_files": {
+    "build/apply_ule_compat.py": {
+      "git_sha": "bfa07f6f6e7363c438cbcab7d2af5069fdd5d394",
+      "sha256": "dd5fd07297e2033c60818e8dcce5b06e969241556637631ddb8a5eef7d6ea11f"
+    },
+    "build/build_kernels.sh": {
+      "git_sha": "c1b0371afcee464f902b9489153f7124e3bb951b",
+      "sha256": "7436740d984789834f880dea135fe06913c97c0ad6ec9b734d9c8b658745eacf"
+    },
+    "build/make_initramfs_in_guest.sh": {
+      "git_sha": "e426eb379c896f3195d456e268787316436776d0",
+      "sha256": "0032b1753c7cf091f61f6b7ec30d5e8cd362c18d3b3d2d46ac097d8922f0466f"
+    },
+    "experiment/analyze_results.py": {
+      "git_sha": "19f5ab3d1136dff92bb523fc329a9753335f0f74",
+      "sha256": "95f83c1c387be6729e8a575148644db17793fe848723172dfd4004fc02c19e05"
+    },
+    "experiment/analyze_thread_sweep.py": {
+      "git_sha": "68b8867bdeceed60b4411641664aec753628fa7e",
+      "sha256": "dd0c33610e6a8089ccd49476e22a0a5cd11cc6def85941160d4c6b5b55894abc"
+    },
+    "experiment/audit_primary.py": {
+      "git_sha": "b107bf3913c7bb93f64c2d19fb99c31898f85dcc",
+      "sha256": "fc615737b2b01c5d41573c84845d45f8d5462b138c02eaa97f6a3a2eec8c60e7"
+    },
+    "experiment/fibo.c": {
+      "git_sha": "46a135877c09a66195e4510c7e904a6a5216f35a",
+      "sha256": "9408468be9e56b3a5d4493c62dfdb37c2a5baea52ad91a366c37309cc6ce22f8"
+    },
+    "experiment/run_experiment.py": {
+      "git_sha": "3bd0d69e439d4700ac3ecd0fb76428c6b84c139b",
+      "sha256": "83d393301f6a8bc78d43c55be0030d791934933675f922da997823c6d5c48cf5"
+    },
+    "experiment/run_experiment.sh": {
+      "git_sha": "073d0cae9788bd7fb24316e40d3134a9ccd614c0",
+      "sha256": "fa7104060df2da3fcbc0c606ac6b0aeb9320983c30d0dbbd444100647b96f705"
+    },
+    "experiment/run_thread_sweep.sh": {
+      "git_sha": "8d367a4a00d10889bd754212411441adfe01386d",
+      "sha256": "9af0b2a240bcb8b661ba2f08c19f02fb4c59f5dbfe94f83e928d983b7a37e9a9"
+    },
+    "experiment/sample_cpu.py": {
+      "git_sha": "0bc82879294e324f16686630c587e30fd6d1d71a",
+      "sha256": "059335fdae4b1d03357c903c19f177dcc269ce5a44876c1a1af7f3daf892f530"
+    },
+    "experiment/summarize.py": {
+      "git_sha": "6942085318ff479b01a2d37ea95af6e8b4096a92",
+      "sha256": "82a1031fea969fe43f4a980086431c7d4c7d03cda9ee71a7b26f1d2cd8431486"
+    },
+    "experiment/test_run_guards.py": {
+      "git_sha": "28315f03f5aff322967e0d174b1a3d6b70181a49",
+      "sha256": "d1c301bb47fddfe74611590f563b37d770496f1aaa224efd2068ccf324838379"
+    },
+    "experiment/test_sample_cpu.py": {
+      "git_sha": "f370c4a745534f3035ec5cb3f090a2daeed27ce8",
+      "sha256": "0af940e241f5b25348f3ed8ba0c051a4e637b5d82b9a11418711067520068247"
+    },
+    "experiment/trace_cpu.py": {
+      "git_sha": "0ba1b8ba872fe79e5af172ca7ed7bc53d3edaf2c",
+      "sha256": "187f35fb46df5b3fd0c0947ece864109c0b511eeb2e5ec9eac5d70f38555c6a8"
+    },
+    "report/EX2_Group16.pdf": {
+      "git_sha": "64c6f8f4f800b8371cbd9bf9cea02de7b64ac659",
+      "sha256": "773dd3f67b1bb9f68f2a31ddb63bdc76b57548c7b1457b9c185541507bde1cd0"
+    },
+    "report/build_final_report.py": {
+      "git_sha": "ba86676b8b676441a7227e022bfad07a5f9dec35",
+      "sha256": "934c83deeae18af59d8bfd79ec17b374644747db7dba0cdc5f982e2af70135f3"
+    },
+    "report/figures/captions.txt": {
+      "git_sha": "6607163e84f989854e38d609b96f8f289899d3f2",
+      "sha256": "b98931d919b7d63087d5813de87f78c61e9aed2e2e21bd0e085c4c09808c84ca"
+    },
+    "report/figures/figure_1_residency.pdf": {
+      "git_sha": "08e53228b0ec55a0251db86bf999d1218ec23930",
+      "sha256": "587d42515a6f545db0e95a141fb524880be02c2e4dd4812382e6c9f8c24d4797"
+    },
+    "report/figures/figure_1_residency.png": {
+      "git_sha": "a9fbe897b9b6c3b28ceca3efb716f5f72ab4eb50",
+      "sha256": "f648860e0efe037411e5d75bbebcc9839cf64bfc3f5a35adfa24a21041991d91"
+    },
+    "report/figures/figure_2_comparison.pdf": {
+      "git_sha": "59f89c2d80eb623a21c8ba8855fab89d4b97cc9d",
+      "sha256": "5f3f2ae6ff8ff20dd749d4606ad893cfbd440e406c1c74b3d51c2f4e4d1853ea"
+    },
+    "report/figures/figure_2_comparison.png": {
+      "git_sha": "952af9f288543c7ecd638a0cf1c14eeee4eeb0f9",
+      "sha256": "eb56eb95667d2c2c2324b147eab25a236392668fc52167c779b7bdcf0355df06"
+    },
+    "report/plot-requirements.txt": {
+      "git_sha": "30192d2bf94df8fb074e6bc6e17c74cb48ce997f",
+      "sha256": "918ac4cb329cd0a1c9099020ba8d38f87ede205943101c0f3bdeec1893cef075"
+    },
+    "report/plot_results.py": {
+      "git_sha": "42764f907d53f57115a39b5c7baca17a05a5b8fe",
+      "sha256": "242d1712362ac3f890992dc5b75a6262203b8f4560310d6d402cf07a32f042d9"
+    },
+    "report/plot_thread_sweep.py": {
+      "git_sha": "2cef03d32b33840b9f6f0e7c99aa52a8729901c4",
+      "sha256": "f9a2a4282ec10d9b32210bff64e6a23d3871c8b672f51adb41aee70dc61c4d44"
+    },
+    "report/plotting_helpers/NOTICE.txt": {
+      "git_sha": "52d3023d82879b61dc4dc42c0a721c6d5ca639fa",
+      "sha256": "9b28c3a7326daed1b9deebb79945761b41d07849494a5934790e252425b1bd1a"
+    },
+    "report/plotting_helpers/ssci_style.py": {
+      "git_sha": "624004465173875e4a644cf594977ec2a0182245",
+      "sha256": "0ce1fab4c8f36ac6c9f2e0eab3000b249875878a2da2fc0544688c9812e28e56"
+    },
+    "report/requirements.txt": {
+      "git_sha": "9df4305778bced506b433d1e9ca0e0e56770f99f",
+      "sha256": "054e7483ed0899a13425d3ff89d0ae162290c88989825c77d22174ceb36f33f1"
+    },
+    "results/analysis.json": {
+      "git_sha": "51a54ca7032e953b2586d7a33c1a085f08d536ee",
+      "sha256": "28c360e9b5f5b7602cfcf5bc1b588f844a6e422a9e458d05eab2fb95f2d241fd"
+    },
+    "results/cfs-main/CFS_r01/cpu_samples.csv": {
+      "git_sha": "75c956fa863560f8d4bbc8fb8aa11250a5aa7495",
+      "sha256": "aadb4004cf1bd50022e4bad67470707d6f6a2fb7b5aecc1e38a4e7e396262b82"
+    },
+    "results/cfs-main/CFS_r01/fibo.json": {
+      "git_sha": "37357dc672fde7ab021cb49d47d4cf5424a95ed3",
+      "sha256": "1187b4976070a5dc079f5bb4663bfed3132913c8edeced11b35ab7fc43e11dde"
+    },
+    "results/cfs-main/CFS_r01/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/cfs-main/CFS_r01/mysql_error.log": {
+      "git_sha": "64c13b698c48f8848a72d2ab9d6627ef198c11e3",
+      "sha256": "daf439a6b14f1cfd8048a3cce2a93bf215a3ea9235cef53504cab1b60fd9294a"
+    },
+    "results/cfs-main/CFS_r01/mysql_initialize.log": {
+      "git_sha": "daaee3146617e4df09ec45bd7c46adeff9bd196e",
+      "sha256": "27549ff6c9c88eea5aa4930ef43b4705727520a938c7b46dabd8ea5ade44323e"
+    },
+    "results/cfs-main/CFS_r01/proc_raw_cpu_samples.csv": {
+      "git_sha": "94ee6f40d7c0eebdaa1fb133b4e630890edc503a",
+      "sha256": "40a7e9bf92934fc1f487ebdc5a8627b525cb40efe31336bf42ab535bc861424a"
+    },
+    "results/cfs-main/CFS_r01/run.json": {
+      "git_sha": "321542f14c07086ad92f00a86ca78de69cbd5edd",
+      "sha256": "08ad1e8b1165c18a7df1ad53e4bf38546e2fd6ba23f4ccb9a3e2bcfe17fb3bb6"
+    },
+    "results/cfs-main/CFS_r01/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/cfs-main/CFS_r01/sysbench_run.log": {
+      "git_sha": "5c7bffbee82d110d35129d5ff14623ab585b28f8",
+      "sha256": "575dec6fcd5dfed06efcac52965450715e5b028ede2160b85698f83ee31144f1"
+    },
+    "results/cfs-main/CFS_r01/trace_cpu_stats.txt": {
+      "git_sha": "0cb27bdaf44270d02c551777563e7fc7a27c7752",
+      "sha256": "eb430f9538f9bd476cdeabc868250e490613e10121d99ef4ad5434524e7e4322"
+    },
+    "results/cfs-main/CFS_r01/trace_metadata.json": {
+      "git_sha": "98cfd724ce0c28b74a7a055063c08ec7f0e6ca2f",
+      "sha256": "321abe78309db5247ff02197cea2b8ef5ebc8ac381904ba2050357d7405ca55a"
+    },
+    "results/cfs-main/CFS_r02/cpu_samples.csv": {
+      "git_sha": "57e45c0df9d29ac87536eb38f994e9eebe7945eb",
+      "sha256": "86ea2c661777a76f8f6ddeb0db544939bac458f06a55e7fc34977fa7b65ee25f"
+    },
+    "results/cfs-main/CFS_r02/fibo.json": {
+      "git_sha": "b190288ef6052da17a188e11da8d529f38c7783f",
+      "sha256": "c8dfe4361bffaebf34a833fa0d606604823ddda620000ef16fa37f3a5d64f933"
+    },
+    "results/cfs-main/CFS_r02/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/cfs-main/CFS_r02/mysql_error.log": {
+      "git_sha": "20779c99bdf9108ee757213e637a9ea081d6476d",
+      "sha256": "23ebaebec972b709772a3fc911e58334ed0e2e158595c775085cc3df4bb163f6"
+    },
+    "results/cfs-main/CFS_r02/mysql_initialize.log": {
+      "git_sha": "addb0f4a43ab56294383db6d6b2b38b3fa089c2f",
+      "sha256": "1a6e1851fe15ff0063ade0054d57a5ade4ebfcd7698f5fa0465b8a9eddbd9f6d"
+    },
+    "results/cfs-main/CFS_r02/proc_raw_cpu_samples.csv": {
+      "git_sha": "c214fc231dbb4ba03ef99f7ca9c615d4a241696e",
+      "sha256": "7e97a804a64472582c339259f1e14c7f86bd282e60ac9a778b130f3b9dbe58d8"
+    },
+    "results/cfs-main/CFS_r02/run.json": {
+      "git_sha": "2c4bd16b606d619ad3840bd1cfa72c7797747398",
+      "sha256": "a99c1876792fe81326a51c0243a2a287d85ac759d576153bedaa4671cc1918f6"
+    },
+    "results/cfs-main/CFS_r02/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/cfs-main/CFS_r02/sysbench_run.log": {
+      "git_sha": "e881c5d0d507e4dc58df84faaef1387f327df83c",
+      "sha256": "3cafca6c9f84795c5db6e8fc8788d5f30cc40411c1c9f0f9cf80ccf38cfbaaac"
+    },
+    "results/cfs-main/CFS_r02/trace_cpu_stats.txt": {
+      "git_sha": "12a416a7bdb3ae4a0b9d3e72367105dc4ad9b179",
+      "sha256": "bed26c82154ec098ef00e367367eb07e68a61efa8bceb5a083a86b260eb3b693"
+    },
+    "results/cfs-main/CFS_r02/trace_metadata.json": {
+      "git_sha": "3302be34a4bbefaf099f144718b9db49add261bc",
+      "sha256": "558c76d395bbfaaa7780503fd96263423d7f118a4f2e3594d64341a7b9b0fb11"
+    },
+    "results/cfs-main/CFS_r03/cpu_samples.csv": {
+      "git_sha": "2ee1cf50260c414d4be67cef5dace95f3320bfca",
+      "sha256": "004b375cd8a2c12d2f5a228b3bd4956fabfd5aee05b926b4abc76ba005431292"
+    },
+    "results/cfs-main/CFS_r03/fibo.json": {
+      "git_sha": "cca63a59407ea31564d329d3add4ba1e31364969",
+      "sha256": "b5f4626fcff80a337c142d01f83d04dfa49d1c202b121e6570a39ad851c8cd9a"
+    },
+    "results/cfs-main/CFS_r03/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/cfs-main/CFS_r03/mysql_error.log": {
+      "git_sha": "eb179a7fd24172bf4a1b37a6a412afd9ed655c5e",
+      "sha256": "40ad0bc919529471c8843805c7c463e7321f38a734a586c75ae67c3f92d9a66f"
+    },
+    "results/cfs-main/CFS_r03/mysql_initialize.log": {
+      "git_sha": "75e528558e85aaa8c845f4ad7df2f64ff2801918",
+      "sha256": "0d057e902351acf23421244f1e13d5f373628593794974f513207fad4171b38d"
+    },
+    "results/cfs-main/CFS_r03/proc_raw_cpu_samples.csv": {
+      "git_sha": "e272fee045fd3bfaad17bdf41d886506754658b6",
+      "sha256": "b8851e2a3094f7e308daa71a1eeaf34b8691b4effdf9615126e22c3364f57fe5"
+    },
+    "results/cfs-main/CFS_r03/run.json": {
+      "git_sha": "2f169e5c669a38178e8e28a06762df92c11a72ba",
+      "sha256": "d408d10865a8f83effe4f6c8a28d688d653452e814f787c783e546ef06262ff9"
+    },
+    "results/cfs-main/CFS_r03/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/cfs-main/CFS_r03/sysbench_run.log": {
+      "git_sha": "97ae091fc9769c1655c7402db76d785f70f32c14",
+      "sha256": "250a16c2afaf4627f0cfe88fd3134e64ccb835824dd8aa8e0f641879de1708dc"
+    },
+    "results/cfs-main/CFS_r03/trace_cpu_stats.txt": {
+      "git_sha": "a9253c5e8bcf1e078fbd012b5ac8f1ac33301fcf",
+      "sha256": "afc9422903d1375bbb8827ac33c06faafde22ae2636e6ce0fa17e22ac794cdb6"
+    },
+    "results/cfs-main/CFS_r03/trace_metadata.json": {
+      "git_sha": "7f633c86d948ceb306bb1c1ff711e048514f1e63",
+      "sha256": "c53d35669d5e860bb7290dc9e12bdc9588b747f3e838b4a9a2a559870539fee3"
+    },
+    "results/cfs-main/build.json": {
+      "git_sha": "2a21e532d209681ac1cbe87bb7ea12604d09ce67",
+      "sha256": "313a57e9a0f0bce4547d5f3026d5af206654a6da1b7d3c1b6bec1e8318cd31a3"
+    },
+    "results/cfs-main/compile.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/cfs-main/cpu_accounting_probe.json": {
+      "git_sha": "9ad7eb7296983a85c8d43f8f83cf105c2e6c4e4a",
+      "sha256": "956e4dd54eddbdc4b7ec7caea7505e33cf85d22661462a7ffb72da6a6b68753a"
+    },
+    "results/cfs-main/environment.json": {
+      "git_sha": "c130a399cfecdf8ab86a1e8a1012b8b84fa4206c",
+      "sha256": "33a80c93ce39cc698de63c8fd8e5daee3df5ae15a320716ab96e2ab1547b13e9"
+    },
+    "results/cfs-main/parameters.json": {
+      "git_sha": "0e8f880ba0c9eec9cea8ef352afc3d5fbeb6dddf",
+      "sha256": "91e6126632cb21c8c9d8e3854e35493d03471d94eb7d22b2faec17f066ef302f"
+    },
+    "results/cfs-main/probe_cpu_samples.csv": {
+      "git_sha": "b543526103a1c3a6c8ef5b22f6f888171eb7d181",
+      "sha256": "d0526e911139a1f100a2e1809a9a4e01ce18be819bf24c817efef1fc4029c6b9"
+    },
+    "results/cfs-main/probe_fibo.json": {
+      "git_sha": "b14027e9784ddf6d3bd4a0305b36998e55dcf74f",
+      "sha256": "5ef76fe558fe3e7ec5c1398b05bdd3febd5f77760aad47f23f5c7b3030b107cd"
+    },
+    "results/cfs-main/probe_trace/cpu_samples.csv": {
+      "git_sha": "42d4c1925aa1d151a38aca3cbd69d8b38087e278",
+      "sha256": "8bfaa249b5001b57754fe238f30516b51f2c39c39727a06b47f126851fd2f3bf"
+    },
+    "results/cfs-main/probe_trace/trace_cpu_stats.txt": {
+      "git_sha": "3f097ad657ec55fa59f62e90882f67ce3c846546",
+      "sha256": "be60faff75304d6adfb25e38f3da5cd7a70067e606d1d0b157ed37f43df5a47b"
+    },
+    "results/cfs-main/probe_trace/trace_metadata.json": {
+      "git_sha": "3ba0115f6c753a635b8427c54b44cda1c60f8ee2",
+      "sha256": "e24c428e13b353e6184fd054b544e96f02f8761dfbdb4a00c7a9369d0a3e8d5f"
+    },
+    "results/primary-audit.json": {
+      "git_sha": "8ab929ac5cdf6cf1cc0b13e5ae0ab8edfbf3bca2",
+      "sha256": "e36bc0c101ff7c5a3fcdbf027d4207af160b078f613acc21c8e48b8bf6a1ab4f"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/cpu_samples.csv": {
+      "git_sha": "bd48afe719061c042271c7a2b91ca5144e7eef53",
+      "sha256": "61ee13cb5bbfb1b0ba20ee572e739cff82224b2fab32ec7088c270503be10f1c"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/fibo.json": {
+      "git_sha": "635dbb747c0b6916e9b4e95e47d12465dfc33009",
+      "sha256": "6826ce442ced786dd09b0a556292cc23e6e5e33e20f783605b638faa138a23b7"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/mysql_error.log": {
+      "git_sha": "50f0ebcd3bf71d5ba5804ef92e5675b449c769cf",
+      "sha256": "21f644a7e241f4da7d35a1193e4df0916c8d6e139ab37ef063c52c0c19e2068d"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/mysql_initialize.log": {
+      "git_sha": "d695e9ab318f8e4b8a0d3dd51d775193ec96a71d",
+      "sha256": "37d4e864ce71bb4de1b9516d7d18f13e9415671ecbafe2ccc9c4b546b02ce870"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/proc_raw_cpu_samples.csv": {
+      "git_sha": "8fde4e0b56197bc8e1f4d866cc87f1df15ff9fba",
+      "sha256": "691cbfbe8aa19187594e1e19879cfa44cc9323d26b4e59d5a56526d4b58ea92d"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/run.json": {
+      "git_sha": "04686d1290f73ae405bab0486eda9dbe8ec6026d",
+      "sha256": "102c81f721fb7dacf588da1c9fe0de6528ee3fc40c736c4d4931e895f1c9cdcb"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/sysbench_run.log": {
+      "git_sha": "b69782424f0fa356ab7496480184b3fe4d96fae8",
+      "sha256": "af1e92e2675994dd1ae182df2221326895b198be65ca68389092769283f72c32"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/trace_cpu_stats.txt": {
+      "git_sha": "b463755fc7454609e1b7c4c607ab22b5f625b910",
+      "sha256": "4021d8291fe79f879bebd0766328665ebb591297b483da2d82e6c9d2dcaf3007"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r01/trace_metadata.json": {
+      "git_sha": "c2f57dbc87491c3c8da080c58d2c5f97ffed8f0d",
+      "sha256": "1da06aab2880c954b4382ce8a35cda4513168685579269a1c34588402968e457"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/cpu_samples.csv": {
+      "git_sha": "2946558a95c374c745ae5c42c49fb58d7f8e78f2",
+      "sha256": "54b6b371e5c4fe318cdea02ce45fc3d43fd1d98bc5add5c5b96d16e61f61049e"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/fibo.json": {
+      "git_sha": "a4d8cec0d1bb124a559f0c73773430f4e8627e9d",
+      "sha256": "201c00ecfb75b88336cb1389535365b242a8d1af78021e00843dd6c9903e0192"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/mysql_error.log": {
+      "git_sha": "092013d56544cd19c7264693f8d42061c2368ada",
+      "sha256": "1c4432743f171735a46cc182017dc4dbdd80052b5332fbaaed133f5b9ccd7dc7"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/mysql_initialize.log": {
+      "git_sha": "b05f40581a718e4da35351e1254f10a92427dace",
+      "sha256": "5fec00e8c3bf339deac53ddb38a05b0ff167d5721e782e8bd136645fcf9de460"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/proc_raw_cpu_samples.csv": {
+      "git_sha": "cdd14844fed56826f80b6f9ac840bef50316cc63",
+      "sha256": "3281bb9577ae73679d21313425ce77d7354a2649ac22b33a29b982cf988faeca"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/run.json": {
+      "git_sha": "626189b0926cd60a9e13815ea02cac9e4792258f",
+      "sha256": "0c9864efaa6f78d275ea12e8d8daf5a458896dff9fbc74f8f3dd0b87469a0f83"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/sysbench_run.log": {
+      "git_sha": "1dff9fa4c8cb2f4e8c639a915147be699955cb66",
+      "sha256": "5f6994ca95874fba207b2dff373faf2d5ac446dbececed1b14c875ebf9d598af"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/trace_cpu_stats.txt": {
+      "git_sha": "b7ec61382a3a75568132a85292d834672edf261c",
+      "sha256": "2c375c61a71d8bd58d23e0b69d4fc58ff88386ddf4a06a56c89bf1033c5c87df"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r02/trace_metadata.json": {
+      "git_sha": "ad06b0a3f1fcff3a0043d51a0c7ecaa506975cb1",
+      "sha256": "21115ca5ef07ce845c5831e20ee91316556c8da453377734a44d48e08715ba0a"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/cpu_samples.csv": {
+      "git_sha": "cae61d9b56e48838d8be3d8d5459e62c6d8a7259",
+      "sha256": "1a2e0303de84dbe42175690e451999cbba2b44a2bf16256ae53131c6271f4ce2"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/fibo.json": {
+      "git_sha": "bea67a1a0ae0e2f7e5c40398f90eb141562dc7ea",
+      "sha256": "8e52a1b8cfc6ef4f589c4910e055d9ac6d22c33b67f67a4d93c01d0d69bf67b3"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/mysql_error.log": {
+      "git_sha": "f45338c115e6b8cc0c6c08d4fec0e1a043a9fae7",
+      "sha256": "6ead482cdba6a767c1b16b08b40ee42bb166cae647676830520143da4925a0d0"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/mysql_initialize.log": {
+      "git_sha": "4009b6c4307c8c5895c2a9a3de0f1593b5b29a4e",
+      "sha256": "fa7023857493cc74094ecba05553822dc38c9490ac322d753ee8fc5eddc86b63"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/proc_raw_cpu_samples.csv": {
+      "git_sha": "c16953d51fec707175124c7a2fe00aeedfe54de3",
+      "sha256": "68de0df7e3b962572be9aaa7d503503107a4c68731743e071fb7237d005a0d8f"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/run.json": {
+      "git_sha": "468e5e2ba030a7818aff2262f1a2869961db8499",
+      "sha256": "7f70b720fd002f0762c1c9e38c1e7f3ab9454edddb6088e69d84def071beb99b"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/sysbench_run.log": {
+      "git_sha": "0e141d917d75ea2b20d5140b15f90811d7bab039",
+      "sha256": "f985078aa75ae9528624bd84e5cd52900c77a34421250042bd36a8462b408fa2"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/trace_cpu_stats.txt": {
+      "git_sha": "42c5c5d510e0b1f8cc810729bd6f01824625122f",
+      "sha256": "2c1dcc80275342a20badc92363017fbdb8134bccf2629186424267857ce45ae4"
+    },
+    "results/ule-extension40-fixedlimit/ULE_r03/trace_metadata.json": {
+      "git_sha": "25d05e6b074ec2aa28bbd26b907efcfc192cb458",
+      "sha256": "d917b680f29576fb3188f0c10076774e8f90abc65c9e8bba09ff224ea9b9107e"
+    },
+    "results/ule-extension40-fixedlimit/build.json": {
+      "git_sha": "6c746fe8cfde5026e27fab3f233fe283c10ca5b9",
+      "sha256": "e86ed31745f40bd2a6473901368d2876753396214e96fdb707101f5a269880cd"
+    },
+    "results/ule-extension40-fixedlimit/compile.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-extension40-fixedlimit/cpu_accounting_probe.json": {
+      "git_sha": "1938e52b5fa66570a14e9e961ee5c3e46c5b45f8",
+      "sha256": "49184f3daf5a9120fbbe9d7ce57c32ed1373586f7ecdf1c37d0b1e4c5728c868"
+    },
+    "results/ule-extension40-fixedlimit/environment.json": {
+      "git_sha": "b0bdcb6480bbae40c94085599cfa37cb68945691",
+      "sha256": "6cd3e8d336a08e435013d260894990b9af4f676795399323c93ea1a24e90c4c6"
+    },
+    "results/ule-extension40-fixedlimit/parameters.json": {
+      "git_sha": "a294edb0a1fe997b299a3c79c9805c3364ae9515",
+      "sha256": "119de8689867b4f5612f25fda17ad308971abb027f1a9cd47433ea57e15a5832"
+    },
+    "results/ule-extension40-fixedlimit/probe_cpu_samples.csv": {
+      "git_sha": "7aedffe3058dc1a0f45ea661f94bc5aab872ef20",
+      "sha256": "cb9c5afaf89db85280832b532b9e4845acbe8389bf9a8b79f5e140277f99bca1"
+    },
+    "results/ule-extension40-fixedlimit/probe_fibo.json": {
+      "git_sha": "fe6b56d0fc76c8a4eb9b1e6a61d73a09f9844c99",
+      "sha256": "d743a4f729a0c49154fd06de75eef2d4ee5be62f3687c250a90c7aadb3358616"
+    },
+    "results/ule-extension40-fixedlimit/probe_trace/cpu_samples.csv": {
+      "git_sha": "e0ab9d421d773a9c69a6c78d375c2074da73c34e",
+      "sha256": "500fc58cb335ded9bfed798cf37624d6372e56d169ac1ef25ae77837eb6b7e1d"
+    },
+    "results/ule-extension40-fixedlimit/probe_trace/trace_cpu_stats.txt": {
+      "git_sha": "b35d2287620736b80e3f09a8106ce797ae781318",
+      "sha256": "8896c05e89fb601c8ee0266fea6414dcf1bd7b5118815bdfeb8f795848c6d8c5"
+    },
+    "results/ule-extension40-fixedlimit/probe_trace/trace_metadata.json": {
+      "git_sha": "431ec4f3f8fb16cef2079b85665816f0c3af5cb1",
+      "sha256": "bfd503bd4bf062f5d20636b84c3122ceea7780a057360a551f4fa6d3db38bea7"
+    },
+    "results/ule-main/ULE_r01/cpu_samples.csv": {
+      "git_sha": "b9ba2102f41e192ed199dae94e5b3c1dadae6e24",
+      "sha256": "2fc5ccaf7049dd8050a2e132953acfc69e96c4c5245418c43c0f9d1560e474b0"
+    },
+    "results/ule-main/ULE_r01/fibo.json": {
+      "git_sha": "3dcbbac131715a3b17ba7d082bccd5a4bd7d9f30",
+      "sha256": "f9d3e8a9029530e6ddddcf370277896ad3e60ae3350ba8dcb55e57a59deab43b"
+    },
+    "results/ule-main/ULE_r01/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-main/ULE_r01/mysql_error.log": {
+      "git_sha": "2446a5ff7978ede632fe7d6a4932114471bf5974",
+      "sha256": "d2485bbaf4eb3033ffdccd00a55141302f33b1f8627b5087d78cbe6924def6ee"
+    },
+    "results/ule-main/ULE_r01/mysql_initialize.log": {
+      "git_sha": "d196cabcc0b0ec0c5a73256440e746cc5b8034ab",
+      "sha256": "567ca680f00c2e1ed53eed5f026ac98044aa66dcb2c9c453dc3edcc3a4d97981"
+    },
+    "results/ule-main/ULE_r01/proc_raw_cpu_samples.csv": {
+      "git_sha": "7b8a2e64c5330c1a38e331fd4a421c20d3f219bc",
+      "sha256": "5c1c2579a376029950a1f2454d1f6716d010c7a1c4c2cd3c3e9ef06f1cc18949"
+    },
+    "results/ule-main/ULE_r01/run.json": {
+      "git_sha": "65a0c2c748ff57164047863648f1effcef4615f1",
+      "sha256": "b1a405e2825f94d2890599f914fdac9d098a62ea6826ac89ce7673616a174caf"
+    },
+    "results/ule-main/ULE_r01/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-main/ULE_r01/sysbench_run.log": {
+      "git_sha": "555b36400a4e97ebbd5e23a070cf2eaf2e9e27ef",
+      "sha256": "acb00740fad7fab26f091b5def796f3b39af8422816ec38435e8db1017d49546"
+    },
+    "results/ule-main/ULE_r01/trace_cpu_stats.txt": {
+      "git_sha": "5e97775b0097dd09366004e0c581c0851afc8605",
+      "sha256": "85607e4ee6e910fbc203c82857aafaeb4366ed258008c97492e844c9ada63c65"
+    },
+    "results/ule-main/ULE_r01/trace_metadata.json": {
+      "git_sha": "ebd52d3acafcf4c9131f97d5d80f5176bfb93bf5",
+      "sha256": "bf63dcace3efb922ff650b0f54fe6be042b6a1adabcc00b165e96d01e14259b2"
+    },
+    "results/ule-main/ULE_r02/cpu_samples.csv": {
+      "git_sha": "5caddd69ff0518ebe82658253988a1978d1c593d",
+      "sha256": "cce6a7e08e1f4e4e814d29620732924a96a23cf02490cb7eb34f0fd3a9ead049"
+    },
+    "results/ule-main/ULE_r02/fibo.json": {
+      "git_sha": "48ff5a1d6ba44a2762547e95b9c470afe70d5862",
+      "sha256": "11b15dd9790974721f4d411c138e71463facccafa7c870e47aa3e36d8aa9a195"
+    },
+    "results/ule-main/ULE_r02/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-main/ULE_r02/mysql_error.log": {
+      "git_sha": "6e627c6dab44105adbd0a3fb798e650dae9e10bc",
+      "sha256": "36e08bd26d2edd52465363f7710bae8443e636ca4df87578ed98b3ba5274377c"
+    },
+    "results/ule-main/ULE_r02/mysql_initialize.log": {
+      "git_sha": "8203fac38d58657b3be7cc28ca56de99a7386300",
+      "sha256": "28db3dbd4755179cbf8766863c2b9a4578606ac45b9b97443218d9e73f9d5a9a"
+    },
+    "results/ule-main/ULE_r02/proc_raw_cpu_samples.csv": {
+      "git_sha": "64880a9c00e0308d918e618418a065677f2ea718",
+      "sha256": "51f694b0bddc2b487b74739584cc7e4fb7c06b8022a713cdaa3317ec2834df72"
+    },
+    "results/ule-main/ULE_r02/run.json": {
+      "git_sha": "73930d9b1d2de7e19be0c59e09d2af8f1e2095b1",
+      "sha256": "867b6ca90915fa8553fe73423488ce0aa7c3d386586a19293b15cb899717b642"
+    },
+    "results/ule-main/ULE_r02/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-main/ULE_r02/sysbench_run.log": {
+      "git_sha": "5bca9131f4d463906edabd309707b1bec9052a4e",
+      "sha256": "43325b859b85aed16f52e9bc385475615b234c62f2e80c16052094328e0fec72"
+    },
+    "results/ule-main/ULE_r02/trace_cpu_stats.txt": {
+      "git_sha": "a669f2492e2ea5acc992dc3e35bd4d7a2e7c5667",
+      "sha256": "eef30f336fe93a2beb0cdbebed53477053dbcf1fd8a79d0d3d7330f06894666f"
+    },
+    "results/ule-main/ULE_r02/trace_metadata.json": {
+      "git_sha": "fce6f3a8ac841ee1d826da88759e6e3c7372704d",
+      "sha256": "1d7fb993e229fe3854f3f0b43b4aec3973d9d3c9819d2bda618a65cf9994975d"
+    },
+    "results/ule-main/ULE_r03/cpu_samples.csv": {
+      "git_sha": "04a0d3587d0db1e45b2efb20e099fe984ee8873c",
+      "sha256": "fc2f36f5a6099495b3c7a6ec37c1f1002d73187399a7683a332bb7457394ce3b"
+    },
+    "results/ule-main/ULE_r03/fibo.json": {
+      "git_sha": "bd01ab54777f52ebcb68118f125975278df624b1",
+      "sha256": "e660da17bdc70b74f6c582b4b63634ac953df975f2442344255f3c707d4f6d0b"
+    },
+    "results/ule-main/ULE_r03/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-main/ULE_r03/mysql_error.log": {
+      "git_sha": "b9074b8e3f83a02cc6d3d3570acd84cbef558416",
+      "sha256": "54736855fc39d2c6cd8a863c16d58d08260c44af5d38d0cdae4195ac7fe19f3e"
+    },
+    "results/ule-main/ULE_r03/mysql_initialize.log": {
+      "git_sha": "7d4e228a63702b223d400323239bde50cf6f8f2f",
+      "sha256": "c192e2b66b97a96c3ecbdadb81acc4b4c5de450bf4a9c67628b0b5bdb406067d"
+    },
+    "results/ule-main/ULE_r03/proc_raw_cpu_samples.csv": {
+      "git_sha": "d6cc4b6ef849e05fbf3e369fcbf493bd44be278a",
+      "sha256": "fb1d4b74eea63e4b954fa81bd9a3fdcd7ef1734590fc009e6fb828f950fd1a19"
+    },
+    "results/ule-main/ULE_r03/run.json": {
+      "git_sha": "e5df3079a086ebd95a21566263a08afd056ef87f",
+      "sha256": "764e8753b4e9fddae8fdfcca05720478b6c0d800f2a0cdb19a3220927f90f010"
+    },
+    "results/ule-main/ULE_r03/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-main/ULE_r03/sysbench_run.log": {
+      "git_sha": "4cfb51b4faf33e91cc20eb6e33a4038ae7993424",
+      "sha256": "8d4537c274907444b8c91f7aadaf6db62f054e60e1a784da39ae01e20d4855c2"
+    },
+    "results/ule-main/ULE_r03/trace_cpu_stats.txt": {
+      "git_sha": "368833957618074cb2f3cf96f0c3a06a96f383b1",
+      "sha256": "8b03bcd515a295de703cbd0aff777ca2bfd3bcf6f2ec90e988ac45b77d38fe5b"
+    },
+    "results/ule-main/ULE_r03/trace_metadata.json": {
+      "git_sha": "0583b63801f303663108ad2419d58c26fc1d5a63",
+      "sha256": "1ff7f31380fd38a338a432bde73330ac9715f8c842a821727ea80c49c6d4c88e"
+    },
+    "results/ule-main/build.json": {
+      "git_sha": "d5fa8dd485b29a4003ed03edeebccb5d8a0e6ccd",
+      "sha256": "7bf45d41afee7e3a22bfdb2d3ff061f38c037ef9b6adcfeb00f415e9a73ceb55"
+    },
+    "results/ule-main/compile.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-main/cpu_accounting_probe.json": {
+      "git_sha": "3f7352626228f82c9fc2740170adb2722eeee31e",
+      "sha256": "7b41aefe47612a07384e42d1badac84361ebf7ba6d786df1ba9f5d1d71082eca"
+    },
+    "results/ule-main/environment.json": {
+      "git_sha": "543d342503bc255e3e7cfe245acef687381ba6f5",
+      "sha256": "b835e97230760c27ac80f9f9cabb16f78beab804567ca34a6d561c08f72b372c"
+    },
+    "results/ule-main/parameters.json": {
+      "git_sha": "4071b4b70694084e5d25cdc3aafc955e97282edf",
+      "sha256": "eade24839c1a7ddfdca1759d48faf55f6a99155d6ca39a6281e04248565fb9e5"
+    },
+    "results/ule-main/probe_cpu_samples.csv": {
+      "git_sha": "1a08df2c3049651549ac7ec0b9610226dc80e282",
+      "sha256": "53e6e36f5be78c1b76b8e5968e4cac01658c5a75dc7b313b908fcae43efc0d43"
+    },
+    "results/ule-main/probe_fibo.json": {
+      "git_sha": "75943133c094346dc7847e8f4f749393851f579e",
+      "sha256": "0582bf1305e1ac34abca5afc1cfddfc71b5026c5a0a9d6ac026a331218e1a18e"
+    },
+    "results/ule-main/probe_trace/cpu_samples.csv": {
+      "git_sha": "0cca8efa4e8df32f87fac36aca152176c7efecba",
+      "sha256": "bd5885bf2b1ee1431f647dcf7d57f9eb891637ce75876e619b5628cc52730281"
+    },
+    "results/ule-main/probe_trace/trace_cpu_stats.txt": {
+      "git_sha": "2e3aabe0bc543dd9c7ee359b257218c43cdef837",
+      "sha256": "246d983c4b9c1f317c4ea50c221b1063da6df9fd666a1cc7c2175f122bc60be6"
+    },
+    "results/ule-main/probe_trace/trace_metadata.json": {
+      "git_sha": "e25ce217779df91b06ae66384bd25ca19e88ddb1",
+      "sha256": "38fc99ce631f82847e9b414a537d10e396df3643407d0002fa2a7e5d2f526108"
+    },
+    "results/ule-thread-sweep-20261201-01/RESULTS.txt": {
+      "git_sha": "2f8c9af39e1ba50751d0d5b50fd8f026d9e2b113",
+      "sha256": "f49565b9b5d4c3fd57c68b8ee59f33a5148b2876a1514ee2ad1ea9ee6ec25a7a"
+    },
+    "results/ule-thread-sweep-20261201-01/analysis-input-manifest.json": {
+      "git_sha": "fa7c50d7d0e1edda64bed47855326457b764eaeb",
+      "sha256": "ecebcc8c5d1535a74e8169f8ff70faa6cde4eefea62896eb18878c08d8088fd8"
+    },
+    "results/ule-thread-sweep-20261201-01/fibo_share_by_threads.pdf": {
+      "git_sha": "b6f8e7b8520c1517309cca58a4d4df2b9da97d3f",
+      "sha256": "43eaedca1dfbfc2c8566e0daa4b50ddc70df7991b55dcc9188c4daa16b066234"
+    },
+    "results/ule-thread-sweep-20261201-01/fibo_share_by_threads.png": {
+      "git_sha": "161d29cf216485c788a1a9190fb91874ad0e1fa0",
+      "sha256": "d5d8c304feba83cb2bfa7cc912bfc98c5c35e367e58bd88fc4e3607665312a77"
+    },
+    "results/ule-thread-sweep-20261201-01/figure-caption.txt": {
+      "git_sha": "b5f3abbeff1790f94441a3e935681a010e990b20",
+      "sha256": "8051bc70be583d9b730a446a8883c407108aba9756314d8336d5e37cac70c4ef"
+    },
+    "results/ule-thread-sweep-20261201-01/fixed-window-plan.txt": {
+      "git_sha": "1a19f21989a023444f2f1b24a5f25bbf485b530d",
+      "sha256": "e91ab8927bddfb69088bfedc5d29ef1d98a1a5f6509682a58b84cfc25985363e"
+    },
+    "results/ule-thread-sweep-20261201-01/kernel.txt": {
+      "git_sha": "68fa57ab3eb86d81a1e58c870b35be482033832d",
+      "sha256": "ea4b0fb77b2d6f52d60fb641cdf837f9ad76aa1e5fa9376f487bc944ed6c6cf7"
+    },
+    "results/ule-thread-sweep-20261201-01/prioritized-console.log": {
+      "git_sha": "1f54945425da2bf0a91294c7d36524d45da34337",
+      "sha256": "23e36a783078efc36ef5f55471c4ed05570520eea08eec0fed9ac06fa56a8f24"
+    },
+    "results/ule-thread-sweep-20261201-01/protocol.txt": {
+      "git_sha": "6aeb2bcb8c97e458dea34648d56c94564b222ded",
+      "sha256": "477149beee5afcc48aeea8cdbd281b80c7201365be3bee931aaa102b6a8dfbb8"
+    },
+    "results/ule-thread-sweep-20261201-01/run-metrics.csv": {
+      "git_sha": "de97e026855c81b2f117b2e5db60a30f76a0539c",
+      "sha256": "5bb6b74ab6165cab45e912b15c4cfe9d7d16c6c75c56fb0cf85bd3b561058d3a"
+    },
+    "results/ule-thread-sweep-20261201-01/source-hashes.txt": {
+      "git_sha": "650a11353094cb00b7b56ac1092ccdb1c8199ba7",
+      "sha256": "8d5df3db2c507908e7bcb23626cc2dbe7ed4fff7729254a6a10ad0529a26de25"
+    },
+    "results/ule-thread-sweep-20261201-01/summary.csv": {
+      "git_sha": "4f0fc0085d3060da7ec40a4ca65f6073b3a322d9",
+      "sha256": "23ab71e75708b62937321d412177f6eabc875f8650d2db48d9abed14b8a59686"
+    },
+    "results/ule-thread-sweep-20261201-01/sweep-analysis.json": {
+      "git_sha": "8b0848041dadd3887294a930f75be021ea4a618a",
+      "sha256": "6c88f3f25c238192b951ad82fb312419d85717228e53012fc4d8e886d6a97921"
+    },
+    "results/ule-thread-sweep-20261201-01/sweep-console.log": {
+      "git_sha": "8bd7af5c37f0d9f0ce33c7f89ade7042680f9fcc",
+      "sha256": "c310f8b3bdfab95eb24d41baaa809db23c0007f386e714aebe8eb94bd96457be"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1-console.log": {
+      "git_sha": "bd4c3866c6e4f0d5e5f0afa778122fb647a92760",
+      "sha256": "ce45e355c17e61c95f14a67ef2d65f97eb99239956bffac0d5b26c18bff88bd5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/cpu_samples.csv": {
+      "git_sha": "e6d10736b75ce4f8dcbdedaefc35f17b278c9b48",
+      "sha256": "d4c2b475daf339c1f384439aed3b3e4b69bec909a00d7a4f2b1b3190512d2609"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/fibo.json": {
+      "git_sha": "e40e3db08d1e933a8499758a3582b4976e018854",
+      "sha256": "3750ce9c30ecf2a3f53a855c87181a9093462fc2849a48218bbc815f38f375a2"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/mysql_error.log": {
+      "git_sha": "41f7c0187132f525456886019e87859ecc6cedd1",
+      "sha256": "a03e7b91c238242707ff3432dd5dd2b5d9022aa22a78e3939a15ff9de6870179"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/mysql_initialize.log": {
+      "git_sha": "5388aafe49de3a010acbff5be91c9464fefc6702",
+      "sha256": "dc9a4b2e37f9e0a02e41f104ed0c61d9a00f1e7d848c02242a0dbc7770a86a51"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/proc_raw_cpu_samples.csv": {
+      "git_sha": "ed43efa05e6ad410ce86fb55a43f30bc3868d602",
+      "sha256": "cd97c748f26e0688eee118978477d5209b3723e16882b9fc664c2d9ad2d1f080"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/run.json": {
+      "git_sha": "35099587675ac6c59ceda6c45ded0f756400217a",
+      "sha256": "52673d1156ea0748e170adc4ea134a3c194e89e5eaf07ac871f914fc4b22442d"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/sysbench_prepare.log": {
+      "git_sha": "4d960a537fe189893072a72dc962955a0e512412",
+      "sha256": "51a04477d5cc2bd713bda8261eb9187204cf3c9c6da07750d5192a9e89d5888e"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/sysbench_run.log": {
+      "git_sha": "012089378bd7cf1935bb46fc7033fceeca2028a6",
+      "sha256": "e42ad731fc73d7fd236521ec8c12bda5a00a8d71f3c9a114645af6c8c99699bb"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/trace_cpu_stats.txt": {
+      "git_sha": "cf975cc20df7ec46860e5dbe0cc90c5739cc0ce0",
+      "sha256": "e2c4af3e6250e7fc84631149e8f82348dcca78b291042e9c26f2f839473c3020"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r01/trace_metadata.json": {
+      "git_sha": "a688787889a33eef08ebd4ec9d473f22f24c7844",
+      "sha256": "0ed2b990d2b6398a40eec5a46fbd51f1de6823388523ad60fb99039798c22108"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/cpu_samples.csv": {
+      "git_sha": "58b4df8f09b1fe6dcc294581d94748f97e1b154c",
+      "sha256": "1bc10650c0a1afb96b54b9bec07bd841fac5962be71c5acc96cbda1ceab10fb3"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/fibo.json": {
+      "git_sha": "99d8b59d61bfa45e2f94a6fffa908ac10f05ef92",
+      "sha256": "1d3bb94b282f2430fe32ac004e38c0443201efe0acc411e9022d58e089037bb3"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/mysql_error.log": {
+      "git_sha": "d4bea7c488b032ff221b8c1bdff60f0b8595c2f0",
+      "sha256": "0ca1487378adad82916589913e639e8c21c3fe138a3916306adbf4d4eca0d6ed"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/mysql_initialize.log": {
+      "git_sha": "0486865b91fddb5bc69abbca7de6f1b0c0d0929c",
+      "sha256": "e4bf46a2a66731a8f688edca00dbac5370cd69c37c257cc8e0cbc1c5059c82b4"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/proc_raw_cpu_samples.csv": {
+      "git_sha": "137a9105d056a2f5a4acdb9212fd8822f504ae55",
+      "sha256": "d08d975cf6cd1b44ab878c7db8c678c10d18d1a67f4c0e6243e33dc9d6f19c9d"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/run.json": {
+      "git_sha": "9ca2e8279a222531d412e841e68d08f7007f3b4e",
+      "sha256": "b29423a83c35b64ba2e10dbad15a242f6e7a2151a95c972e842a1a7327826ef1"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/sysbench_prepare.log": {
+      "git_sha": "4d960a537fe189893072a72dc962955a0e512412",
+      "sha256": "51a04477d5cc2bd713bda8261eb9187204cf3c9c6da07750d5192a9e89d5888e"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/sysbench_run.log": {
+      "git_sha": "51958fca3df64e7496e2a63388541bab1dcc1d50",
+      "sha256": "2960a715903bbf48a0ab31585e074c2930b1842594bf8d399500d56f3d67a406"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/trace_cpu_stats.txt": {
+      "git_sha": "d01bb278a0bc4df9ac04842bbdcb062a6c46d44d",
+      "sha256": "94f7077d8ad9283b4176dd0018362e44438c3c831713a2a27907bdd5a15e35cc"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r02/trace_metadata.json": {
+      "git_sha": "557f28ea56745339349aad7b80ab85d189dbbe97",
+      "sha256": "99a174266d53efcda964012ebd736f17b01daf93653799b7eef5ecd39aab3475"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/cpu_samples.csv": {
+      "git_sha": "9ee62779fa3469b9cd61592d59538ef9c5d4e723",
+      "sha256": "6638ac24bb1d81219e4a2ed39a6e4c759f4f16ea0ebd94cba5644aae1f8f357f"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/fibo.json": {
+      "git_sha": "04aa831b54689a04ad5dd3d07160dd948ac9bbe2",
+      "sha256": "baa21334847733b82fe4e13df51f784f42411feeaa737a9b4ba4428036a31a48"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/mysql_error.log": {
+      "git_sha": "3308e2ebb0f638361f9ae3adf98798e3cbaffeab",
+      "sha256": "f07a0f63f881be8697e6ed64b612dea6b89e36121a9ecf55b53c699ce996f20f"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/mysql_initialize.log": {
+      "git_sha": "6a32987851fd1601ec832e2ca37e01a63247a72b",
+      "sha256": "06038db55e97f2f0bfe557646fcaf0d6cfa7829e3ca81d7376f8149314148dea"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/proc_raw_cpu_samples.csv": {
+      "git_sha": "8ad0fdb5686ae29d42d952564f43d2ac81f4676d",
+      "sha256": "ada44f5d844b94d69010bbca1baa1dc0850feefa529e0a43684e8d635037b285"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/run.json": {
+      "git_sha": "e44b516921baa4b3f1e5a3e2b8e68313b2b9aa0a",
+      "sha256": "19bc8d01790be107355222305d0c6c1a62a21eff545f88024589c08e354c7e67"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/sysbench_prepare.log": {
+      "git_sha": "4d960a537fe189893072a72dc962955a0e512412",
+      "sha256": "51a04477d5cc2bd713bda8261eb9187204cf3c9c6da07750d5192a9e89d5888e"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/sysbench_run.log": {
+      "git_sha": "fb3c9b174e941a8f2dd7c5281b2ef96fe13cee7e",
+      "sha256": "3da66b6232a4a99dee1b8e45f006b7b9fea0d413c41b318784bbe601639b7dd4"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/trace_cpu_stats.txt": {
+      "git_sha": "44ef60a6c839210d167c2e5fc7e0e91a8748b1ed",
+      "sha256": "d890549590a51fa52ea53510647a73e72a59d1b5bc56878b156258992a3400bb"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/ULE_r03/trace_metadata.json": {
+      "git_sha": "1f9982b9d403046ab82e967091c23a28a480eaff",
+      "sha256": "d12dd4d39125e2fde7afab6b51941ff45f0025590098a81977b3fa4cc81989cf"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/build.json": {
+      "git_sha": "afb7310982842e8fae2f661564e08b2322e9ab10",
+      "sha256": "3a94fd135417aa93148a0b23d39253dd83f0f3c23812674ae4bc117cfef18eac"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/compile.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/cpu_accounting_probe.json": {
+      "git_sha": "4318e893b1c7ef6216968f465335d1428ec918e3",
+      "sha256": "532d634e54090b19f3fe69c1e8741f07189cac3bc3170db17796b07992a209ae"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/environment.json": {
+      "git_sha": "777083fd16c1addfbe96d9a4317f14bbb4296ea2",
+      "sha256": "f4c1b0d64e24e002cca50b99f9ba6bdb9d375861d4ec5190adc6d772644705db"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/parameters.json": {
+      "git_sha": "7303243e9276d3a1d59245e82fb79da0563c662b",
+      "sha256": "106b5c78e0b6111b1c1e820c769fe761efd1e470d649117007db170f43ccdfc6"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/probe_cpu_samples.csv": {
+      "git_sha": "de060de55ff02013dc3f5859d0f8373de9a30236",
+      "sha256": "2e8a0cf3a6cb358b0002fac7317766abc72689b5522a33bd6999c4945589f06d"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/probe_fibo.json": {
+      "git_sha": "ff544d34c3930736c519d7ed609649e6fe43958a",
+      "sha256": "d941f12b01c3642078c8049b977a88954aee46b0f426d53562544c809a81d57c"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/probe_trace/cpu_samples.csv": {
+      "git_sha": "7dc957f6da7139a6e1a755ffbb1084bb1dbce23e",
+      "sha256": "1e3d1e5fb9bf29933404e1697a555ac8d4b722635175aa125d42c346bd9ca6e3"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/probe_trace/trace_cpu_stats.txt": {
+      "git_sha": "a45168d5a4819beb0f616205942b868e6541fa44",
+      "sha256": "77be77ef7e2c9c63e2cc78aa9c9f3af048aeded50e46e788bc6d3a5bdda9a4b6"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-1/probe_trace/trace_metadata.json": {
+      "git_sha": "8fecf2537acb33928c3a2837f237020776a4e3e0",
+      "sha256": "0acde88fff45ee3cdc26dce60cf86d63a1c532960f624b1cdc80b4a56d4c0037"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16-console.log": {
+      "git_sha": "bd4c3866c6e4f0d5e5f0afa778122fb647a92760",
+      "sha256": "ce45e355c17e61c95f14a67ef2d65f97eb99239956bffac0d5b26c18bff88bd5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/cpu_samples.csv": {
+      "git_sha": "c3dc6574cef780e67d56c33154d0de91e39d3b56",
+      "sha256": "45d729c59e5972e5bb012d763327fe7d87943355441e3839ffde4eec34f44fd4"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/fibo.json": {
+      "git_sha": "694e51c7d69daf0d165e61df89e6a1351271a499",
+      "sha256": "ff3fddf9ef1f160179727c03490e15a28a22abb2f54b05e223f8eed0aa0c2852"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/mysql_error.log": {
+      "git_sha": "c56df30fc1df9b54a97e3d43fdf58ea90b7926ae",
+      "sha256": "0924eb80b1103b1270a031eeadd4d117875006fb9ca87a9532b2af826da40f19"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/mysql_initialize.log": {
+      "git_sha": "cc70968d8775ec5d34429070eb65b2793ddf84c8",
+      "sha256": "7fe0cf48bb94e8e39919eeecb93a1a1d03400e82b63bffe09808fc19e01d9647"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/proc_raw_cpu_samples.csv": {
+      "git_sha": "6c9435ca1f4f0aa3b6ff8db47c40633bbd596aa7",
+      "sha256": "558b376e188d4a65104f6ea98156907fe5b3ab9a02628d4bb3541299a2092908"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/run.json": {
+      "git_sha": "9bb3b891579acafd3e81e43f04f7fb9e1dfd7178",
+      "sha256": "fe52334b66480207f38bbc8a42a436b863e59c07611078aa1348598f2ef7f977"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/sysbench_run.log": {
+      "git_sha": "ce39a5e06e370111e98c6623c32c2daffdc0336c",
+      "sha256": "50df777ae464664eadf77940f1c771a7f27486323484e03cb12eaf5268762d40"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/trace_cpu_stats.txt": {
+      "git_sha": "1f343575f0729b846dfc4e4e20999e648510052b",
+      "sha256": "87365abf7208be55af5511ba2894ae101cf6cc4d50c19c34008b684d9df7a09b"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r01/trace_metadata.json": {
+      "git_sha": "6b837502a8c6e876c5ab1f660992747033f91afb",
+      "sha256": "b84f697f882994df5ff53c47ff6b512fc651bf56271c2e610638dd90d79cbdf9"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/cpu_samples.csv": {
+      "git_sha": "73e20389bd94ccc36dfd9d78177142deae5ef040",
+      "sha256": "e3b3fe1821aff60adc7381f6b6f492da8478159aa0b08423c02f9401771c7d63"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/fibo.json": {
+      "git_sha": "acb2f9b31978eb06e5dc100c799e437aee0e77b0",
+      "sha256": "1f4ff84727ab0dd9315a234ca469538ada3c7b7a9e8a43112a3500a215c55d4a"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/mysql_error.log": {
+      "git_sha": "0b89ff471c18dfef642006ea479bcf8b1775b603",
+      "sha256": "5a8b4b14ac1a04480ac152b0516d004373433cf677f4ae641e0bb328a360b1d3"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/mysql_initialize.log": {
+      "git_sha": "8ef72e6824b620b8f6450b645774ecdd15d92c13",
+      "sha256": "3fccd9bcd899a2206db761989c4a2146a6f2890615d1bfefedeecb54def6a003"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/proc_raw_cpu_samples.csv": {
+      "git_sha": "e00406d412893e4e4a4720dac92562518cd6b458",
+      "sha256": "3889be2949bb5bbe5798f10054672369d54f6838721db4603d1ce3eba032cc94"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/run.json": {
+      "git_sha": "d8b5603e6f7a32597a8781ee7fca1589227ecf86",
+      "sha256": "a8e0b1caf1e35a831db58c376c64a41fcd1a28eceeecba9b23ea105bcf3b5284"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/sysbench_run.log": {
+      "git_sha": "da72a36663e5d119dfa375fffac85a11ef9fb3c4",
+      "sha256": "ed17e049f673e943eeb785c948e509e88303d25c98b4efcf516f4e23b729e601"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/trace_cpu_stats.txt": {
+      "git_sha": "1a6f1e31d09a015c549e0261460d584e7aea4701",
+      "sha256": "ba801eaf732253a66f6f32979eaf3739ee863efa29d323c6f9c8747ea6eac010"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r02/trace_metadata.json": {
+      "git_sha": "75ed0d2e94d4b67127bd5af996d1c67433635356",
+      "sha256": "814a209b61ed30da13af7f974dbf71f83c3ac7680edc1e7852cada94e50a36e1"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/cpu_samples.csv": {
+      "git_sha": "e261e5c379ba2b86803df07eb6adff343a494605",
+      "sha256": "5e72a1c5db1547e04b55f69a94ea0eddd9b1783bb3623ab20f4dc84b38fd5b6f"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/fibo.json": {
+      "git_sha": "413da3f207fbf80a1420942785eee793f2e89d8b",
+      "sha256": "d95d88e971773910effd1b39cf562df989e89d776372995f94693787206420ff"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/mysql_error.log": {
+      "git_sha": "15d6c7728dc4bd607ee33cfc3005e894721b0d61",
+      "sha256": "f3b91442b487c2868705b30f3efb39f864aaa214f2329f54e666766dc8fc96e2"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/mysql_initialize.log": {
+      "git_sha": "67530aaf0bccb4200406a616d6ee73405cd37049",
+      "sha256": "42d10477cd199b0335c981a348d6d26653ebfc2b2258c7cb84979c6ea8c73f1a"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/proc_raw_cpu_samples.csv": {
+      "git_sha": "11a553368a0b5afc33ad29851aa8c5610d7cc04c",
+      "sha256": "fca39e3e84d196bbf89f7117ebdc27a1e73d9bd66ffaef40bcdfdfd3a089bc97"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/run.json": {
+      "git_sha": "7322a2ee34f0e070f295a800f4af7527e26f3459",
+      "sha256": "4dd12b5fab2141ba013b587c4d96b3adf960c725442b5ce832032bbcea70176f"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/sysbench_run.log": {
+      "git_sha": "9a4f62375101643a3e2e53fc42bba1b54d69a7a7",
+      "sha256": "7656e9b40005d75711240d930e7537ef1cedd92c31c2dac9fc20358f1425b1a2"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/trace_cpu_stats.txt": {
+      "git_sha": "7c467774327ca4d6b9956d371572164f8464e60d",
+      "sha256": "d8115bc556741129c869ae9bd7137da40b0f057e7f8d9557834b7abbb7f52de5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/ULE_r03/trace_metadata.json": {
+      "git_sha": "d06fd6c6f7abc43cb381e955201debd7418bf30d",
+      "sha256": "54eb679ff1903b475d6d913cdb2c205f0eefd36e6bb8895074dffdc2eabbd8ef"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/build.json": {
+      "git_sha": "15ee6a3b3123418118bc6a76f6205e0c0173c420",
+      "sha256": "2ded2b6eb5b9256df0cf356e8877fb08b42529dc5bd17823b159e0b2174378b3"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/compile.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/cpu_accounting_probe.json": {
+      "git_sha": "8d9cec505799335ab7996e47071f305da4179067",
+      "sha256": "9de25c0a2152c87c9de255650aa4cb3006056f23caaa4291a27c7927bf0e6c0a"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/environment.json": {
+      "git_sha": "777083fd16c1addfbe96d9a4317f14bbb4296ea2",
+      "sha256": "f4c1b0d64e24e002cca50b99f9ba6bdb9d375861d4ec5190adc6d772644705db"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/parameters.json": {
+      "git_sha": "a983b66e34a223c5a57e4ae5fa1e318ae496538f",
+      "sha256": "8957b2f59980f364131a86b14b7269219411dc8b4a2ce55d4f38392a5104e300"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/probe_cpu_samples.csv": {
+      "git_sha": "abb1ab7a9ef4970321931d2ae316c6f80660026c",
+      "sha256": "bb55d51a0f0583c737d637ad034f5bd5ee0489bff1695e58f53974670829bee2"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/probe_fibo.json": {
+      "git_sha": "17d202ed24ee0068093df4969455e466291d66e5",
+      "sha256": "222997023eabce057b3d94788a1507981a81c19adfd75caa554b0db0201389bd"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/probe_trace/cpu_samples.csv": {
+      "git_sha": "a20278cc8876a132732db3c6c945fbe5503b0f7d",
+      "sha256": "189047c70507264c75f15229ee574d0613b914ee9c529daf657808af0b592bb6"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/probe_trace/trace_cpu_stats.txt": {
+      "git_sha": "2e83c4689152e793ec7495c389cda5a3f5f74e32",
+      "sha256": "22f93c28db02e6ca7115580f35a32f72642a0d278697f0039d892f1ecd5366fb"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-16/probe_trace/trace_metadata.json": {
+      "git_sha": "3b8548872555595f49fc229700f3de21914f7ae0",
+      "sha256": "e489425137f2a1aa3cdb8def8b731403b26ff5ddce6582276bce2a0f51f311c3"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4-console.log": {
+      "git_sha": "bd4c3866c6e4f0d5e5f0afa778122fb647a92760",
+      "sha256": "ce45e355c17e61c95f14a67ef2d65f97eb99239956bffac0d5b26c18bff88bd5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/cpu_samples.csv": {
+      "git_sha": "78a3a8621e364b8c676d27675a12cc5eca9a763d",
+      "sha256": "771be79fe77a5859e7c50f5edeaf6860f8a178ad2223cf74f65876533bc2a896"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/fibo.json": {
+      "git_sha": "b994c9467fb130df290b386535874aa92fa64338",
+      "sha256": "824541f46c363c662eb7d51a997e95fa977fa7530796c1dc755ed2f157667393"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/mysql_error.log": {
+      "git_sha": "77004287f38de7916f8f588c30c25feb740a7335",
+      "sha256": "5bc3acc115958e91399a06462678fc9b4935235ab4a37130249856df06e8061e"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/mysql_initialize.log": {
+      "git_sha": "38337e18c4e69870d9be9abb5e3fc855288fd461",
+      "sha256": "011f82decb8d9796c7d4c468065febcfd6bc3197412138961fd6b177637a38dd"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/proc_raw_cpu_samples.csv": {
+      "git_sha": "9a38042f57b696f2a6d053687a6ec55c9e641e13",
+      "sha256": "fe491e47264adddc823810420f2108c97ef2484239767afa6e059c30ba430080"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/run.json": {
+      "git_sha": "4ddba77203d90fe97518fc29c1623f817fe501b8",
+      "sha256": "9319c0d9f5b0e22f030b609136c27f5adfe76fa18b05fb74900971a6b5e53dde"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/sysbench_run.log": {
+      "git_sha": "b24b38428421ee284d33ae354a7754e2c7a33d1d",
+      "sha256": "71a2c8f72c588e79104215f726b64d32842646b3a127c64097d672b96930cd22"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/trace_cpu_stats.txt": {
+      "git_sha": "3e66d25515e61960615a2f2f34204d4f67829073",
+      "sha256": "3c2694f47bed78145a813ad4bafaeacc872f9b8aa794167476700ffa19fe5b42"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r01/trace_metadata.json": {
+      "git_sha": "95fc150234fc0f39535e1f49f2e98315cb4489d6",
+      "sha256": "825158ae284113930abfe761a5150a14a87bcf531000e9099862c2d7540a21c9"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/cpu_samples.csv": {
+      "git_sha": "7bd7be38f1b8a3af5e5a8b05cf54712e56d702e4",
+      "sha256": "66f46ca723594804488fc64221d48355ad25ce26316de97e2b35af4fb19123e5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/fibo.json": {
+      "git_sha": "94199b779e7fa8ddb29b43feff178dd41e1e75fe",
+      "sha256": "68ee3c0d7895afd01020213f1fbde39dc9d11c52185cbcceb9fcf57993113172"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/mysql_error.log": {
+      "git_sha": "e748bba19a4e99859f61fd7fff96417122e69928",
+      "sha256": "008ba96148c2359af3bac6d8ce9a33ab4a1fa2c57a710b2faad1f9233da10d96"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/mysql_initialize.log": {
+      "git_sha": "f935c989ff15ac854c253272c8242b7e77bb3679",
+      "sha256": "dc762bde5c834f82a0360b14fd6e27c960a4d7aa3b427690ed6727459be9f7d9"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/proc_raw_cpu_samples.csv": {
+      "git_sha": "79cfc64ac9c7edc5c0a97aa6f540088afa48c9d2",
+      "sha256": "e26a8b451ce6fdfff3adec80fcf10481c8338f5b42443c2327204684c8b3609b"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/run.json": {
+      "git_sha": "bc601a02123b22a10ad95cafe931d5d91d5ee374",
+      "sha256": "22c9fda2e2bccee00f1d04578c32a0aa1e626eaaccc37f80f010a93db210b6a5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/sysbench_run.log": {
+      "git_sha": "a4f7c0b0db80c7bd53b760c135f21cd99667fa49",
+      "sha256": "a50bc7fe41843a2849170fef67971b27b9933a38a692830cf9d04cc66ba9b1a8"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/trace_cpu_stats.txt": {
+      "git_sha": "4582361308373ecae7d654c208d446e17a623c3c",
+      "sha256": "4a1ce489de80a47aa81e24f3a3c7afb3f2a4e61140f845d14b2ce1e72e0a2471"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r02/trace_metadata.json": {
+      "git_sha": "7516ead0a5f46de4c907f9710d3afb4ac471dabe",
+      "sha256": "2d37f1283532142c47b2a69c04fc3d2cc7ec15329c426dd95e35f53119206915"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/cpu_samples.csv": {
+      "git_sha": "f0e94d14eff12cc5c05e3c675c86ac53ac24963f",
+      "sha256": "1e71caa6692c6c4329bb0ae55102faff07c3f50e552a4befdb902b17f3fda052"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/fibo.json": {
+      "git_sha": "4845e0679b72c3f5b89f162e7382997df6e57183",
+      "sha256": "890390ba1bbbd00c6cae19831a626de38b27e72c7b9773cb9e0f83012f177e3c"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/mysql_error.log": {
+      "git_sha": "55bfddf76f739c8fe52c7c4e53d8aa5364ac7fdd",
+      "sha256": "8204f8a4081feec0a39b5d915c01fd952ab7eebb4e077d331b9980d6ff8a204e"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/mysql_initialize.log": {
+      "git_sha": "3a9a4dbe4cc07687425c634ede28c10a510c14fe",
+      "sha256": "4452e46c249fd01182a09d2950b7e64618a44f3db021331bc59559aaf5779182"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/proc_raw_cpu_samples.csv": {
+      "git_sha": "9705713b35af5605516ca61f16fb0b88d6d40f4d",
+      "sha256": "16b28c79490f68736e40d7c44ee5f4544fd8909d9a69789b3bfa32b3d01fbb8c"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/run.json": {
+      "git_sha": "286ea240cb0dc0da60038232835d90e9690dfd6e",
+      "sha256": "9e93704a74a8a1b47c829ebb966b46f9b6337b69e9d6a66bd4d6e029dc039f5a"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/sysbench_run.log": {
+      "git_sha": "be4227832dcfa337d36324e38f03a7a4ed8c1bad",
+      "sha256": "aed675b700c43233e8838b3006db698890c45419fa094e5e04d6aaa4aa7f684d"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/trace_cpu_stats.txt": {
+      "git_sha": "a6632cbf70e6befc3453fa5040e63740c5614351",
+      "sha256": "fffbae085f0f130a36c9004cac530c90364a95297d64a6c0330f8cc1ed506803"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/ULE_r03/trace_metadata.json": {
+      "git_sha": "14f41ea6e4fd17850918bf66087705771b9d7942",
+      "sha256": "e2784929282f154a9715cfc82e173c117229910e45a92e61c1355db629c68ea5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/build.json": {
+      "git_sha": "4802492275a2d8b8422be6a2c742a6555b60275e",
+      "sha256": "f752e929c6aa29d474d3a44018e439e25f61c1f4d4465c7093ef65e5941d8d47"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/compile.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/cpu_accounting_probe.json": {
+      "git_sha": "69daaccd1ba2026c2793895f1a7d2f987c7c3237",
+      "sha256": "25bc03a5d7d8529e0a2796fe315dd97a4ea57226b56a1a1ab768e57c79bb8a0a"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/environment.json": {
+      "git_sha": "777083fd16c1addfbe96d9a4317f14bbb4296ea2",
+      "sha256": "f4c1b0d64e24e002cca50b99f9ba6bdb9d375861d4ec5190adc6d772644705db"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/parameters.json": {
+      "git_sha": "8a1057186e3a5793ad8e928d2cbd742025aef7a0",
+      "sha256": "2914d9e68212a72a07a03328824d754c829ad54909c0d85f9c104dcab6d0dc8c"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/probe_cpu_samples.csv": {
+      "git_sha": "9c2dad58c1e2a5c6f72da879fe1ee324724f5d32",
+      "sha256": "e664aed1d4dd8409dd0739081239de65fca35646716b8f879a180eece7acbe56"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/probe_fibo.json": {
+      "git_sha": "5462ae18894760467c396c6c474156a5dcc40964",
+      "sha256": "aedc9c8bb1de1a21c0109fe696d49f36e1d50719f908fa07856e909eb2edd176"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/probe_trace/cpu_samples.csv": {
+      "git_sha": "3eaeebae6931ae049bd649baa23d2e02f9ba4a0c",
+      "sha256": "42ccb3d269e837dff10b098297d16377d5160106fd864dc5c534493ae57aa635"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/probe_trace/trace_cpu_stats.txt": {
+      "git_sha": "890517321524b4984b90af6e568bfb15ee20f743",
+      "sha256": "4d744f915fd4a744cfe384faf48f3991e55d1422fe72dceb00232f08fd91def6"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-4/probe_trace/trace_metadata.json": {
+      "git_sha": "5ce6604a4f8891422132d92dd1e48a5c4658cc0c",
+      "sha256": "bf6d920b3629863cc16a4d9aebe7a499c7d017ceebbe487510958f06c0ece812"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40-console.log": {
+      "git_sha": "bd4c3866c6e4f0d5e5f0afa778122fb647a92760",
+      "sha256": "ce45e355c17e61c95f14a67ef2d65f97eb99239956bffac0d5b26c18bff88bd5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/cpu_samples.csv": {
+      "git_sha": "7f1657336da7c971209317e203a4d50855638e73",
+      "sha256": "99ec07e2fba26553885df34542070109c562ff19cfa147f65ae8b9f49dc743a2"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/fibo.json": {
+      "git_sha": "96655df8fdd7754b29131976fe58daa9ecb7fc61",
+      "sha256": "aa42926475e0da06ebfba48d5d6868f63630874d3079d6a31d298093dfe9a684"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/mysql_error.log": {
+      "git_sha": "e8c341d6916c8c57cba92665922e3b860d4c16a1",
+      "sha256": "7e8d8f9505bd129f68865c4a0411d2baa06c23d8e24be26339b99ad77d2d23b2"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/mysql_initialize.log": {
+      "git_sha": "b58603ec0db5f957e8ffdd6683fb1c59fe6d8bbc",
+      "sha256": "2c47385c937e6f0c9883ae207f5d6e74c8fe784faec1195a0f858eb3a6a3b74b"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/proc_raw_cpu_samples.csv": {
+      "git_sha": "712dcd4df72d4f35ba11847043003e93f6f39cb0",
+      "sha256": "3ec1542cb95fcd3460889339cc7102b4c839d2e7367c86cfcf4a92a8a5b54873"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/run.json": {
+      "git_sha": "f8bc580cad105117450b50efa0cac0f04c8a5bdd",
+      "sha256": "9c26eb19a69023ebebe08bc507cdf24eb6173fd45511c76066829aedf3e5672d"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/sysbench_run.log": {
+      "git_sha": "33623f291618e20d0f62582181beb68f948fb571",
+      "sha256": "c5f9d0bd639e316bca962f1b7c8acfcfef91ae33815b8cca03f0efd40df63101"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/trace_cpu_stats.txt": {
+      "git_sha": "b6dc3794c47c1c860b90598cbdbc4d4495735780",
+      "sha256": "d648e9460208417ee5cdd95c7d4e5ac26ffbcfa9ebcaebed2cee458c80245795"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r01/trace_metadata.json": {
+      "git_sha": "ada174c9ba2fc3c9b5e4341f4cb3b5f0f3a6872c",
+      "sha256": "256b3479ce9a52ccbd8fc39acfee94c092c683e3bd98af1199fd954f5063827c"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/cpu_samples.csv": {
+      "git_sha": "a29c2f57cf414310c8ac6299d6d0792753455326",
+      "sha256": "ce75afcfeb110b6f69db0b65466c89d8fb5d7a3008ed7c38d0bee2e53bc54ada"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/fibo.json": {
+      "git_sha": "72526a2513f2653b0c8129a243f3571f55d1fe94",
+      "sha256": "48396a9563167a1b28e6feb2430ae2345918d823a64e308f1e8add7eb05e6383"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/mysql_error.log": {
+      "git_sha": "fcfa100cf49be12c095cce5ab76ccf5ada116a5d",
+      "sha256": "0e9a170c21fc7c5448227c1cc162715ab1e3763d1ff47fe5b335478e040e76c4"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/mysql_initialize.log": {
+      "git_sha": "790e39aee0f984afb75ec80493224a68709d4a41",
+      "sha256": "f87d1be252915b3b08053a839f886d3b91c7590d1b14e5b667c5b37f962fc476"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/proc_raw_cpu_samples.csv": {
+      "git_sha": "3c144fe42c4d903683618cecd34329b432a52851",
+      "sha256": "dd5a5d2782ca5400dd9c12534ca966a7f84479482126ac05960cd1cce518e91b"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/run.json": {
+      "git_sha": "d1c173e14289751fb8bc5565e0981f7014dcc000",
+      "sha256": "8d05169f21192eb73c0692921110d5573820e19977bdbbcc555485b1035fa5b9"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/sysbench_run.log": {
+      "git_sha": "3dfa5ce0eee518e42996b933dd954978aeef9b1c",
+      "sha256": "ac9e99cbeffaac49ca5144c83e4fc12c534ee576f4db25fd08fe9ef105066699"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/trace_cpu_stats.txt": {
+      "git_sha": "dc73b2009aa1d0d61804655b8a0167b6376e72f6",
+      "sha256": "6ac520126a725af637cd977557f72932d0176012e4c2b7e128f82f2efa1323cb"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r02/trace_metadata.json": {
+      "git_sha": "7185f5ac17f64ee8585c567f283de5c8830d95be",
+      "sha256": "c7682d809b81773efc602884bac427aafc0330504c2975831dc4531e89422726"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/cpu_samples.csv": {
+      "git_sha": "7674bfaad26bfffb92bebc6a681ab10f2c9c431c",
+      "sha256": "afc323dceafbfb099ec42cace638c2c60c7dce71851e838890e6e6b17dcc2f8e"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/fibo.json": {
+      "git_sha": "fa38a3b345a8fdaedd0d48e8b3c917ccf93a8ab0",
+      "sha256": "584f0704980029a51358dcdaffdeb24d290bf4b770175d23586777f5a8fcaeb3"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/mysql_error.log": {
+      "git_sha": "d162d8c46119c8c6f03cd9b46ab431dc34c73213",
+      "sha256": "4bae8a78e285b647efda40fe932c712d70597c77c9c167e4c1b2324f8fbba699"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/mysql_initialize.log": {
+      "git_sha": "205080e96e20bcdb410088d42e6b810b0464c6bd",
+      "sha256": "3c7b0d308427e142fd4517e242dbe51c5802d43112d117129849176b23b4fc94"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/proc_raw_cpu_samples.csv": {
+      "git_sha": "68209ac4cabdf7089d8e28f8c325e70abeb9517c",
+      "sha256": "685631d81444a71e408a2d855c369ee320b2b504fdad16f6359701884711c41c"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/run.json": {
+      "git_sha": "c487230e9d63e5217f11a14e93a8f30518c4349d",
+      "sha256": "27c70acb5559d78c9bbb86f0655fb521b70c27254b5fb179c9d35dafdde06c7b"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/sysbench_run.log": {
+      "git_sha": "c6b460f270aa7c0dbb56de044ea93304fd6bc016",
+      "sha256": "3ce03876e624ba2be6b08e81f9e6308cc6d396dfa6e9fd7cee5263297b45ef84"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/trace_cpu_stats.txt": {
+      "git_sha": "0c4e53cc0441339be58b4d6521c22032dd3c345d",
+      "sha256": "a7d06c64281fd628f225c6991cc681f78c18bb2be0168e56b2bb51e3efb32981"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/ULE_r03/trace_metadata.json": {
+      "git_sha": "417fa8570b328fad6aa81076a82ea04fdbd42792",
+      "sha256": "0d6a9fdd452006ed435e97e217412215d651796699a8eeea2747501dcbc0d54c"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/build.json": {
+      "git_sha": "31f349cd019ed8c9304591f664fa08d512a6294e",
+      "sha256": "8fcfbeb5d064f5890e30aa8a78dcffdba1d68170940ba3fa89fb8064823095e4"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/compile.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/cpu_accounting_probe.json": {
+      "git_sha": "83c9d96469cdf891a04f2b911cff7c48f61925dc",
+      "sha256": "e9dc023bce25eda1f28beeb39e05d615be6814c48a5b8e6523e15bda7392ed48"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/environment.json": {
+      "git_sha": "777083fd16c1addfbe96d9a4317f14bbb4296ea2",
+      "sha256": "f4c1b0d64e24e002cca50b99f9ba6bdb9d375861d4ec5190adc6d772644705db"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/parameters.json": {
+      "git_sha": "4705b24dc427e8c76e8219b083413ad8f975c97a",
+      "sha256": "0cb3a29e3a2ec417a72dfff5ef6880580a46b62807a2bc0c08776930620f1f07"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/probe_cpu_samples.csv": {
+      "git_sha": "8c8ce0e30513dd44bdd6638a87560e3eb15a74cc",
+      "sha256": "561b2c80489e50e8ff22c5416019b49a37f3d990ece9cd1996ee1599ae82c14d"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/probe_fibo.json": {
+      "git_sha": "62f7252c1aa147e2c9d1cd06fd875902c79edf9f",
+      "sha256": "295fc6029cbc017df1d1bcfe80308d54db6da5c8dbb9aef00f8283c1d38a07dd"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/probe_trace/cpu_samples.csv": {
+      "git_sha": "be90a3bf62d263afa33ee464fa4a85fe2a0c6b5f",
+      "sha256": "4e9ee1d64a2fc3d9fac6b2d53590f831629abebc8595dda74d4cdfccb3077b1c"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/probe_trace/trace_cpu_stats.txt": {
+      "git_sha": "14aead7faf69db1116f46a9e52e06c5aa61deb4f",
+      "sha256": "416fdf4423cbdcb3f6cbc19251e702a77d1e863271bcfd611b2563b419339c0b"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-40/probe_trace/trace_metadata.json": {
+      "git_sha": "e8d2a2c5293c1990ed9d86ef0c4a61747e0d1e4f",
+      "sha256": "7fd19fd37e5d149211da4a5668eb9e5c8b779131b4572b50e001d77df44a0ff3"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80-console.log": {
+      "git_sha": "bd4c3866c6e4f0d5e5f0afa778122fb647a92760",
+      "sha256": "ce45e355c17e61c95f14a67ef2d65f97eb99239956bffac0d5b26c18bff88bd5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/cpu_samples.csv": {
+      "git_sha": "55cecb191edea2feaa3b76e49a49a765bc9d2125",
+      "sha256": "5b4f767781b2c6775c052157040033caf4a521f5dcb90aa7aa650bca0d9f4bc4"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/fibo.json": {
+      "git_sha": "d6180a4ecaa0b47fb66611cc5706e8a4a5ca0f8c",
+      "sha256": "937b4bcd7e42971059c7e3e3ae1f0e21255c02a31abda7d838a63cb610266d82"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/mysql_error.log": {
+      "git_sha": "98336faee4daad4feb39e927a8917230ba934b07",
+      "sha256": "e1e8f2c1efdca70432a119becd1b161375d4c37520f00dad66e993bc94d22e5d"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/mysql_initialize.log": {
+      "git_sha": "835fde62de3b759f3f4096b04d1f5ce2794853b7",
+      "sha256": "1820843db82bfa2e4ff41682e1d8cf99cdfc77ce14345e5f2b6ebee099356413"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/proc_raw_cpu_samples.csv": {
+      "git_sha": "16509c95c25ef29979f96c7abe262d408ef14ac7",
+      "sha256": "234187cd7d3ea597a957c7a05b889164ea48aa3239d274c6d0a8a15a2654690a"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/run.json": {
+      "git_sha": "348ee0cba28e4eb6ead2ac429e180686178fe4ca",
+      "sha256": "7c95e3f45d9b5b067a60383968bc294535c810f835847d9904ced5fad2b5b7f2"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/sysbench_run.log": {
+      "git_sha": "f8ec0bd7e84a109d9553057253f14f99babe3a0b",
+      "sha256": "0b4f05d6d8c8897093d4715fcb2e32ebd9a122feeb17e1417ae309731396a3d5"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/trace_cpu_stats.txt": {
+      "git_sha": "9fdd8f44b477f83df327fb26c8005988af5d3576",
+      "sha256": "59836b3acb8ec1a8a55671b7ce816f8477f5bd42582e1ddc734dc8c33c3a4905"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r01/trace_metadata.json": {
+      "git_sha": "c8418d08d91564842662b8b9fe2036f4c719d372",
+      "sha256": "efa99c9cc80a6f7542e0b058ed50ecef29c24deffbb1477004701f9901cd9fdd"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/cpu_samples.csv": {
+      "git_sha": "b543dbff658a61a9dd0250c857353533cdac55ae",
+      "sha256": "a98bcb964681dafdfebb73888f551c1fe2dfaaca9019b2d430ef2c3ca3921530"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/fibo.json": {
+      "git_sha": "860890ba8985dc6d5d8b43ee67fddb0679289558",
+      "sha256": "0a1d485adc7bfcef43c083a76d8b5131f6159f519907dd18c920ad4723d34162"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/mysql_error.log": {
+      "git_sha": "68987abbe54e349404a25633f7aa409774a27bcf",
+      "sha256": "fc23ef2fd5ba0a93687f9d90835fb1086ae0af0571658226f1850777067a6b90"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/mysql_initialize.log": {
+      "git_sha": "eacdcd366b435c51b9e517ca8e964c30ae2e3d31",
+      "sha256": "9484102ccf3d59daf214cc6b7a99c9238b72e0b6882c966143f654a7caf558f4"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/proc_raw_cpu_samples.csv": {
+      "git_sha": "6aeea5471f14249f2fd30abd77959181931d46f9",
+      "sha256": "3c5e8e941659a5ba37f825c014efb8d6898d22c4ef99f8ffc94ffac6ee50a280"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/run.json": {
+      "git_sha": "52e6fb8f3c002d4775847b2fccd9def6b56ee072",
+      "sha256": "79fd975b0fa3834ae5ed48bb3465191cb22f49526af3cc50fdc2f7793a4200e7"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/sysbench_run.log": {
+      "git_sha": "2f78fe12f869c3553f449bf7e321bad56abd5fd2",
+      "sha256": "b9fe5b172e9087dc9088cd864672d5198c6cfc7d5017f0d9b66cf5fbdd0133e1"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/trace_cpu_stats.txt": {
+      "git_sha": "9d3d153c995cd84a5488aabfaae24235775bd2eb",
+      "sha256": "69b979567151863b98461b694f399c11aa4c2cb5deae2ee34b30d58ad945e793"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r02/trace_metadata.json": {
+      "git_sha": "da2db2045bbda4469de65454bd42b2049f035513",
+      "sha256": "e999f4fad989091c777ae0b8d5986514d02f1fbedce7dacc5c907b23c4efc382"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/cpu_samples.csv": {
+      "git_sha": "63a9168d7339a0f987bf070333d8c97fc12c5564",
+      "sha256": "c46f3602bb1f41843b8f174c94f8ba3b57e068eb0feca5fc82399b2b93193818"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/fibo.json": {
+      "git_sha": "0a2f03b60baff5f6ef8d82dfeff2646156d5ab86",
+      "sha256": "8ff902031eec5571b0135375a9972e51a4658ab5f04b32ca6b14e6f2c94da587"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/mysql_console.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/mysql_error.log": {
+      "git_sha": "af8e1dcf05e1d67bf9ebdfe5515572b51b7a4cc1",
+      "sha256": "c9f926375d64e6fe8b3f3c106c95721d295826941fb8970441745a61bbc98f28"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/mysql_initialize.log": {
+      "git_sha": "82fd8cfa17247cf31096aa49d50885f1cf2483be",
+      "sha256": "d7298fdc1a97ff1f821ebd9cf644911424235788f909ea29a36f37917f694557"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/proc_raw_cpu_samples.csv": {
+      "git_sha": "8a1fe08fa4b0d0600444002bc8c9f0069c4dc8f0",
+      "sha256": "dd548ca064518660432c3185c0b157859881e07433a7f1eb74f68f27b8ae1149"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/run.json": {
+      "git_sha": "3fa2f2a0dd20c82eda89d270a21dc81380296160",
+      "sha256": "c4fe8913e4047c021f3d8ba65632ae80c360253350ec67b435baf434c223cf98"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/sysbench_prepare.log": {
+      "git_sha": "ee6ed444efeff4914b7944879d097dc667e0d0bf",
+      "sha256": "7c68990e5d6f0e3443e9465826b34aa9486a29a9fa5300186cf803e5c3cf5967"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/sysbench_run.log": {
+      "git_sha": "7dc5785380e39f9f47bd009da8d4c28096fbfd29",
+      "sha256": "9157b53e06e230dc023d10d8875be161e491b3fa92bafd04fa0f07a0fcacc763"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/trace_cpu_stats.txt": {
+      "git_sha": "411dc9e3a82e28dfe8929a8ac613f7ed0cc0ccbf",
+      "sha256": "2860d8bee4d9d576b98d75aff92588864c5e6eba18d5f661f836b8595cdfea31"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/ULE_r03/trace_metadata.json": {
+      "git_sha": "412aa664699a55d7d50799be29c3e7316ca0349f",
+      "sha256": "269d63fc2871e017481e1d25a12549b8c5ea7086af774ce76057f9b10b1c0d4a"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/build.json": {
+      "git_sha": "a0b126ee1a62d712a8569fb1f204a6921aefebb3",
+      "sha256": "7731e7cc5a6432bbcb30ec70d577bac5a6fdf3e2489efd6e1a7a23cfc2a123e2"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/compile.log": {
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/cpu_accounting_probe.json": {
+      "git_sha": "6c125103df1f8d9ed303a8f8a08fde071697ffdd",
+      "sha256": "8857fa1115aefd15a5f81f0fc61ee49068bbe553090719e089ed9c143dd2e0fb"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/environment.json": {
+      "git_sha": "777083fd16c1addfbe96d9a4317f14bbb4296ea2",
+      "sha256": "f4c1b0d64e24e002cca50b99f9ba6bdb9d375861d4ec5190adc6d772644705db"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/parameters.json": {
+      "git_sha": "ef27bf9b47c146835bfa386fe83ed5db5d9c6fcb",
+      "sha256": "97352be7558fcf575964f1ae3ff0560fba82c3d431a6d0570f870aba50716d25"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/probe_cpu_samples.csv": {
+      "git_sha": "ebc35d6634791ba879786d2aae341a5deee22b41",
+      "sha256": "a6fc2c1f6c4d9fc9eb31df0efccd9c2880b56143313773c3be3d075a4a181994"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/probe_fibo.json": {
+      "git_sha": "1f345232713a192fa41d99c7c08e21aae30c1e5b",
+      "sha256": "fe97670f185150e38af402747b0bfdc77f0f276bac7a1ceb6afd11bca1615a87"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/probe_trace/cpu_samples.csv": {
+      "git_sha": "2edc2561be50b9542cb09874dcd672fa21e65d2d",
+      "sha256": "24152c4e76d13678148ff0db83ca627c6352368e373b8dfb92fc684f51a451bb"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/probe_trace/trace_cpu_stats.txt": {
+      "git_sha": "fc7f57e4d4d3a6cec7e26f673a0f19f37d614c4a",
+      "sha256": "5638c85e6f106b7917ebb53a600dbeb2c34ab41d8e3a663893edde08aa89b1db"
+    },
+    "results/ule-thread-sweep-20261201-01/threads-80/probe_trace/trace_metadata.json": {
+      "git_sha": "00ccf1f22731f0ca7a89e7f64543887ac90846b0",
+      "sha256": "5067fc78fcb4c3acfe5738cc4a936236398196491c4b915b70f6e2469a68a0d2"
+    }
+  }
+}
