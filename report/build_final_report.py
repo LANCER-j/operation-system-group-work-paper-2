@@ -9,7 +9,7 @@ from reportlab.lib.utils import ImageReader
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image, PageBreak
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'report/Paper02_Replication_Report_EN.pdf'
+OUT = ROOT / 'report/EX2_Group16.pdf'
 data = json.loads((ROOT / 'results/analysis.json').read_text(encoding='utf-8'))
 sweep = json.loads((ROOT / 'results/ule-thread-sweep-20261201-01/sweep-analysis.json').read_text(encoding='utf-8'))
 audit = json.loads((ROOT / 'results/primary-audit.json').read_text(encoding='utf-8'))
@@ -175,6 +175,7 @@ table([
     ['Jiang Yanmao / 1240033328','Individual contribution is not specified in the available record; no work is attributed without confirmation.'],
 ], [180,WIDTH-180])
 p('This statement describes traceable repository activity, not exclusive authorship of all underlying work. Full names in Chinese and details are in docs/contributions.md. Historical weekly commits and their messages are preserved; the release does not repair missed weekly checks or rewrite older messages.')
+p('Additional recorded activity: GitHub account nniunniu submitted 13 commits of earlier report, figure, configuration and result materials in PR #3 on 29 November. Its account-to-member mapping remains unconfirmed; the conflicting PR is unmerged and is not substituted for this release.', 'SmallText')
 heading('AI usage statement')
 p('Codex assisted source inspection, code and analysis scripts, compatibility diagnosis, automated experiments, figures, writing, verification and packaging. Real runtime logs are retained; test fixtures were not substituted for measurements. Original research and third-party code remain credited to their authors.')
 
@@ -182,7 +183,8 @@ page(); heading('References and evidence map')
 p('[1] J. Bouron, S. Chevalley, B. Lepers, W. Zwaenepoel, R. Gouicem, J. Lawall, G. Muller, and J. Sopena. The Battle of the Schedulers: FreeBSD ULE vs. Linux CFS. <i>2018 USENIX Annual Technical Conference</i>, pp. 85-96. <link href="https://www.usenix.org/system/files/conference/atc18/atc18-bouron.pdf">USENIX paper</link>.')
 p('[2] Author ULE implementation, JBouron/linux, loadbalancing. Fixed commit 8e76f4826daadebce6e7f5fe9cbd48823fd403a0. <link href="https://github.com/JBouron/linux/tree/8e76f4826daadebce6e7f5fe9cbd48823fd403a0">Pinned source</link>.')
 p('[3] Linux kernel v4.9, upstream base commit 69973b830859bc6529a7a0468ba0d80ee5117826. <link href="https://www.kernel.org/pub/linux/kernel/v4.x/linux-4.9.tar.xz">Release archive</link>. License and notices are retained under licenses/.')
-p('[4] CS340 Research Paper Replication, academic year 2026-2027; final-report and Git-history criteria. Local course reference and the latest accessible Moodle submission instructions govern delivery; see docs/submission-requirements.md for the live-check status and date.')
+p('[4] CS340 Research Paper Replication, academic year 2026-2027. The current Moodle instruction PDF was checked on 7 December 2026 and is byte-identical to the retained local reference. <link href="https://moodle.must.edu.mo/mod/resource/view.php?id=1000138">Course instruction</link>.')
+p('[5] Xuan Xie. Final Report Submission Requirements and GitHub Checking. Moodle announcement, 23 November 2026. The final report must be an English PDF named EX2_Group16.pdf, due on 15 December 2026 at 23:59 (Macao time); late submissions are not accepted. The final GitHub check and v1.0 tag were required on 6 December. This release records its actual date and does not claim timely completion of that check. <link href="https://moodle.must.edu.mo/mod/forum/discuss.php?d=54572">Announcement</link>; <link href="https://moodle.must.edu.mo/mod/assign/view.php?id=1023520">assignment deadline</link>.')
 table([
     ['Result','Inspect this evidence'],
     ['Tables 1-2 / Figure 1-2','results/analysis.json and results/primary-audit.json; cfs-main, ule-main, ule-extension40-fixedlimit'],

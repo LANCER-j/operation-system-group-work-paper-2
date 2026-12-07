@@ -60,4 +60,4 @@ sudo python3 experiment/run_experiment.py --scheduler ule --threads 40 --runs 3 
 - C2：部分支持。原批次 ULE 吞吐量为 470.82 ± 6.83 transactions/s，CFS 为 343.98 ± 6.07；平均延迟分别为 169.36 ± 2.63 ms 和 232.27 ± 4.04 ms。CFS 数据库运行包含 Fibo 结束后的阶段，且双方存在被忽略的 SQL 错误；不能声称完全相同持续竞争窗口或零错误性能。
 - 最新扩展：2026-12-01 仅在 ULE 下测试 1、4、16、40、80 个 Sysbench 客户线程，各 3 轮，连接上限固定为 112。Fibo 共同存活份额均值依次为 82.39%、35.04%、0.89%、0.42%、0.65%。所有 16/40/80 线程轮次低于预设 5% 描述性界限；4 线程不满足。不能推导精确阈值，也不能将客户线程数等同于数据库可运行线程总数。
 
-主批次统计见 `results/analysis.json`，审计见 `results/primary-audit.json`；最新扩展的协议、逐轮数据、均值与样本标准差见 `results/ule-thread-sweep-20261201-01/`。两批分别汇总，不合并、不用旧 CFS 作为 12 月的同期对照。完整图表、论文对照和局限见 [英文报告](../report/Paper02_Replication_Report_EN.pdf)。
+主批次统计见 `results/analysis.json`，审计见 `results/primary-audit.json`；最新扩展的协议、逐轮数据、均值与样本标准差见 `results/ule-thread-sweep-20261201-01/`。两批分别汇总，不合并、不用旧 CFS 作为 12 月的同期对照。完整图表、论文对照和局限见 [英文报告](../report/EX2_Group16.pdf)。
