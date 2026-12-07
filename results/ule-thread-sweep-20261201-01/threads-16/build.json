@@ -1,0 +1,15 @@
+{
+  "binary_sha256": "435e873f193616fa5695c5db06a36951ad912be6a17f96624e61d971092c6fa4",
+  "command": [
+    "/usr/bin/gcc",
+    "-O2",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "/home/researcher/paper02/experiment/fibo.c",
+    "-o",
+    "/home/researcher/paper02/results/ule-thread-sweep-20261201-01/threads-16/fibo"
+  ],
+  "source_sha256": "9408468be9e56b3a5d4493c62dfdb37c2a5baea52ad91a366c37309cc6ce22f8"
+}

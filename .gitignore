@@ -6,8 +6,7 @@
 /tools/
 /vm/
 /local/
-/results/
-/report/
+/report/.qa/
 **/__pycache__/
 *.py[cod]
 *.o

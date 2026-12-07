@@ -1,0 +1,8 @@
+variant=cfs
+source_sha=69973b830859bc6529a7a0468ba0d80ee5117826
+kernelrelease=4.9.0-paper02-cfs
+built_utc=2026-10-11T14:50:07Z
+cc=gcc-7
+hostcc=gcc-7
+patches=CFS_log2_GCC7_and_ULE_null_LLC_topology_guard_see_logs
+execution_status=compiled_not_boot_tested

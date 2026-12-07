@@ -1,0 +1,11 @@
+ULE thread-count sweep, 2026-12-01
+Question: Does increasing Sysbench concurrency relative to one Fibo thread consistently deprive Fibo of CPU residency?
+Conditions: 1, 4, 16, 40, 80 Sysbench threads; three formal repeats per condition.
+Predefined nonmonotonic cohort order: 16, 1, 80, 4, 40. Runs within each cohort are consecutive, not randomized.
+Only --threads changes. All other current runner defaults are retained, including fixed Fibo work fib(40)x100, 7-second lead, 10000 events, 10000 table rows, max_connections=112, trace accounting, 0.1-second grid, CPU0 workloads, CPU1 controller.
+Primary metric: Fibo scheduled residency / joint-alive wall duration.
+Secondary: first common fixed window, longest flat sampled interval, database TPS/latency/errors, Fibo completion time.
+Operational severe-deprivation threshold: Fibo share below 5%; descriptive threshold, not proof of unbounded starvation.
+All completed runs must be retained. No previous cohorts enter this sweep's statistics.
+
+Order changed at user request: complete the in-flight 1-thread cohort, then run 4, 80, 40. Actual cohort order is 16, 1, 4, 80, 40. No measured run was interrupted.

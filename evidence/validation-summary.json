@@ -1,15 +1,32 @@
 {
+  "release": "v1.0",
+  "checked_date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
   "primary_audit": "passed",
   "formal_primary_runs": 9,
-  "additional_superseded_extension_runs": 3,
+  "december_sweep_audit": "passed",
+  "formal_december_sweep_runs": 15,
+  "formal_total_runs": 24,
+  "superseded_connection_limit_trials_in_statistics": false,
   "unit_tests": {
     "passed": 8,
     "kind": "offline_counter_and_guard_tests_not_experiment_data"
   },
   "analysis_math_self_test": "passed",
   "formal_trace_integrity": "all_overrun_commit_overrun_dropped_events_zero",
-  "raw_trace_archives": 21,
+  "raw_trace_archives": 32,
+  "raw_trace_scope": "24 formal runs plus 8 precondition accounting probes",
   "raw_archives_verified_after_decompression": true,
   "report_language": "English",
-  "report_scope": "Section 5.1 adapted partial replication and one thread-count extension"
+  "release_asset_zip_count": 4,
+  "manifest_evidence_files": 393,
+  "empty_directory_restore_and_hash_check": "passed",
+  "restored_data_statistics_comparison": "passed_with_relative_and_absolute_tolerance_1e-12",
+  "shell_scripts_syntax_checked": 4,
+  "python_scripts_parsed": 15,
+  "report_pages_rendered_and_visually_reviewed": 8,
+  "report_scope": "Section 5.1 adapted partial replication; fixed-limit 40-thread extension and December thread sweep",
+  "fresh_clean_machine_kernel_build_at_release_time": false,
+  "latest_moodle_requirements_verified": false,
+  "contributions_limitation": "One member's individual work awaits confirmation"
 }

@@ -1,0 +1,58 @@
+sysbench 1.0.11 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 80
+Report intermediate results every 1 second(s)
+Initializing random number generator from seed (1).
+
+
+Initializing worker threads...
+
+Threads started!
+
+[ 1s ] thds: 80 tps: 382.06 qps: 9139.66 (r/w/o: 6656.25/1617.80/865.61) lat (ms,95%): 337.94 err/s: 21.89 reconn/s: 0.00
+[ 2s ] thds: 80 tps: 403.84 qps: 8764.47 (r/w/o: 6236.49/1678.32/849.66) lat (ms,95%): 590.56 err/s: 41.98 reconn/s: 0.00
+[ 3s ] thds: 80 tps: 429.67 qps: 9248.93 (r/w/o: 6557.99/1787.63/903.31) lat (ms,95%): 502.20 err/s: 44.97 reconn/s: 0.00
+[ 4s ] thds: 80 tps: 457.73 qps: 9757.63 (r/w/o: 6937.11/1872.00/948.52) lat (ms,95%): 383.33 err/s: 34.05 reconn/s: 0.00
+[ 5s ] thds: 80 tps: 483.16 qps: 10283.49 (r/w/o: 7304.48/1976.67/1002.34) lat (ms,95%): 350.33 err/s: 34.01 reconn/s: 0.00
+[ 6s ] thds: 80 tps: 489.46 qps: 10249.57 (r/w/o: 7221.74/2022.89/1004.94) lat (ms,95%): 356.70 err/s: 31.03 reconn/s: 0.00
+[ 7s ] thds: 80 tps: 447.41 qps: 9516.76 (r/w/o: 6758.22/1824.68/933.86) lat (ms,95%): 383.33 err/s: 34.03 reconn/s: 0.00
+[ 8s ] thds: 80 tps: 476.10 qps: 10081.99 (r/w/o: 7138.54/1953.32/990.13) lat (ms,95%): 383.33 err/s: 38.93 reconn/s: 0.00
+[ 9s ] thds: 80 tps: 432.46 qps: 9533.18 (r/w/o: 6803.26/1813.94/915.98) lat (ms,95%): 411.96 err/s: 51.05 reconn/s: 0.00
+[ 10s ] thds: 80 tps: 496.33 qps: 10152.92 (r/w/o: 7140.03/2007.26/1005.62) lat (ms,95%): 390.30 err/s: 14.95 reconn/s: 0.00
+[ 11s ] thds: 80 tps: 474.97 qps: 10135.78 (r/w/o: 7210.78/1940.98/984.02) lat (ms,95%): 344.08 err/s: 34.07 reconn/s: 0.00
+[ 12s ] thds: 80 tps: 499.85 qps: 10625.15 (r/w/o: 7524.86/2055.51/1044.79) lat (ms,95%): 344.08 err/s: 42.07 reconn/s: 0.00
+[ 13s ] thds: 80 tps: 513.13 qps: 10828.82 (r/w/o: 7643.99/2118.55/1066.28) lat (ms,95%): 363.18 err/s: 40.01 reconn/s: 0.00
+[ 14s ] thds: 80 tps: 502.12 qps: 10713.60 (r/w/o: 7629.85/2046.50/1037.25) lat (ms,95%): 363.18 err/s: 33.01 reconn/s: 0.00
+[ 15s ] thds: 80 tps: 526.39 qps: 11112.15 (r/w/o: 7872.78/2155.58/1083.80) lat (ms,95%): 325.98 err/s: 31.02 reconn/s: 0.00
+[ 16s ] thds: 80 tps: 485.22 qps: 10554.96 (r/w/o: 7520.86/2008.76/1025.34) lat (ms,95%): 390.30 err/s: 54.91 reconn/s: 0.00
+[ 17s ] thds: 80 tps: 484.69 qps: 9525.48 (r/w/o: 6616.36/1912.71/996.41) lat (ms,95%): 390.30 err/s: 27.04 reconn/s: 0.00
+[ 18s ] thds: 80 tps: 479.08 qps: 10765.27 (r/w/o: 7741.09/2032.09/992.09) lat (ms,95%): 404.61 err/s: 34.93 reconn/s: 0.00
+[ 19s ] thds: 80 tps: 515.05 qps: 10669.36 (r/w/o: 7510.18/2102.13/1057.05) lat (ms,95%): 350.33 err/s: 25.95 reconn/s: 0.00
+[ 20s ] thds: 80 tps: 514.29 qps: 10963.09 (r/w/o: 7780.32/2114.17/1068.59) lat (ms,95%): 383.33 err/s: 40.02 reconn/s: 0.00
+SQL statistics:
+    queries performed:
+        read:                            150360
+        write:                           41048
+        other:                           20740
+        total:                           212148
+    transactions:                        10000  (476.55 per sec.)
+    queries:                             212148 (10109.87 per sec.)
+    ignored errors:                      740    (35.26 per sec.)
+    reconnects:                          0      (0.00 per sec.)
+
+General statistics:
+    total time:                          20.9832s
+    total number of events:              10000
+
+Latency (ms):
+         min:                                 16.71
+         avg:                                167.24
+         max:                               1000.91
+         95th percentile:                    383.33
+         sum:                            1672438.73
+
+Threads fairness:
+    events (avg/stddev):           125.0000/7.65
+    execution time (avg/stddev):   20.9055/0.04
+

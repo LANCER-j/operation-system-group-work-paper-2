@@ -1,0 +1,149 @@
+sysbench 1.0.11 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 4
+Report intermediate results every 1 second(s)
+Initializing random number generator from seed (1).
+
+
+Initializing worker threads...
+
+Threads started!
+
+[ 1s ] thds: 4 tps: 55.55 qps: 1141.20 (r/w/o: 804.64/222.19/114.36) lat (ms,95%): 134.90 err/s: 0.00 reconn/s: 0.00
+[ 2s ] thds: 4 tps: 0.00 qps: 46.09 (r/w/o: 27.18/18.91/0.00) lat (ms,95%): 0.00 err/s: 0.00 reconn/s: 0.00
+[ 3s ] thds: 4 tps: 71.87 qps: 1415.89 (r/w/o: 991.12/282.10/142.66) lat (ms,95%): 1352.03 err/s: 0.00 reconn/s: 0.00
+[ 4s ] thds: 4 tps: 82.87 qps: 1662.42 (r/w/o: 1163.20/332.48/166.74) lat (ms,95%): 86.00 err/s: 0.00 reconn/s: 0.00
+[ 5s ] thds: 4 tps: 95.05 qps: 1866.08 (r/w/o: 1303.75/372.21/190.11) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 6s ] thds: 4 tps: 81.86 qps: 1654.16 (r/w/o: 1161.01/329.44/163.72) lat (ms,95%): 84.47 err/s: 0.00 reconn/s: 0.00
+[ 7s ] thds: 4 tps: 75.97 qps: 1552.42 (r/w/o: 1086.59/313.88/151.94) lat (ms,95%): 82.96 err/s: 0.00 reconn/s: 0.00
+[ 8s ] thds: 4 tps: 94.11 qps: 1882.26 (r/w/o: 1317.58/376.45/188.23) lat (ms,95%): 58.92 err/s: 0.00 reconn/s: 0.00
+[ 9s ] thds: 4 tps: 100.85 qps: 2016.97 (r/w/o: 1411.88/403.39/201.70) lat (ms,95%): 57.87 err/s: 0.00 reconn/s: 0.00
+[ 10s ] thds: 4 tps: 103.13 qps: 2048.56 (r/w/o: 1433.79/408.51/206.26) lat (ms,95%): 57.87 err/s: 0.00 reconn/s: 0.00
+[ 11s ] thds: 4 tps: 57.07 qps: 1155.44 (r/w/o: 809.01/232.29/114.14) lat (ms,95%): 303.33 err/s: 0.00 reconn/s: 0.00
+[ 12s ] thds: 4 tps: 102.83 qps: 2056.60 (r/w/o: 1439.62/411.32/205.66) lat (ms,95%): 54.83 err/s: 0.00 reconn/s: 0.00
+[ 13s ] thds: 4 tps: 87.76 qps: 1755.16 (r/w/o: 1228.61/351.03/175.52) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 14s ] thds: 4 tps: 103.15 qps: 2062.95 (r/w/o: 1444.07/412.59/206.30) lat (ms,95%): 56.84 err/s: 0.00 reconn/s: 0.00
+[ 15s ] thds: 4 tps: 93.99 qps: 1879.82 (r/w/o: 1315.88/375.96/187.98) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 16s ] thds: 4 tps: 95.34 qps: 1906.77 (r/w/o: 1334.74/381.35/190.68) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 17s ] thds: 4 tps: 90.56 qps: 1811.17 (r/w/o: 1267.82/362.23/181.12) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 18s ] thds: 4 tps: 90.26 qps: 1791.22 (r/w/o: 1261.68/349.02/180.53) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 19s ] thds: 4 tps: 97.21 qps: 1919.15 (r/w/o: 1335.89/388.84/194.42) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 20s ] thds: 4 tps: 94.96 qps: 1920.14 (r/w/o: 1350.40/379.83/189.92) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 21s ] thds: 4 tps: 93.98 qps: 1914.51 (r/w/o: 1335.66/389.90/188.95) lat (ms,95%): 59.99 err/s: 1.00 reconn/s: 0.00
+[ 22s ] thds: 4 tps: 97.89 qps: 1934.89 (r/w/o: 1359.51/379.59/195.79) lat (ms,95%): 57.87 err/s: 0.00 reconn/s: 0.00
+[ 23s ] thds: 4 tps: 91.10 qps: 1824.92 (r/w/o: 1278.34/364.38/182.19) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 24s ] thds: 4 tps: 85.04 qps: 1708.80 (r/w/o: 1191.56/347.16/170.08) lat (ms,95%): 78.60 err/s: 0.00 reconn/s: 0.00
+[ 25s ] thds: 4 tps: 83.99 qps: 1687.84 (r/w/o: 1182.89/336.97/167.98) lat (ms,95%): 74.46 err/s: 0.00 reconn/s: 0.00
+[ 26s ] thds: 4 tps: 93.70 qps: 1833.13 (r/w/o: 1278.90/366.82/187.40) lat (ms,95%): 70.55 err/s: 0.00 reconn/s: 0.00
+[ 27s ] thds: 4 tps: 81.96 qps: 1684.18 (r/w/o: 1180.43/339.84/163.92) lat (ms,95%): 77.19 err/s: 0.00 reconn/s: 0.00
+[ 28s ] thds: 4 tps: 96.22 qps: 1907.43 (r/w/o: 1336.10/378.88/192.45) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 29s ] thds: 4 tps: 83.11 qps: 1677.28 (r/w/o: 1182.60/327.44/167.23) lat (ms,95%): 73.13 err/s: 1.00 reconn/s: 0.00
+[ 30s ] thds: 4 tps: 77.82 qps: 1574.41 (r/w/o: 1095.50/323.26/155.64) lat (ms,95%): 87.56 err/s: 0.00 reconn/s: 0.00
+[ 31s ] thds: 4 tps: 94.20 qps: 1856.99 (r/w/o: 1303.80/364.78/188.40) lat (ms,95%): 64.47 err/s: 0.00 reconn/s: 0.00
+[ 32s ] thds: 4 tps: 85.91 qps: 1741.23 (r/w/o: 1217.76/351.64/171.83) lat (ms,95%): 68.05 err/s: 0.00 reconn/s: 0.00
+[ 33s ] thds: 4 tps: 85.10 qps: 1652.90 (r/w/o: 1150.32/332.38/170.20) lat (ms,95%): 97.55 err/s: 0.00 reconn/s: 0.00
+[ 34s ] thds: 4 tps: 88.84 qps: 1824.64 (r/w/o: 1283.64/363.33/177.67) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 35s ] thds: 4 tps: 91.19 qps: 1817.73 (r/w/o: 1270.61/364.75/182.37) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 36s ] thds: 4 tps: 97.03 qps: 1885.62 (r/w/o: 1315.43/376.12/194.06) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 37s ] thds: 4 tps: 88.57 qps: 1786.37 (r/w/o: 1250.96/358.27/177.14) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 38s ] thds: 4 tps: 95.11 qps: 1953.24 (r/w/o: 1370.57/392.45/190.22) lat (ms,95%): 57.87 err/s: 0.00 reconn/s: 0.00
+[ 39s ] thds: 4 tps: 97.30 qps: 1939.05 (r/w/o: 1359.24/385.20/194.61) lat (ms,95%): 62.19 err/s: 0.00 reconn/s: 0.00
+[ 40s ] thds: 4 tps: 95.08 qps: 1901.62 (r/w/o: 1331.13/380.32/190.16) lat (ms,95%): 62.19 err/s: 0.00 reconn/s: 0.00
+[ 41s ] thds: 4 tps: 94.91 qps: 1898.24 (r/w/o: 1328.77/379.65/189.82) lat (ms,95%): 73.13 err/s: 0.00 reconn/s: 0.00
+[ 42s ] thds: 4 tps: 84.02 qps: 1687.38 (r/w/o: 1179.27/340.08/168.04) lat (ms,95%): 81.48 err/s: 0.00 reconn/s: 0.00
+[ 43s ] thds: 4 tps: 90.96 qps: 1788.18 (r/w/o: 1258.42/347.84/181.92) lat (ms,95%): 80.03 err/s: 0.00 reconn/s: 0.00
+[ 44s ] thds: 4 tps: 82.06 qps: 1651.22 (r/w/o: 1154.85/332.25/164.12) lat (ms,95%): 78.60 err/s: 0.00 reconn/s: 0.00
+[ 45s ] thds: 4 tps: 98.94 qps: 1984.80 (r/w/o: 1383.16/403.76/197.88) lat (ms,95%): 57.87 err/s: 0.00 reconn/s: 0.00
+[ 46s ] thds: 4 tps: 89.37 qps: 1802.36 (r/w/o: 1262.15/361.47/178.75) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 47s ] thds: 4 tps: 81.50 qps: 1620.93 (r/w/o: 1139.98/317.95/163.00) lat (ms,95%): 75.82 err/s: 0.00 reconn/s: 0.00
+[ 48s ] thds: 4 tps: 66.93 qps: 1347.23 (r/w/o: 937.92/275.46/133.85) lat (ms,95%): 74.46 err/s: 0.00 reconn/s: 0.00
+[ 49s ] thds: 4 tps: 79.51 qps: 1565.45 (r/w/o: 1100.77/305.66/159.02) lat (ms,95%): 125.52 err/s: 0.00 reconn/s: 0.00
+[ 50s ] thds: 4 tps: 77.12 qps: 1553.19 (r/w/o: 1086.54/312.42/154.23) lat (ms,95%): 81.48 err/s: 0.00 reconn/s: 0.00
+[ 51s ] thds: 4 tps: 92.93 qps: 1871.83 (r/w/o: 1306.14/379.82/185.87) lat (ms,95%): 74.46 err/s: 0.00 reconn/s: 0.00
+[ 52s ] thds: 4 tps: 89.07 qps: 1768.36 (r/w/o: 1245.96/344.27/178.14) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 53s ] thds: 4 tps: 92.15 qps: 1856.02 (r/w/o: 1291.10/380.62/184.30) lat (ms,95%): 70.55 err/s: 0.00 reconn/s: 0.00
+[ 54s ] thds: 4 tps: 84.71 qps: 1694.12 (r/w/o: 1185.88/338.82/169.41) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 55s ] thds: 4 tps: 93.11 qps: 1862.23 (r/w/o: 1303.56/372.45/186.22) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 56s ] thds: 4 tps: 95.26 qps: 1872.04 (r/w/o: 1316.55/364.98/190.51) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 57s ] thds: 4 tps: 90.88 qps: 1831.68 (r/w/o: 1275.39/375.52/180.77) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 58s ] thds: 4 tps: 89.81 qps: 1815.06 (r/w/o: 1271.24/363.21/180.61) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 59s ] thds: 4 tps: 64.44 qps: 1288.73 (r/w/o: 902.11/257.75/128.87) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 60s ] thds: 4 tps: 96.24 qps: 1924.72 (r/w/o: 1347.31/384.94/192.47) lat (ms,95%): 74.46 err/s: 0.00 reconn/s: 0.00
+[ 61s ] thds: 4 tps: 89.72 qps: 1794.37 (r/w/o: 1256.06/358.87/179.44) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 62s ] thds: 4 tps: 94.45 qps: 1889.07 (r/w/o: 1322.35/377.81/188.91) lat (ms,95%): 64.47 err/s: 0.00 reconn/s: 0.00
+[ 63s ] thds: 4 tps: 96.55 qps: 1913.95 (r/w/o: 1338.66/382.19/193.10) lat (ms,95%): 58.92 err/s: 0.00 reconn/s: 0.00
+[ 64s ] thds: 4 tps: 92.92 qps: 1839.48 (r/w/o: 1289.93/363.70/185.85) lat (ms,95%): 64.47 err/s: 0.00 reconn/s: 0.00
+[ 65s ] thds: 4 tps: 90.04 qps: 1824.72 (r/w/o: 1284.51/360.14/180.07) lat (ms,95%): 66.84 err/s: 0.00 reconn/s: 0.00
+[ 66s ] thds: 4 tps: 96.11 qps: 1934.28 (r/w/o: 1345.59/396.47/192.23) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 67s ] thds: 4 tps: 92.96 qps: 1856.15 (r/w/o: 1301.40/368.83/185.91) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 68s ] thds: 4 tps: 85.93 qps: 1718.62 (r/w/o: 1203.04/343.72/171.86) lat (ms,95%): 78.60 err/s: 0.00 reconn/s: 0.00
+[ 69s ] thds: 4 tps: 87.13 qps: 1745.67 (r/w/o: 1219.86/351.54/174.27) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 70s ] thds: 4 tps: 64.96 qps: 1287.27 (r/w/o: 901.49/255.85/129.93) lat (ms,95%): 331.91 err/s: 0.00 reconn/s: 0.00
+[ 71s ] thds: 4 tps: 92.07 qps: 1841.34 (r/w/o: 1288.94/368.27/184.13) lat (ms,95%): 62.19 err/s: 0.00 reconn/s: 0.00
+[ 72s ] thds: 4 tps: 98.01 qps: 1972.21 (r/w/o: 1380.14/396.04/196.02) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 73s ] thds: 4 tps: 99.53 qps: 1990.62 (r/w/o: 1393.43/398.12/199.06) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 74s ] thds: 4 tps: 95.39 qps: 1894.69 (r/w/o: 1326.39/377.53/190.77) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 75s ] thds: 4 tps: 102.94 qps: 2069.89 (r/w/o: 1450.22/413.78/205.89) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 76s ] thds: 4 tps: 106.94 qps: 2093.78 (r/w/o: 1462.15/417.76/213.88) lat (ms,95%): 57.87 err/s: 0.00 reconn/s: 0.00
+[ 77s ] thds: 4 tps: 100.96 qps: 2066.15 (r/w/o: 1448.40/415.83/201.92) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 78s ] thds: 4 tps: 89.09 qps: 1737.83 (r/w/o: 1215.28/344.36/178.19) lat (ms,95%): 78.60 err/s: 0.00 reconn/s: 0.00
+[ 79s ] thds: 4 tps: 66.08 qps: 1365.64 (r/w/o: 957.15/276.33/132.16) lat (ms,95%): 219.36 err/s: 0.00 reconn/s: 0.00
+[ 80s ] thds: 4 tps: 107.49 qps: 2126.86 (r/w/o: 1493.88/418.01/214.98) lat (ms,95%): 56.84 err/s: 0.00 reconn/s: 0.00
+[ 81s ] thds: 4 tps: 97.28 qps: 1968.69 (r/w/o: 1372.97/401.16/194.56) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 82s ] thds: 4 tps: 97.38 qps: 1914.80 (r/w/o: 1339.46/379.58/195.75) lat (ms,95%): 58.92 err/s: 0.99 reconn/s: 0.00
+[ 83s ] thds: 4 tps: 79.07 qps: 1603.51 (r/w/o: 1131.07/314.30/158.15) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 84s ] thds: 4 tps: 96.23 qps: 1936.55 (r/w/o: 1350.17/393.92/192.45) lat (ms,95%): 69.29 err/s: 0.00 reconn/s: 0.00
+[ 85s ] thds: 4 tps: 99.38 qps: 2001.66 (r/w/o: 1402.37/400.53/198.76) lat (ms,95%): 64.47 err/s: 0.00 reconn/s: 0.00
+[ 86s ] thds: 4 tps: 99.49 qps: 1991.69 (r/w/o: 1392.79/399.93/198.97) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 87s ] thds: 4 tps: 100.48 qps: 2009.66 (r/w/o: 1406.76/401.93/200.97) lat (ms,95%): 56.84 err/s: 0.00 reconn/s: 0.00
+[ 88s ] thds: 4 tps: 70.60 qps: 1412.06 (r/w/o: 988.44/282.41/141.21) lat (ms,95%): 272.27 err/s: 0.00 reconn/s: 0.00
+[ 89s ] thds: 4 tps: 96.61 qps: 1919.06 (r/w/o: 1343.44/382.40/193.21) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 90s ] thds: 4 tps: 95.89 qps: 1901.78 (r/w/o: 1334.44/375.56/191.78) lat (ms,95%): 75.82 err/s: 0.00 reconn/s: 0.00
+[ 91s ] thds: 4 tps: 92.57 qps: 1880.35 (r/w/o: 1312.96/382.24/185.15) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 92s ] thds: 4 tps: 103.58 qps: 2071.59 (r/w/o: 1450.11/414.32/207.16) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 93s ] thds: 4 tps: 90.26 qps: 1805.24 (r/w/o: 1263.67/361.05/180.52) lat (ms,95%): 68.05 err/s: 0.00 reconn/s: 0.00
+[ 94s ] thds: 4 tps: 93.77 qps: 1875.36 (r/w/o: 1312.75/375.07/187.54) lat (ms,95%): 62.19 err/s: 0.00 reconn/s: 0.00
+[ 95s ] thds: 4 tps: 91.07 qps: 1817.36 (r/w/o: 1274.96/360.27/182.14) lat (ms,95%): 66.84 err/s: 0.00 reconn/s: 0.00
+[ 96s ] thds: 4 tps: 89.89 qps: 1801.73 (r/w/o: 1258.41/363.54/179.77) lat (ms,95%): 62.19 err/s: 0.00 reconn/s: 0.00
+[ 97s ] thds: 4 tps: 99.95 qps: 1991.03 (r/w/o: 1395.32/395.81/199.90) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 98s ] thds: 4 tps: 65.05 qps: 1308.98 (r/w/o: 914.68/264.20/130.10) lat (ms,95%): 297.92 err/s: 0.00 reconn/s: 0.00
+[ 99s ] thds: 4 tps: 101.00 qps: 2013.07 (r/w/o: 1411.05/400.01/202.01) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 100s ] thds: 4 tps: 97.99 qps: 1945.84 (r/w/o: 1365.89/383.97/195.98) lat (ms,95%): 66.84 err/s: 0.00 reconn/s: 0.00
+[ 101s ] thds: 4 tps: 91.67 qps: 1854.32 (r/w/o: 1292.35/378.64/183.34) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 102s ] thds: 4 tps: 95.34 qps: 1906.72 (r/w/o: 1334.70/381.34/190.67) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 103s ] thds: 4 tps: 103.60 qps: 2025.23 (r/w/o: 1415.57/402.46/207.21) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 104s ] thds: 4 tps: 96.42 qps: 1974.64 (r/w/o: 1385.06/396.74/192.84) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 105s ] thds: 4 tps: 99.76 qps: 1983.14 (r/w/o: 1387.60/396.03/199.51) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 106s ] thds: 4 tps: 98.28 qps: 1951.56 (r/w/o: 1369.90/385.10/196.56) lat (ms,95%): 62.19 err/s: 0.00 reconn/s: 0.00
+[ 107s ] thds: 4 tps: 51.98 qps: 1066.52 (r/w/o: 742.67/219.90/103.95) lat (ms,95%): 411.96 err/s: 0.00 reconn/s: 0.00
+[ 108s ] thds: 4 tps: 88.95 qps: 1778.94 (r/w/o: 1245.26/355.79/177.89) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 109s ] thds: 4 tps: 104.98 qps: 2075.53 (r/w/o: 1458.67/406.91/209.95) lat (ms,95%): 57.87 err/s: 0.00 reconn/s: 0.00
+[ 110s ] thds: 4 tps: 89.55 qps: 1814.91 (r/w/o: 1264.67/371.14/179.10) lat (ms,95%): 66.84 err/s: 0.00 reconn/s: 0.00
+[ 111s ] thds: 4 tps: 89.32 qps: 1786.43 (r/w/o: 1250.50/357.29/178.64) lat (ms,95%): 64.47 err/s: 0.00 reconn/s: 0.00
+SQL statistics:
+    queries performed:
+        read:                            140042
+        write:                           40005
+        other:                           20003
+        total:                           200050
+    transactions:                        10000  (89.52 per sec.)
+    queries:                             200050 (1790.92 per sec.)
+    ignored errors:                      3      (0.03 per sec.)
+    reconnects:                          0      (0.00 per sec.)
+
+General statistics:
+    total time:                          111.7004s
+    total number of events:              10000
+
+Latency (ms):
+         min:                                 17.88
+         avg:                                 44.65
+         max:                               1447.31
+         95th percentile:                     68.05
+         sum:                             446514.03
+
+Threads fairness:
+    events (avg/stddev):           2500.0000/6.28
+    execution time (avg/stddev):   111.6285/0.01
+

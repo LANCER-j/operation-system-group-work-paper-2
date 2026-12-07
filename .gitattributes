@@ -5,3 +5,9 @@
 *.md text eol=lf
 *.json text eol=lf
 *.ps1 text eol=crlf
+*.pdf binary
+*.png binary
+*.zip binary
+# Preserve measured evidence bytes across Windows and Linux checkouts.
+/results/** -text -whitespace
+/evidence/kernel-configs/** -text -whitespace

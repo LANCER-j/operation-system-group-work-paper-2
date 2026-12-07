@@ -1,0 +1,97 @@
+{
+  "buffer_kb_per_cpu": 65536,
+  "cpu": 0,
+  "cpu_stats": {
+    "bytes": "32421764",
+    "commit overrun": "0",
+    "dropped events": "0",
+    "entries": "476748",
+    "now ts": "157720.896098",
+    "oldest event ts": "157565.771826",
+    "overrun": "0",
+    "read events": "0"
+  },
+  "end_monotonic": 157720.895819382,
+  "includes_interrupt_and_possible_guest_steal_time": true,
+  "initial_tids": {
+    "fibo": [
+      5698
+    ],
+    "mysql": [
+      5659
+    ],
+    "sysbench": [
+      5699
+    ]
+  },
+  "instance": "/sys/kernel/debug/tracing/instances/paper02_5617_ccb62c02",
+  "interval": 0.1,
+  "measurement": "scheduled_residency_seconds",
+  "origin_monotonic": 157567.727396702,
+  "parser": {
+    "comm_mismatches": {
+      "5659:python3": 1,
+      "5698:python3": 1,
+      "5699:python3": 1
+    },
+    "first_event_time": 157565.771826,
+    "first_switch_time": 157565.771826,
+    "fork_events": 40,
+    "includes_interrupt_and_possible_guest_steal_time": true,
+    "last_event_time": 157720.857622,
+    "last_switch_time": 157720.857622,
+    "learned_tids": {
+      "5659": "mysql",
+      "5660": "mysql",
+      "5661": "mysql",
+      "5662": "mysql",
+      "5663": "mysql",
+      "5664": "mysql",
+      "5665": "mysql",
+      "5666": "mysql",
+      "5667": "mysql",
+      "5668": "mysql",
+      "5669": "mysql",
+      "5670": "mysql",
+      "5671": "mysql",
+      "5673": "mysql",
+      "5674": "mysql",
+      "5675": "mysql",
+      "5676": "mysql",
+      "5677": "mysql",
+      "5678": "mysql",
+      "5679": "mysql",
+      "5680": "mysql",
+      "5681": "mysql",
+      "5682": "mysql",
+      "5683": "mysql",
+      "5684": "mysql",
+      "5686": "mysql",
+      "5687": "mysql",
+      "5688": "mysql",
+      "5695": "mysql",
+      "5696": "mysql",
+      "5697": "mysql",
+      "5698": "fibo",
+      "5699": "sysbench"
+    },
+    "matched_intervals": 458646,
+    "measurement": "scheduled_residency_seconds",
+    "switch_events": 476681,
+    "total_residency_s": {
+      "fibo": 80.39267999885487,
+      "mysql": 60.94995799785829,
+      "sysbench": 11.188079005223699
+    }
+  },
+  "recording_started_monotonic": 157565.769429991,
+  "recording_stopped_monotonic": 157720.895934576,
+  "roots": {
+    "fibo": 5698,
+    "mysql": 5659,
+    "sysbench": 5699
+  },
+  "status": "completed",
+  "trace_clock": "local global counter uptime perf [mono] mono_raw x86-tsc",
+  "tracing_cpumask": "1\n\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}

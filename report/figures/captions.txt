@@ -1,0 +1,3 @@
+Figure 1. Cumulative scheduled residency in the first completed trial of each 80-thread condition. The dotted line marks Sysbench launch. Values come from sched_switch traces and can include interrupts and guest descheduling.
+
+Figure 2. Main comparison and thread-count extension. Points are means of three completed runs; error bars are sample standard deviations. Fibo share uses only the joint-alive interval. Labels identify scheduler and Sysbench thread count.

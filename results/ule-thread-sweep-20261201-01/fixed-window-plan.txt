@@ -1,0 +1,1 @@
+Fixed-window secondary analyses were specified before viewing sweep results: first 5, 10 and 20 seconds after Sysbench launch, reported for all conditions only if every run has both workloads alive for the entire window. Unsupported windows are marked unavailable; no substitution based on the observed effect.

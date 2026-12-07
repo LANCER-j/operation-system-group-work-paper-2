@@ -1,0 +1,123 @@
+{
+  "accounting": "trace",
+  "authoritative_cpu_source": "sched_switch_trace",
+  "commands": [
+    [
+      "/usr/sbin/mysqld",
+      "--no-defaults",
+      "--initialize-insecure",
+      "--user=root",
+      "--datadir=/tmp/paper02-mysql-8dwmb513/data"
+    ],
+    [
+      "/usr/sbin/mysqld",
+      "--no-defaults",
+      "--user=root",
+      "--datadir=/tmp/paper02-mysql-8dwmb513/data",
+      "--socket=/tmp/paper02-mysql-8dwmb513/mysql.sock",
+      "--pid-file=/tmp/paper02-mysql-8dwmb513/mysql.pid",
+      "--skip-networking",
+      "--log-error=/home/researcher/paper02/results/cfs-main/CFS_r03/mysql_error.log",
+      "--innodb-buffer-pool-size=128M",
+      "--innodb-log-file-size=16M",
+      "--max-connections=112",
+      "--performance-schema=OFF"
+    ],
+    [
+      "/usr/bin/sysbench",
+      "/usr/share/sysbench/oltp_read_write.lua",
+      "--db-driver=mysql",
+      "--mysql-socket=/tmp/paper02-mysql-8dwmb513/mysql.sock",
+      "--mysql-user=root",
+      "--mysql-password=",
+      "--mysql-db=sbtest",
+      "--tables=1",
+      "--table-size=10000",
+      "--threads=80",
+      "--rand-seed=1",
+      "prepare"
+    ],
+    [
+      "/home/researcher/paper02/results/cfs-main/fibo",
+      "40",
+      "100"
+    ],
+    [
+      "/usr/bin/sysbench",
+      "/usr/share/sysbench/oltp_read_write.lua",
+      "--db-driver=mysql",
+      "--mysql-socket=/tmp/paper02-mysql-8dwmb513/mysql.sock",
+      "--mysql-user=root",
+      "--mysql-password=",
+      "--mysql-db=sbtest",
+      "--tables=1",
+      "--table-size=10000",
+      "--threads=80",
+      "--rand-seed=1",
+      "--events=10000",
+      "--time=0",
+      "--report-interval=1",
+      "run"
+    ]
+  ],
+  "cpu_shares": {
+    "database": "1024",
+    "fibo": "1024"
+  },
+  "fibo_end_elapsed_s": 35.046286278,
+  "fibo_finished_before_sysbench": true,
+  "fibo_launch_elapsed_s": 0.0023633259999940037,
+  "final_counters": {
+    "database_cpu_s": 15.262668999999647,
+    "elapsed_s": 36.466903599999995,
+    "fibo_cpu_s": 20.895155000000898,
+    "fibo_state": "trace",
+    "mysql_cpu_s": 12.745610000002245,
+    "mysql_state": "trace",
+    "sysbench_cpu_s": 2.5170589999974027,
+    "sysbench_state": "trace"
+  },
+  "finished_utc": "2026-10-11T15:05:05Z",
+  "label": "CFS_r03",
+  "observed_affinity": {
+    "fibo": [
+      0
+    ],
+    "mysql": [
+      0
+    ],
+    "sysbench": [
+      0
+    ]
+  },
+  "observed_cgroups": {
+    "fibo": "4:cpu,cpuacct:/paper02_1738_3_cfs/fibo\n3:freezer:/\n2:cpuset:/\n1:name=systemd:/user.slice/user-1000.slice/session-1.scope\n0::/user.slice/user-1000.slice/session-1.scope\n",
+    "mysql": "4:cpu,cpuacct:/paper02_1738_3_cfs/database\n3:freezer:/\n2:cpuset:/\n1:name=systemd:/user.slice/user-1000.slice/session-1.scope\n0::/user.slice/user-1000.slice/session-1.scope\n",
+    "sysbench": "4:cpu,cpuacct:/paper02_1738_3_cfs/database\n3:freezer:/\n2:cpuset:/\n1:name=systemd:/user.slice/user-1000.slice/session-1.scope\n0::/user.slice/user-1000.slice/session-1.scope\n"
+  },
+  "pids": {
+    "fibo": 2554,
+    "mysql": 2408,
+    "sysbench": 2555
+  },
+  "proc_counters_valid_for_analysis": false,
+  "proc_final_counters": {
+    "database_cpu_s": 15.19,
+    "elapsed_s": 36.466827282999986,
+    "fibo_cpu_s": 20.93,
+    "fibo_state": "gone",
+    "mysql_cpu_s": 12.62,
+    "mysql_state": "S",
+    "sysbench_cpu_s": 2.57,
+    "sysbench_state": "gone"
+  },
+  "returncodes": {
+    "fibo": 0,
+    "sysbench": 0
+  },
+  "scheduler": "cfs",
+  "smoke": false,
+  "status": "completed",
+  "sysbench_end_elapsed_s": 36.466821181,
+  "sysbench_launch_elapsed_s": 7.006175775999992
+}

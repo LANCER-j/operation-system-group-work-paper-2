@@ -1,0 +1,14 @@
+elapsed_s,fibo_cpu_s,mysql_cpu_s,sysbench_cpu_s,database_cpu_s,fibo_state,mysql_state,sysbench_state
+0.0,0.0,0.0,0.0,0.0,trace,not_started,not_started
+0.1,0.09492065600352362,0.0,0.0,0.0,trace,not_started,not_started
+0.2,0.19492065600934438,0.0,0.0,0.0,trace,not_started,not_started
+0.30000000000000004,0.2949206559860613,0.0,0.0,0.0,trace,not_started,not_started
+0.4,0.3948916559747886,0.0,0.0,0.0,trace,not_started,not_started
+0.5,0.49489165598060936,0.0,0.0,0.0,trace,not_started,not_started
+0.6000000000000001,0.5948916559864301,0.0,0.0,0.0,trace,not_started,not_started
+0.7000000000000001,0.6948916559922509,0.0,0.0,0.0,trace,not_started,not_started
+0.8,0.7948916559689678,0.0,0.0,0.0,trace,not_started,not_started
+0.9,0.8948916559747886,0.0,0.0,0.0,trace,not_started,not_started
+1.0,0.9948916559806094,0.0,0.0,0.0,trace,not_started,not_started
+1.1,1.0670179999724496,0.0,0.0,0.0,trace,not_started,not_started
+1.133059977000812,1.0670179999724496,0.0,0.0,0.0,trace,not_started,not_started

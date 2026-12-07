@@ -1,0 +1,1 @@
+Linux paper02-build 4.9.0-paper02-ule #4 SMP 2018-05-02 15:39:10 UTC x86_64 x86_64 x86_64 GNU/Linux

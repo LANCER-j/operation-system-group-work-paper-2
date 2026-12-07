@@ -1,0 +1,761 @@
+{
+  "status": "passed",
+  "formal_runs": 15,
+  "groups": [
+    {
+      "threads": 1,
+      "n": 3,
+      "metrics": {
+        "fibo_share_pct": {
+          "n": 3,
+          "mean": 82.38600862475712,
+          "sd": 0.39355986437173046,
+          "minimum": 81.97831584375146,
+          "maximum": 82.76372080856386
+        },
+        "database_share_pct": {
+          "n": 3,
+          "mean": 17.304784389916247,
+          "sd": 0.3475413248070397,
+          "minimum": 16.97225699193777,
+          "maximum": 17.665609440781648
+        },
+        "other_or_idle_share_pct": {
+          "n": 3,
+          "mean": 0.3092069853266324,
+          "sd": 0.046049328444633275,
+          "minimum": 0.26402219949837047,
+          "maximum": 0.3560747154668924
+        },
+        "overlap_seconds": {
+          "n": 3,
+          "mean": 92.88739481999073,
+          "sd": 2.713215035574184,
+          "minimum": 90.76522327499697,
+          "maximum": 95.9444331919949
+        },
+        "fibo_wall_seconds": {
+          "n": 3,
+          "mean": 99.85045928833333,
+          "sd": 2.7281977531645225,
+          "minimum": 97.682157225,
+          "maximum": 102.913729468
+        },
+        "longest_flat_seconds": {
+          "n": 3,
+          "mean": 0.10000000000000142,
+          "sd": 7.105427357601002e-15,
+          "minimum": 0.09999999999999432,
+          "maximum": 0.10000000000000853
+        },
+        "tps": {
+          "n": 3,
+          "mean": 47.56666666666667,
+          "sd": 1.7048851378709777,
+          "minimum": 45.69,
+          "maximum": 49.02
+        },
+        "latency_ms": {
+          "n": 3,
+          "mean": 21.026666666666667,
+          "sd": 0.7613365440679527,
+          "minimum": 20.39,
+          "maximum": 21.87
+        },
+        "ignored_errors": {
+          "n": 3,
+          "mean": 0,
+          "sd": 0.0,
+          "minimum": 0,
+          "maximum": 0
+        },
+        "first_5_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 83.5706967285266,
+          "sd": 0.2037959417879215,
+          "minimum": 83.37525763188937,
+          "maximum": 83.78193039719349
+        },
+        "first_10_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 83.64324166231448,
+          "sd": 0.33530718465323,
+          "minimum": 83.29983160671908,
+          "maximum": 83.96981133542236
+        },
+        "first_20_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 83.71616979796218,
+          "sd": 0.4580056272754095,
+          "minimum": 83.36683373837111,
+          "maximum": 84.23470174374481
+        }
+      },
+      "runs_below_five_percent": 0
+    },
+    {
+      "threads": 4,
+      "n": 3,
+      "metrics": {
+        "fibo_share_pct": {
+          "n": 3,
+          "mean": 35.042752903952334,
+          "sd": 1.1364005422551717,
+          "minimum": 33.78308885774985,
+          "maximum": 35.99092603414853
+        },
+        "database_share_pct": {
+          "n": 3,
+          "mean": 64.52907651119581,
+          "sd": 1.1191692883389082,
+          "minimum": 63.60828508329864,
+          "maximum": 65.77474113175813
+        },
+        "other_or_idle_share_pct": {
+          "n": 3,
+          "mean": 0.42817058485185555,
+          "sd": 0.023715257405530706,
+          "minimum": 0.4007888825528312,
+          "maximum": 0.44217001049202054
+        },
+        "overlap_seconds": {
+          "n": 3,
+          "mean": 112.20348255067559,
+          "sd": 0.40738714476731513,
+          "minimum": 111.81469026801642,
+          "maximum": 112.62721405000775
+        },
+        "fibo_wall_seconds": {
+          "n": 3,
+          "mean": 153.496424424,
+          "sd": 0.3665680166016804,
+          "minimum": 153.077740302,
+          "maximum": 153.759616418
+        },
+        "longest_flat_seconds": {
+          "n": 3,
+          "mean": 0.9333333333333348,
+          "sd": 0.40414518843273994,
+          "minimum": 0.5,
+          "maximum": 1.3000000000000043
+        },
+        "tps": {
+          "n": 3,
+          "mean": 89.20333333333333,
+          "sd": 0.34239353576452175,
+          "minimum": 88.84,
+          "maximum": 89.52
+        },
+        "latency_ms": {
+          "n": 3,
+          "mean": 44.81,
+          "sd": 0.17088007490635237,
+          "minimum": 44.65,
+          "maximum": 44.99
+        },
+        "ignored_errors": {
+          "n": 3,
+          "mean": 3,
+          "sd": 1.0,
+          "minimum": 2,
+          "maximum": 4
+        },
+        "first_5_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 31.238974911918113,
+          "sd": 7.203873521881053,
+          "minimum": 24.550755831015323,
+          "maximum": 38.86637616128274
+        },
+        "first_10_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 32.12952033167593,
+          "sd": 5.469014851611613,
+          "minimum": 28.402834978652542,
+          "maximum": 38.40806239856843
+        },
+        "first_20_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 34.765399374958896,
+          "sd": 3.974868967060174,
+          "minimum": 31.747876791611766,
+          "maximum": 39.26924019805405
+        }
+      },
+      "runs_below_five_percent": 0
+    },
+    {
+      "threads": 16,
+      "n": 3,
+      "metrics": {
+        "fibo_share_pct": {
+          "n": 3,
+          "mean": 0.890618504357183,
+          "sd": 0.1595713203496454,
+          "minimum": 0.7529070245550783,
+          "maximum": 1.0654915424984992
+        },
+        "database_share_pct": {
+          "n": 3,
+          "mean": 98.58864437396748,
+          "sd": 0.20576092340933594,
+          "minimum": 98.4606946205066,
+          "maximum": 98.82599515168833
+        },
+        "other_or_idle_share_pct": {
+          "n": 3,
+          "mean": 0.5207371216753387,
+          "sd": 0.14400749906821775,
+          "minimum": 0.42109782375659677,
+          "maximum": 0.685848433475428
+        },
+        "overlap_seconds": {
+          "n": 3,
+          "mean": 94.18003420566674,
+          "sd": 1.3845286718818857,
+          "minimum": 92.64663491302053,
+          "maximum": 95.33844114097883
+        },
+        "fibo_wall_seconds": {
+          "n": 3,
+          "mean": 165.983407494,
+          "sd": 5.410985031965918,
+          "minimum": 159.865688905,
+          "maximum": 170.141765977
+        },
+        "longest_flat_seconds": {
+          "n": 3,
+          "mean": 20.433333333333334,
+          "sd": 4.104063027456248,
+          "minimum": 16.0,
+          "maximum": 24.1
+        },
+        "tps": {
+          "n": 3,
+          "mean": 106.63333333333334,
+          "sd": 1.8530335488957885,
+          "minimum": 105.18,
+          "maximum": 108.72
+        },
+        "latency_ms": {
+          "n": 3,
+          "mean": 149.91,
+          "sd": 2.587141279482042,
+          "minimum": 147.0,
+          "maximum": 151.95
+        },
+        "ignored_errors": {
+          "n": 3,
+          "mean": 6.666666666666667,
+          "sd": 3.511884584284246,
+          "minimum": 3,
+          "maximum": 10
+        },
+        "first_5_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 0.48414745006236143,
+          "sd": 0.12904799760738347,
+          "minimum": 0.3839568573235219,
+          "maximum": 0.6297664059693808
+        },
+        "first_10_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 0.45067313700693096,
+          "sd": 0.27036220683516793,
+          "minimum": 0.19197842866176096,
+          "maximum": 0.7313595436096065
+        },
+        "first_20_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 0.5128182352982883,
+          "sd": 0.32051506017116443,
+          "minimum": 0.20212921446535415,
+          "maximum": 0.8423297720054101
+        }
+      },
+      "runs_below_five_percent": 3
+    },
+    {
+      "threads": 40,
+      "n": 3,
+      "metrics": {
+        "fibo_share_pct": {
+          "n": 3,
+          "mean": 0.41909824199942836,
+          "sd": 0.10176801871105393,
+          "minimum": 0.35617921929484486,
+          "maximum": 0.5365090597338718
+        },
+        "database_share_pct": {
+          "n": 3,
+          "mean": 99.24504995595801,
+          "sd": 0.1168755767972129,
+          "minimum": 99.11287472123563,
+          "maximum": 99.33474225391954
+        },
+        "other_or_idle_share_pct": {
+          "n": 3,
+          "mean": 0.33585180204256443,
+          "sd": 0.030616147898921187,
+          "minimum": 0.30065129911088206,
+          "maximum": 0.35628788798631206
+        },
+        "overlap_seconds": {
+          "n": 3,
+          "mean": 99.54178138866943,
+          "sd": 5.891811135989144,
+          "minimum": 93.0370909810008,
+          "maximum": 104.5204494149948
+        },
+        "fibo_wall_seconds": {
+          "n": 3,
+          "mean": 166.18563695366666,
+          "sd": 7.7179190430178135,
+          "minimum": 159.008690055,
+          "maximum": 174.349572048
+        },
+        "longest_flat_seconds": {
+          "n": 3,
+          "mean": 26.733333333333334,
+          "sd": 6.379916404885986,
+          "minimum": 23.000000000000004,
+          "maximum": 34.1
+        },
+        "tps": {
+          "n": 3,
+          "mean": 101.11,
+          "sd": 6.12623048864471,
+          "minimum": 96.1,
+          "maximum": 107.94
+        },
+        "latency_ms": {
+          "n": 3,
+          "mean": 396.11,
+          "sd": 23.436416108270485,
+          "minimum": 370.15,
+          "maximum": 415.71
+        },
+        "ignored_errors": {
+          "n": 3,
+          "mean": 30.666666666666668,
+          "sd": 0.5773502691896257,
+          "minimum": 30,
+          "maximum": 31
+        },
+        "first_5_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 0.5942541309407249,
+          "sd": 0.45252627398875056,
+          "minimum": 0.2744097559404679,
+          "maximum": 1.1120236469004396
+        },
+        "first_10_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 0.29712706547036244,
+          "sd": 0.22626313699437528,
+          "minimum": 0.13720487797023395,
+          "maximum": 0.5560118234502198
+        },
+        "first_20_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 0.17814686606696237,
+          "sd": 0.16404963809300246,
+          "minimum": 0.06860243898511698,
+          "maximum": 0.3667559117204533
+        }
+      },
+      "runs_below_five_percent": 3
+    },
+    {
+      "threads": 80,
+      "n": 3,
+      "metrics": {
+        "fibo_share_pct": {
+          "n": 3,
+          "mean": 0.6478774684348467,
+          "sd": 0.48301421468319994,
+          "minimum": 0.35489160705831113,
+          "maximum": 1.2053718533311446
+        },
+        "database_share_pct": {
+          "n": 3,
+          "mean": 98.93908133102964,
+          "sd": 0.4905611523354697,
+          "minimum": 98.37271785699487,
+          "maximum": 99.23089762884368
+        },
+        "other_or_idle_share_pct": {
+          "n": 3,
+          "mean": 0.41304120053551213,
+          "sd": 0.009507974787615484,
+          "minimum": 0.40300254783453227,
+          "maximum": 0.42191028967398836
+        },
+        "overlap_seconds": {
+          "n": 3,
+          "mean": 138.27622211467437,
+          "sd": 22.97245957582327,
+          "minimum": 122.95005035900977,
+          "maximum": 164.68938115102355
+        },
+        "fibo_wall_seconds": {
+          "n": 3,
+          "mean": 209.72665334033334,
+          "sd": 19.129002512947817,
+          "minimum": 197.067284825,
+          "maximum": 231.731924628
+        },
+        "longest_flat_seconds": {
+          "n": 3,
+          "mean": 28.06666666666667,
+          "sd": 13.712889313829285,
+          "minimum": 20.0,
+          "maximum": 43.900000000000006
+        },
+        "tps": {
+          "n": 3,
+          "mean": 73.98,
+          "sd": 11.358573854142078,
+          "minimum": 60.96,
+          "maximum": 81.86
+        },
+        "latency_ms": {
+          "n": 3,
+          "mean": 1098.3233333333333,
+          "sd": 184.61536131463524,
+          "minimum": 975.25,
+          "maximum": 1310.6
+        },
+        "ignored_errors": {
+          "n": 3,
+          "mean": 888.3333333333334,
+          "sd": 41.50100400391939,
+          "minimum": 847,
+          "maximum": 930
+        },
+        "first_5_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 0.33723617948705115,
+          "sd": 0.06737507670819162,
+          "minimum": 0.2919674847996667,
+          "maximum": 0.41466523389638965
+        },
+        "first_10_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 1.3716947565078197,
+          "sd": 1.0636568990897388,
+          "minimum": 0.14598374239983336,
+          "maximum": 2.0523026170410663
+        },
+        "first_20_seconds_fibo_share_pct": {
+          "n": 3,
+          "mean": 0.9988923783777789,
+          "sd": 0.035762539172518024,
+          "minimum": 0.9583989550412797,
+          "maximum": 1.0261513085205332
+        }
+      },
+      "runs_below_five_percent": 3
+    }
+  ],
+  "runs": [
+    {
+      "threads": 1,
+      "run": "threads-1/ULE_r01",
+      "fibo_share_pct": 82.41598922195604,
+      "overlap_seconds": 95.9444331919949,
+      "fibo_wall_seconds": 102.913729468,
+      "longest_flat_seconds": 0.09999999999999432,
+      "tps": 45.69,
+      "latency_ms": 21.87,
+      "ignored_errors": 0,
+      "reconnects": 0,
+      "fibo_outlasts_database": false,
+      "database_share_pct": 17.276486737029327,
+      "other_or_idle_share_pct": 0.30752404101463426,
+      "first_5_seconds_fibo_share_pct": 83.78193039719349,
+      "first_10_seconds_fibo_share_pct": 83.660082044802,
+      "first_20_seconds_fibo_share_pct": 83.36683373837111
+    },
+    {
+      "threads": 1,
+      "run": "threads-1/ULE_r02",
+      "fibo_share_pct": 82.76372080856386,
+      "overlap_seconds": 91.95252799298032,
+      "fibo_wall_seconds": 98.955491172,
+      "longest_flat_seconds": 0.10000000000000142,
+      "tps": 49.02,
+      "latency_ms": 20.39,
+      "ignored_errors": 0,
+      "reconnects": 0,
+      "fibo_outlasts_database": false,
+      "database_share_pct": 16.97225699193777,
+      "other_or_idle_share_pct": 0.26402219949837047,
+      "first_5_seconds_fibo_share_pct": 83.55490215649692,
+      "first_10_seconds_fibo_share_pct": 83.29983160671908,
+      "first_20_seconds_fibo_share_pct": 83.5469739117706
+    },
+    {
+      "threads": 1,
+      "run": "threads-1/ULE_r03",
+      "fibo_share_pct": 81.97831584375146,
+      "overlap_seconds": 90.76522327499697,
+      "fibo_wall_seconds": 97.682157225,
+      "longest_flat_seconds": 0.10000000000000853,
+      "tps": 47.99,
+      "latency_ms": 20.82,
+      "ignored_errors": 0,
+      "reconnects": 0,
+      "fibo_outlasts_database": false,
+      "database_share_pct": 17.665609440781648,
+      "other_or_idle_share_pct": 0.3560747154668924,
+      "first_5_seconds_fibo_share_pct": 83.37525763188937,
+      "first_10_seconds_fibo_share_pct": 83.96981133542236,
+      "first_20_seconds_fibo_share_pct": 84.23470174374481
+    },
+    {
+      "threads": 4,
+      "run": "threads-4/ULE_r01",
+      "fibo_share_pct": 35.354243819958626,
+      "overlap_seconds": 112.1685433340026,
+      "fibo_wall_seconds": 153.077740302,
+      "longest_flat_seconds": 0.5,
+      "tps": 89.25,
+      "latency_ms": 44.79,
+      "ignored_errors": 4,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 64.20420331853066,
+      "other_or_idle_share_pct": 0.44155286151071493,
+      "first_5_seconds_fibo_share_pct": 38.86637616128274,
+      "first_10_seconds_fibo_share_pct": 38.40806239856843,
+      "first_20_seconds_fibo_share_pct": 39.26924019805405
+    },
+    {
+      "threads": 4,
+      "run": "threads-4/ULE_r02",
+      "fibo_share_pct": 35.99092603414853,
+      "overlap_seconds": 111.81469026801642,
+      "fibo_wall_seconds": 153.651916552,
+      "longest_flat_seconds": 1.0,
+      "tps": 89.52,
+      "latency_ms": 44.65,
+      "ignored_errors": 3,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 63.60828508329864,
+      "other_or_idle_share_pct": 0.4007888825528312,
+      "first_5_seconds_fibo_share_pct": 24.550755831015323,
+      "first_10_seconds_fibo_share_pct": 29.5776636178068,
+      "first_20_seconds_fibo_share_pct": 33.27908113521087
+    },
+    {
+      "threads": 4,
+      "run": "threads-4/ULE_r03",
+      "fibo_share_pct": 33.78308885774985,
+      "overlap_seconds": 112.62721405000775,
+      "fibo_wall_seconds": 153.759616418,
+      "longest_flat_seconds": 1.3000000000000043,
+      "tps": 88.84,
+      "latency_ms": 44.99,
+      "ignored_errors": 2,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 65.77474113175813,
+      "other_or_idle_share_pct": 0.44217001049202054,
+      "first_5_seconds_fibo_share_pct": 30.299792743456283,
+      "first_10_seconds_fibo_share_pct": 28.402834978652542,
+      "first_20_seconds_fibo_share_pct": 31.747876791611766
+    },
+    {
+      "threads": 16,
+      "run": "threads-16/ULE_r01",
+      "fibo_share_pct": 0.7529070245550783,
+      "overlap_seconds": 92.64663491302053,
+      "fibo_wall_seconds": 159.865688905,
+      "longest_flat_seconds": 24.1,
+      "tps": 108.72,
+      "latency_ms": 147.0,
+      "ignored_errors": 10,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 98.82599515168833,
+      "other_or_idle_share_pct": 0.42109782375659677,
+      "first_5_seconds_fibo_share_pct": 0.4387190868941815,
+      "first_10_seconds_fibo_share_pct": 0.7313595436096065,
+      "first_20_seconds_fibo_share_pct": 0.8423297720054101
+    },
+    {
+      "threads": 16,
+      "run": "threads-16/ULE_r02",
+      "fibo_share_pct": 1.0654915424984992,
+      "overlap_seconds": 94.55502656300087,
+      "fibo_wall_seconds": 170.141765977,
+      "longest_flat_seconds": 21.200000000000003,
+      "tps": 106.0,
+      "latency_ms": 150.78,
+      "ignored_errors": 7,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 98.4792433497075,
+      "other_or_idle_share_pct": 0.4552651077939913,
+      "first_5_seconds_fibo_share_pct": 0.6297664059693808,
+      "first_10_seconds_fibo_share_pct": 0.4286814387494253,
+      "first_20_seconds_fibo_share_pct": 0.4939957194241007
+    },
+    {
+      "threads": 16,
+      "run": "threads-16/ULE_r03",
+      "fibo_share_pct": 0.8534569460179717,
+      "overlap_seconds": 95.33844114097883,
+      "fibo_wall_seconds": 167.9427676,
+      "longest_flat_seconds": 16.0,
+      "tps": 105.18,
+      "latency_ms": 151.95,
+      "ignored_errors": 3,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 98.4606946205066,
+      "other_or_idle_share_pct": 0.685848433475428,
+      "first_5_seconds_fibo_share_pct": 0.3839568573235219,
+      "first_10_seconds_fibo_share_pct": 0.19197842866176096,
+      "first_20_seconds_fibo_share_pct": 0.20212921446535415
+    },
+    {
+      "threads": 40,
+      "run": "threads-40/ULE_r01",
+      "fibo_share_pct": 0.5365090597338718,
+      "overlap_seconds": 104.5204494149948,
+      "fibo_wall_seconds": 174.349572048,
+      "longest_flat_seconds": 34.1,
+      "tps": 96.1,
+      "latency_ms": 415.71,
+      "ignored_errors": 31,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 99.11287472123563,
+      "other_or_idle_share_pct": 0.3506162190304991,
+      "first_5_seconds_fibo_share_pct": 0.3963289899812672,
+      "first_10_seconds_fibo_share_pct": 0.1981644949906336,
+      "first_20_seconds_fibo_share_pct": 0.0990822474953168
+    },
+    {
+      "threads": 40,
+      "run": "threads-40/ULE_r02",
+      "fibo_share_pct": 0.35617921929484486,
+      "overlap_seconds": 101.06780377001269,
+      "fibo_wall_seconds": 165.198648758,
+      "longest_flat_seconds": 23.000000000000004,
+      "tps": 99.29,
+      "latency_ms": 402.47,
+      "ignored_errors": 30,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 99.28753289271884,
+      "other_or_idle_share_pct": 0.35628788798631206,
+      "first_5_seconds_fibo_share_pct": 1.1120236469004396,
+      "first_10_seconds_fibo_share_pct": 0.5560118234502198,
+      "first_20_seconds_fibo_share_pct": 0.3667559117204533
+    },
+    {
+      "threads": 40,
+      "run": "threads-40/ULE_r03",
+      "fibo_share_pct": 0.36460644696956845,
+      "overlap_seconds": 93.0370909810008,
+      "fibo_wall_seconds": 159.008690055,
+      "longest_flat_seconds": 23.1,
+      "tps": 107.94,
+      "latency_ms": 370.15,
+      "ignored_errors": 31,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 99.33474225391954,
+      "other_or_idle_share_pct": 0.30065129911088206,
+      "first_5_seconds_fibo_share_pct": 0.2744097559404679,
+      "first_10_seconds_fibo_share_pct": 0.13720487797023395,
+      "first_20_seconds_fibo_share_pct": 0.06860243898511698
+    },
+    {
+      "threads": 80,
+      "run": "threads-80/ULE_r01",
+      "fibo_share_pct": 0.3833689449150844,
+      "overlap_seconds": 127.18923483398976,
+      "fibo_wall_seconds": 200.380750568,
+      "longest_flat_seconds": 20.0,
+      "tps": 79.12,
+      "latency_ms": 1009.12,
+      "ignored_errors": 888,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 99.21362850725038,
+      "other_or_idle_share_pct": 0.40300254783453227,
+      "first_5_seconds_fibo_share_pct": 0.41466523389638965,
+      "first_10_seconds_fibo_share_pct": 2.0523026170410663,
+      "first_20_seconds_fibo_share_pct": 1.0261513085205332
+    },
+    {
+      "threads": 80,
+      "run": "threads-80/ULE_r02",
+      "fibo_share_pct": 1.2053718533311446,
+      "overlap_seconds": 164.68938115102355,
+      "fibo_wall_seconds": 231.731924628,
+      "longest_flat_seconds": 43.900000000000006,
+      "tps": 60.96,
+      "latency_ms": 1310.6,
+      "ignored_errors": 847,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 98.37271785699487,
+      "other_or_idle_share_pct": 0.42191028967398836,
+      "first_5_seconds_fibo_share_pct": 0.2919674847996667,
+      "first_10_seconds_fibo_share_pct": 0.14598374239983336,
+      "first_20_seconds_fibo_share_pct": 1.0121268715715237
+    },
+    {
+      "threads": 80,
+      "run": "threads-80/ULE_r03",
+      "fibo_share_pct": 0.35489160705831113,
+      "overlap_seconds": 122.95005035900977,
+      "fibo_wall_seconds": 197.067284825,
+      "longest_flat_seconds": 20.300000000000004,
+      "tps": 81.86,
+      "latency_ms": 975.25,
+      "ignored_errors": 930,
+      "reconnects": 0,
+      "fibo_outlasts_database": true,
+      "database_share_pct": 99.23089762884368,
+      "other_or_idle_share_pct": 0.4142107640980157,
+      "first_5_seconds_fibo_share_pct": 0.3050758197650971,
+      "first_10_seconds_fibo_share_pct": 1.9167979100825594,
+      "first_20_seconds_fibo_share_pct": 0.9583989550412797
+    }
+  ],
+  "actual_cohort_order": [
+    16,
+    1,
+    4,
+    80,
+    40
+  ],
+  "common_fixed_windows_seconds": [
+    5,
+    10,
+    20
+  ],
+  "fibo_source_sha256": "9408468be9e56b3a5d4493c62dfdb37c2a5baea52ad91a366c37309cc6ce22f8",
+  "fibo_binary_sha256": "435e873f193616fa5695c5db06a36951ad912be6a17f96624e61d971092c6fa4",
+  "only_parameter_changed": "threads",
+  "mysql_max_connections": 112,
+  "severe_deprivation_threshold_pct": 5,
+  "limitations": [
+    "Only this adapted ULE kernel and fixed database workload were tested; no new CFS control.",
+    "Five thread counts and three repeats each do not establish a universal sufficient condition.",
+    "Actual cohort order was 16, 1, 4, 80, 40 after the user prioritized 4 threads; individual trials were not randomized.",
+    "Host power, thermal state and background activity were not controlled.",
+    "Scheduled residency includes possible interrupts and guest descheduling; it is not strict process CPU time.",
+    "Finite flat intervals do not prove unbounded starvation.",
+    "Sysbench threads are client concurrency; MySQL has additional threads, so this is not the full scheduler runnable-thread ratio.",
+    "Ignored SQL errors are reported; specific codes and ULE interactivity classifications were not instrumented.",
+    "Full-run TPS can include time after Fibo completion; Fibo shares use only joint-alive time."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "buffer_kb_per_cpu": 65536,
+  "cpu": 0,
+  "cpu_stats": {
+    "bytes": "1268",
+    "commit overrun": "0",
+    "dropped events": "0",
+    "entries": "18",
+    "now ts": "157556.032837",
+    "oldest event ts": "157554.793340",
+    "overrun": "0",
+    "read events": "0"
+  },
+  "end_monotonic": 157556.03265933,
+  "includes_interrupt_and_possible_guest_steal_time": true,
+  "initial_tids": {
+    "fibo": [
+      5631
+    ]
+  },
+  "instance": "/sys/kernel/debug/tracing/instances/paper02_5617_781c9d39",
+  "interval": 0.1,
+  "measurement": "scheduled_residency_seconds",
+  "origin_monotonic": 157554.792091558,
+  "parser": {
+    "comm_mismatches": {
+      "5631:python3": 1
+    },
+    "first_event_time": 157554.79334,
+    "first_switch_time": 157554.79334,
+    "fork_events": 0,
+    "includes_interrupt_and_possible_guest_steal_time": true,
+    "last_event_time": 157555.972159,
+    "last_switch_time": 157555.972159,
+    "learned_tids": {
+      "5631": "fibo"
+    },
+    "matched_intervals": 6,
+    "measurement": "scheduled_residency_seconds",
+    "switch_events": 16,
+    "total_residency_s": {
+      "fibo": 1.1725449999794364,
+      "mysql": 0.0,
+      "sysbench": 0.0
+    }
+  },
+  "recording_started_monotonic": 157554.792080057,
+  "recording_stopped_monotonic": 157556.032759434,
+  "roots": {
+    "fibo": 5631
+  },
+  "status": "completed",
+  "trace_clock": "local global counter uptime perf [mono] mono_raw x86-tsc",
+  "tracing_cpumask": "1\n\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}

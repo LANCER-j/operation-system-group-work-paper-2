@@ -1,0 +1,21 @@
+
+Starting 4 threads at 2026-12-01T11:59:57Z
+CPU accounting probe passed
+ULE_r01 completed
+ULE_r02 completed
+ULE_r03 completed
+
+Starting 80 threads at 2026-12-01T12:08:52Z
+CPU accounting probe passed
+ULE_r01 completed
+ULE_r02 completed
+ULE_r03 completed
+
+Starting 40 threads at 2026-12-01T12:20:57Z
+CPU accounting probe passed
+ULE_r01 completed
+ULE_r02 completed
+ULE_r03 completed
+
+ALL FIVE COHORTS COMPLETED
+

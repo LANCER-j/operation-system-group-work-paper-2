@@ -1,0 +1,42 @@
+{
+  "accounting": "trace",
+  "authoritative_cpu_source": "sched_switch_trace",
+  "command": [
+    "/home/researcher/paper02/results/cfs-main/fibo",
+    "36",
+    "10"
+  ],
+  "cpu": 0,
+  "fibo_self_report": {
+    "checksum": 149303520,
+    "cpu_seconds": 0.296335937,
+    "n": 36,
+    "repeats": 10,
+    "wall_seconds": 0.2971203
+  },
+  "final_sample": {
+    "database_cpu_s": 0.0,
+    "elapsed_s": 0.3069021999999997,
+    "fibo_cpu_s": 0.29,
+    "fibo_state": "gone",
+    "mysql_cpu_s": 0.0,
+    "mysql_state": "not_started",
+    "sysbench_cpu_s": 0.0,
+    "sysbench_state": "not_started"
+  },
+  "minimum_cpu_seconds": 0.01,
+  "proc_and_process_clock_advance": true,
+  "purpose": "validate CPU counters before interpreting starvation",
+  "returncode": 0,
+  "status": "passed",
+  "trace_final_sample": {
+    "database_cpu_s": 0.0,
+    "elapsed_s": 0.3069887999999992,
+    "fibo_cpu_s": 0.29677300000000173,
+    "fibo_state": "trace",
+    "mysql_cpu_s": 0.0,
+    "mysql_state": "not_started",
+    "sysbench_cpu_s": 0.0,
+    "sysbench_state": "not_started"
+  }
+}

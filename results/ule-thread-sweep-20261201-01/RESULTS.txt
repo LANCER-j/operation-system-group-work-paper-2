@@ -1,0 +1,37 @@
+ULE thread-count experiment — 1 December 2026
+
+Finding: Four Sysbench threads did not nearly starve the single Fibo worker. Its mean scheduled-residency share was 35.04%. The tested 16-, 40-, and 80-thread conditions all produced mean shares below 1%. These measurements support severe deprivation at the tested higher concurrency levels, but do not establish a universal rule or an exact concurrency threshold.
+
+Setup: adapted ULE on Linux 4.9.0-paper02-ule; QEMU/WHPX guest with 4 vCPUs and 4 GB RAM. All measured workloads were pinned to CPU0; the controller was pinned to CPU1. Fibo: fib(40) x 100, one worker, 7-second lead. Sysbench: 10,000 events and 10,000 table rows; MySQL max_connections=112. Equal cgroup CPU shares (1024). Only the requested Sysbench thread count changed.
+
+Three formal repetitions per condition. Actual cohort order: 16, 1, 4, 80, 40. The 4-thread cohort was prioritized at user request without interrupting a measured run.
+
+Primary outcome: Fibo scheduled residency divided by wall duration while both workloads were alive. Values below are percentages; SD is sample standard deviation.
+
+Threads | Mean share (%) | SD (percentage points) | First-20-s mean share (%) | Ignored errors per run
+1 | 82.3860 | 0.3936 | 83.7162 | 0-0
+4 | 35.0428 | 1.1364 | 34.7654 | 2-4
+16 | 0.8906 | 0.1596 | 0.5128 | 3-10
+40 | 0.4191 | 0.1018 | 0.1781 | 30-31
+80 | 0.6479 | 0.4830 | 0.9989 | 847-930
+
+Validation: All 15 runs completed with exit codes 0, 10,000 transactions, zero reconnects, and zero trace overruns/dropped events. Stable configuration and Fibo source/binary hashes matched. Independent clipped-interval calculations agreed with the existing interpolation analysis. Every imported file was verified byte for byte; raw traces are preserved as gzip files.
+
+All predeclared fixed windows (5, 10, and 20 seconds) were available for all 15 runs. No previous experiment was pooled with this sweep.
+
+Interpretation limits:
+- Only this adapted ULE kernel and fixed database workload were tested; no new CFS control.
+- Five thread counts and three repeats each do not establish a universal sufficient condition.
+- Actual cohort order was 16, 1, 4, 80, 40 after the user prioritized 4 threads; individual trials were not randomized.
+- Host power, thermal state and background activity were not controlled.
+- Scheduled residency includes possible interrupts and guest descheduling; it is not strict process CPU time.
+- Finite flat intervals do not prove unbounded starvation.
+- Sysbench threads are client concurrency; MySQL has additional threads, so this is not the full scheduler runnable-thread ratio.
+- Ignored SQL errors are reported; specific codes and ULE interactivity classifications were not instrumented.
+- Full-run TPS can include time after Fibo completion; Fibo shares use only joint-alive time.
+
+The 80-thread cohort reported 847-930 ignored database errors per run. Specific error codes were not captured, and those runs must not be described as error-free. No trial was omitted.
+
+Files: sweep-analysis.json (full analysis), run-metrics.csv (individual results), summary.csv (group summary), fibo_share_by_threads.png/.pdf (figure), figure-caption.txt (caption), threads-N/ (per-run evidence), import-manifest.json (import verification), analysis-input-manifest.json (analysis source hashes).
+
+The initial permission failure preceded all measured trials. The original outer controller was deliberately replaced to prioritize 4 threads; its nonzero exit is not a failed measured trial. prioritized-execution.json records successful completion. The temporary sleep guard was released; the power plan was not changed.
