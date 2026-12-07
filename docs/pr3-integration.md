@@ -42,3 +42,5 @@ The original 13 commits become ancestors of main; their timestamps and messages 
 ## Verification
 
 The merge is checked for unresolved conflicts, unchanged protected Git blobs/file hashes, exact preservation of archived evidence, eight existing offline tests, the current evidence manifest, and recomputed original/sweep audit results. Machine-readable results are recorded in `evidence/pr3-merge-verification.json`.
+
+A concurrent main-branch commit, `aa950f8`, edited only the README while this merge was being prepared. It was merged without conflicts and its edits were retained. No force push was used; the protected experiments, code and report were unchanged by that additional integration.
