@@ -172,10 +172,10 @@ table([
     ['Zou Xintang / 1240028311','Initial build/experiment package, environment/claim documentation; repository and v1.0 integration with Codex assistance.'],
     ['Kong Xiangyue / 1240027686','VM setup/start/stop and toolchain/configuration records (727f34d, PR #1).'],
     ['Su Peichang / 1240028507','Build/calibration/failure evidence, export/trace utilities and result archive (f9ba31b, 3625501, b43eb95, PR #2).'],
-    ['Jiang Yanmao / 1240033328','Individual contribution is not specified in the available record; no work is attributed without confirmation.'],
+    ['Jiang Yanmao / 1240033328','GitHub nniunniu: submitted earlier report/figure files, configuration records, tools and results in 13 commits through PR #3 on 29 November; PR remains unmerged.'],
 ], [180,WIDTH-180])
 p('This statement describes traceable repository activity, not exclusive authorship of all underlying work. Full names in Chinese and details are in docs/contributions.md. Historical weekly commits and their messages are preserved; the release does not repair missed weekly checks or rewrite older messages.')
-p('Additional recorded activity: GitHub account nniunniu submitted 13 commits of earlier report, figure, configuration and result materials in PR #3 on 29 November. Its account-to-member mapping remains unconfirmed; the conflicting PR is unmerged and is not substituted for this release.', 'SmallText')
+p('Attribution correction, 7 December 2026: Zou Xintang confirmed that nniunniu is Jiang Yanmao. PR #3 records the submitted materials; it does not establish sole authorship of their underlying work. The conflicting PR remains unmerged and its older outputs do not replace this release.', 'SmallText')
 heading('AI usage statement')
 p('Codex assisted source inspection, code and analysis scripts, compatibility diagnosis, automated experiments, figures, writing, verification and packaging. Real runtime logs are retained; test fixtures were not substituted for measurements. Original research and third-party code remain credited to their authors.')
 
